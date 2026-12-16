@@ -1,0 +1,761 @@
+{
+    "subject": "Healthcare Studies",
+    "generated": "2026-12-16T15:20:00-05:00",
+    "count": 40,
+    "items": [
+        {
+            "title": "MCAT complete 7-book subject review 2027-2028",
+            "subtitle": "",
+            "author": "Alexander Stone Macnow",
+            "isbn": "",
+            "mms": "9928765145006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765145006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Medicine (General)",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765145006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Histories of health",
+            "subtitle": "Ca. 1750-1950",
+            "author": "Paul Puschmann",
+            "isbn": "",
+            "mms": "9928795910306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795910306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Public aspects of medicine",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795910306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Protocols in In Vitro Hepatocyte Research",
+            "subtitle": "",
+            "author": "Mathieu Vinken",
+            "isbn": "9781493920747",
+            "mms": "9928795794306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795794306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781493920747/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781493920747-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795794306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Olfactory Receptors",
+            "subtitle": "Methods and Protocols",
+            "author": "Fabio Marques Simoes de Souza",
+            "isbn": "9781493986095",
+            "mms": "9928795794106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795794106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781493986095/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781493986095-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795794106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Microdialysis Techniques in Neuroscience",
+            "subtitle": "",
+            "author": "Giuseppe Di Giovanni",
+            "isbn": "9781627031738",
+            "mms": "9928795794006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795794006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781627031738/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781627031738-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795794006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Rational Drug Design",
+            "subtitle": "Methods and Protocols",
+            "author": "Thomas Mavromoustakos",
+            "isbn": "9781493986309",
+            "mms": "9928795793906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795793906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781493986309/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781493986309-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795793906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Legionella",
+            "subtitle": "Methods and Protocols",
+            "author": "Carmen Buchrieser",
+            "isbn": "9781627031615",
+            "mms": "9928795793706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795793706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781627031615/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781627031615-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795793706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Toxicity and Biodegradation Testing",
+            "subtitle": "",
+            "author": "Ederio Dino Bidoia",
+            "isbn": "9781493974252",
+            "mms": "9928795793606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795793606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781493974252/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781493974252-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795793606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Chemical Neurobiology",
+            "subtitle": "Methods and Protocols",
+            "author": "Matthew R. Banghart",
+            "isbn": "9781627033459",
+            "mms": "9928795793306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795793306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781627033459/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781627033459-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795793306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Animal Models of Brain Tumors",
+            "subtitle": "",
+            "author": "Ricardo Martínez Murillo",
+            "isbn": "9781627032094",
+            "mms": "9928795793206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795793206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781627032094/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781627032094-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795793206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Stimulation and Inhibition of Neurons",
+            "subtitle": "",
+            "author": "Paul M. Pilowsky",
+            "isbn": "9781627032339",
+            "mms": "9928795793006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795793006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781627032339/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781627032339-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795793006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Target Identification and Validation in Drug Discovery",
+            "subtitle": "Methods and Protocols",
+            "author": "Jurgen Moll",
+            "isbn": "9781627033114",
+            "mms": "9928795792606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795792606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781627033114/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781627033114-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795792606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Ecotoxicological QSARs",
+            "subtitle": "",
+            "author": "Kunal Roy",
+            "isbn": "9781071601501",
+            "mms": "9928795791906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795791906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781071601501/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781071601501-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795791906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Mitochondrial Medicine",
+            "subtitle": "Volume II, Manipulating Mitochondrial Function",
+            "author": "Volkmar Weissig",
+            "isbn": "9781493922888",
+            "mms": "9928795791506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795791506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781493922888/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781493922888-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795791506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Antibody-Drug Conjugates",
+            "subtitle": "",
+            "author": "Laurent Ducry",
+            "isbn": "9781627035415",
+            "mms": "9928795791306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795791306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781627035415/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781627035415-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795791306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Genotoxicity Assessment",
+            "subtitle": "Methods and Protocols",
+            "author": "Alok Dhawan",
+            "isbn": "9781627035293",
+            "mms": "9928795790806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795790806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781627035293/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781627035293-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795790806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Computational Toxicology",
+            "subtitle": "Volume I",
+            "author": "Brad Reisfeld",
+            "isbn": "9781627030502",
+            "mms": "9928795790506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795790506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781627030502/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781627030502-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795790506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Molecular Toxicology Protocols",
+            "subtitle": "",
+            "author": "Phouthone Keohavong",
+            "isbn": "9781071602232",
+            "mms": "9928795790306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795790306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781071602232/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781071602232-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795790306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Malaria",
+            "subtitle": "Methods and Protocols",
+            "author": "Robert Ménard",
+            "isbn": "9781627030267",
+            "mms": "9928795790206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795790206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781627030267/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781627030267-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795790206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Photoswitching Proteins",
+            "subtitle": "Methods and Protocols",
+            "author": "Dominik Niopek",
+            "isbn": "9781071607558",
+            "mms": "9928795790106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795790106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781071607558/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781071607558-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795790106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Multidisciplinary Tools for Investigating Synaptic Plasticity",
+            "subtitle": "",
+            "author": "Peter V. Nguyen",
+            "isbn": "9781627035170",
+            "mms": "9928795789906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795789906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781627035170/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781627035170-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795789906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Computational Toxicology",
+            "subtitle": "Volume II",
+            "author": "Brad Reisfeld",
+            "isbn": "9781627030595",
+            "mms": "9928795789806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795789806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781627030595/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781627030595-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795789806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Huntington’s Disease",
+            "subtitle": "",
+            "author": "Sophie V. Precious",
+            "isbn": "9781493978250",
+            "mms": "9928795789106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795789106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781493978250/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781493978250-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795789106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "G Protein-Coupled Receptor Screening Assays",
+            "subtitle": "Methods and Protocols",
+            "author": "Duarte Miguel F. Prazeres",
+            "isbn": "9781493923366",
+            "mms": "9928795788806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795788806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781493923366/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781493923366-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795788806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Fragment-Based Methods in Drug Discovery",
+            "subtitle": "",
+            "author": "Anthony E. Klon",
+            "isbn": "9781493924868",
+            "mms": "9928795788706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795788706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781493924868/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781493924868-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795788706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Stroke Genomics",
+            "subtitle": "Methods and Reviews",
+            "author": "Simon J. Read",
+            "isbn": "9786610359752",
+            "mms": "9928795788606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795788606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9786610359752/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9786610359752-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795788606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Characterization of Nanoparticles Intended for Drug Delivery",
+            "subtitle": "",
+            "author": "Scott E. McNeil",
+            "isbn": "9781493973521",
+            "mms": "9928795788306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795788306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781493973521/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781493973521-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795788306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Immunotoxicity Testing",
+            "subtitle": "Methods and Protocols",
+            "author": "Jamie C. DeWitt",
+            "isbn": "9781493985494",
+            "mms": "9928795787606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795787606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781493985494/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781493985494-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795787606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Computational Methods for GPCR Drug Discovery",
+            "subtitle": "",
+            "author": "Alexander Heifetz",
+            "isbn": "9781493974658",
+            "mms": "9928795787106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795787106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781493974658/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781493974658-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795787106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Analysis of Drugs of Abuse",
+            "subtitle": "",
+            "author": "Rabi A. Musah",
+            "isbn": "9781493985791",
+            "mms": "9928795786906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795786906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781493985791/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781493985791-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795786906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Molecular Histopathology and Tissue Biomarkers in Drug and Diagnostic Development",
+            "subtitle": "",
+            "author": "Steven J. Potts",
+            "isbn": "9781493926817",
+            "mms": "9928795786606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795786606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781493926817/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781493926817-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795786606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Targeted Drug Delivery",
+            "subtitle": "Methods and Protocols",
+            "author": "Rachael W. Sirianni",
+            "isbn": "9781493986613",
+            "mms": "9928795786406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795786406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781493986613/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781493986613-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795786406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Computational Toxicology",
+            "subtitle": "Methods and Protocols",
+            "author": "Orazio Nicolotti",
+            "isbn": "9781493978991",
+            "mms": "9928795786106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795786106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781493978991/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781493978991-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795786106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "G Protein-Coupled Receptors in Drug Discovery",
+            "subtitle": "Methods and Protocols",
+            "author": "Marta Filizola",
+            "isbn": "9781493929146",
+            "mms": "9928795785606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795785606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781493929146/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781493929146-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795785606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Phosphatase Modulators",
+            "subtitle": "",
+            "author": "José Luis Millán",
+            "isbn": "9781627035620",
+            "mms": "9928795785506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795785506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781627035620/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781627035620-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795785506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Computational Systems Toxicology",
+            "subtitle": "",
+            "author": "Julia Hoeng",
+            "isbn": "9781493927784",
+            "mms": "9928795784906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795784906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781493927784/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781493927784-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795784906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Snake and Spider Toxins",
+            "subtitle": "Methods and Protocols",
+            "author": "Avi Priel",
+            "isbn": "9781493998456",
+            "mms": "9928795784706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795784706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781493998456/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781493998456-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795784706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Methods for Stability Testing of Pharmaceuticals",
+            "subtitle": "",
+            "author": "Sanjay Bajaj",
+            "isbn": "9781493976867",
+            "mms": "9928795784506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795784506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781493976867/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781493976867-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795784506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Integrin Targeting Systems for Tumor Diagnosis and Therapy",
+            "subtitle": "",
+            "author": "Eleonora Patsenker",
+            "isbn": "9781493974450",
+            "mms": "9928795784306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795784306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781493974450/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781493974450-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795784306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Microelectrode Biosensors",
+            "subtitle": "",
+            "author": "Stéphane Marinesco",
+            "isbn": "9781627033701",
+            "mms": "9928795784206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795784206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781627033701/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781627033701-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795784206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        }
+    ]
+}

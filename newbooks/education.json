@@ -1,0 +1,709 @@
+{
+    "subject": "Education",
+    "generated": "2026-12-16T15:18:14-05:00",
+    "count": 40,
+    "items": [
+        {
+            "title": "The Norton guide to AI-aware teaching",
+            "subtitle": "",
+            "author": "Annette Vee",
+            "isbn": "9781324127673",
+            "mms": "9928780148406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928780148406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781324127673/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781324127673-M.jpg?default=false"
+            ],
+            "area": "Theory and practice of education",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928780148406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Decolonialidade afro-brasileira",
+            "subtitle": "A educação para a diferença",
+            "author": "Eduardo Oliveira Miranda",
+            "isbn": "9786556309033",
+            "mms": "9928794915806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794915806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9786556309033/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9786556309033-M.jpg?default=false"
+            ],
+            "area": "Special aspects of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794915806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The new dark ages",
+            "subtitle": "The death of reading and the dawn of the post-literate society",
+            "author": "James Marriott",
+            "isbn": "9780385552943",
+            "mms": "9928773945806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773945806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780385552943/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780385552943-M.jpg?default=false"
+            ],
+            "area": "Special aspects of education",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773945806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Gender and Lifelong Learning",
+            "subtitle": "Critical Feminist Engagements",
+            "author": "Becky Francis",
+            "isbn": "",
+            "mms": "9928794915406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794915406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Special aspects of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794915406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "GRE premium prep",
+            "subtitle": "",
+            "author": "the staff of the Princeton Review",
+            "isbn": "",
+            "mms": "9928765144606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765144606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Theory and practice of education",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765144606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "La Universidad de Gerona (1561-1717)",
+            "subtitle": "",
+            "author": "Pedro Ramis",
+            "isbn": "9788411222525",
+            "mms": "9928794910306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794910306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9788411222525/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9788411222525-M.jpg?default=false"
+            ],
+            "area": "Theory and practice of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794910306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "GRE test prep 2026-2027",
+            "subtitle": "12 practice tests and GRE study guide",
+            "author": "Lydia Morrison",
+            "isbn": "9781637757871",
+            "mms": "9928765045406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765045406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781637757871/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781637757871-M.jpg?default=false"
+            ],
+            "area": "Theory and practice of education",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765045406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Geschichte des Blicks. Zu Den Texten Von Georges Didi-Huberman",
+            "subtitle": "",
+            "author": "Wiebke-Marie Stock",
+            "isbn": "9783832582029",
+            "mms": "9928794910206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794910206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9783832582029-M.jpg?default=false"
+            ],
+            "area": "Special aspects of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794910206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The Yearbook of education law",
+            "subtitle": "",
+            "author": "",
+            "isbn": "",
+            "mms": "995735593606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma995735593606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Theory and practice of education",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma995735593606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Hippocrate Initié",
+            "subtitle": "Courants ésotériques et holisme médical en France durant l'entre-deux-guerres",
+            "author": "Leo Bernard",
+            "isbn": "",
+            "mms": "9928794905506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794905506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Special aspects of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794905506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Liderazgo, perspectivas y retos en la educación media",
+            "subtitle": "",
+            "author": "Gloria Liliana González González",
+            "isbn": "9789586519977",
+            "mms": "9928794897906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794897906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9789586519977-M.jpg?default=false"
+            ],
+            "area": "Theory and practice of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794897906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Le Coenseignement",
+            "subtitle": "Théories, recherches et pratiques",
+            "author": "Philippe Tremblay",
+            "isbn": "9782366161151",
+            "mms": "9928794894206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794894206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782366161151-M.jpg?default=false"
+            ],
+            "area": "Special aspects of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794894206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Género y educación infantil",
+            "subtitle": "Discursos y propuestas de acción",
+            "author": "Diana Carolina Alberto Chapelles",
+            "isbn": "9789586519908",
+            "mms": "9928794892106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794892106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9789586519908-M.jpg?default=false"
+            ],
+            "area": "Special aspects of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794892106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "La Universidad de VIC (1599-1717)",
+            "subtitle": "",
+            "author": "Pedro Ramis",
+            "isbn": "9788411227995",
+            "mms": "9928794888606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794888606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9788411227995/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9788411227995-M.jpg?default=false"
+            ],
+            "area": "Theory and practice of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794888606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "From Naples to Paris",
+            "subtitle": "",
+            "author": "Lydia Carlisi",
+            "isbn": "9783487423654",
+            "mms": "9928794876106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794876106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9783487423654-M.jpg?default=false"
+            ],
+            "area": "Theory and practice of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794876106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Levde lærerliv",
+            "subtitle": "Volda-læreren i brevbøker 1930-1995",
+            "author": "Kjell-Arild Madssen",
+            "isbn": "",
+            "mms": "9928794867006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794867006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Theory and practice of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794867006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Mobile learning",
+            "subtitle": "Transforming the delivery of education and training",
+            "author": "Mohamed Ally",
+            "isbn": "9786612819681",
+            "mms": "9928794864606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794864606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9786612819681/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9786612819681-M.jpg?default=false"
+            ],
+            "area": "Theory and practice of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794864606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Deserción universitaria",
+            "subtitle": "",
+            "author": "autores",
+            "isbn": "",
+            "mms": "9928794862106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794862106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Special aspects of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794862106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Formatives Assessment",
+            "subtitle": "Perspektiven für Unterricht und Lehrerinnen- und Lehrerbildung",
+            "author": "Alois Buholzer",
+            "isbn": "9783830997498",
+            "mms": "9928794861806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794861806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9783830997498-M.jpg?default=false"
+            ],
+            "area": "Theory and practice of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794861806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Innovaciones educativas",
+            "subtitle": "Hacia la práctica",
+            "author": "Paula Andrea Arohuanca Percca",
+            "isbn": "",
+            "mms": "9928794852006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794852006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Theory and practice of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794852006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Sea-changes",
+            "subtitle": "",
+            "author": "Gail Graham",
+            "isbn": "",
+            "mms": "9928794846806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794846806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Fiction and juvenile belles lettres",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794846806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Helping First-Generation College Students Succeed",
+            "subtitle": "Psychology-Backed Strategies for Campus and Classroom",
+            "author": "Neda Moinolmolki",
+            "isbn": "9781433844621",
+            "mms": "9928794845006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794845006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781433844621/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781433844621-M.jpg?default=false"
+            ],
+            "area": "Special aspects of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794845006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Pensar para resolver",
+            "subtitle": "Estrategias de enseñanza basadas en investigación e integradas al currículo",
+            "author": "Janeth Patricia Narváez Palacios",
+            "isbn": "9786287765115",
+            "mms": "9928794813906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794813906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9786287765115-M.jpg?default=false"
+            ],
+            "area": "Theory and practice of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794813906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Teaching history to face the world today",
+            "subtitle": "Socially-conscious approaches, activity proposals and historical thinking competencies",
+            "author": "Cosme J. Gómez Carrasco",
+            "isbn": "",
+            "mms": "9928794791806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794791806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Theory and practice of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794791806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Accommodements Religieux",
+            "subtitle": "",
+            "author": "Myriam Bizien-Filippi",
+            "isbn": "9782753593435",
+            "mms": "9928794783806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794783806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782753593435-M.jpg?default=false"
+            ],
+            "area": "Special aspects of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794783806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Les sources de la morale laïque",
+            "subtitle": "Héritages croisés",
+            "author": "Bruno Barthelmé",
+            "isbn": "",
+            "mms": "9928794780806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794780806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Special aspects of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794780806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Educação e tecnologias",
+            "subtitle": "",
+            "author": "Daniel Vieira Sant'Anna",
+            "isbn": "",
+            "mms": "9928794769506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794769506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Theory and practice of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794769506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Cartas vazias",
+            "subtitle": "Leituras e leitores de um Centro de Referência de Down",
+            "author": "Ana Maria Esteves",
+            "isbn": "9786557144985",
+            "mms": "9928794768306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794768306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9786557144985/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9786557144985-M.jpg?default=false"
+            ],
+            "area": "Special aspects of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794768306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Cultura de evaluación en prácticas institucionales de acreditación de programas educativos",
+            "subtitle": "",
+            "author": "Lucero Quetzalli Cruz Colín",
+            "isbn": "",
+            "mms": "9928794767406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794767406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Theory and practice of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794767406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Whatsapp e educação",
+            "subtitle": "Entre mensagens, imagens e sons",
+            "author": "",
+            "isbn": "9788523220204",
+            "mms": "9928794750806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794750806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9788523220204/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9788523220204-M.jpg?default=false"
+            ],
+            "area": "History of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794750806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Geschlechterunterschiede im Bildungskontext",
+            "subtitle": "Von wissenschaftlichen Studien zu Impulsen für die Unterrichtspraxis",
+            "author": "Kaley Lesperance",
+            "isbn": "9783830995340",
+            "mms": "9928794748906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794748906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9783830995340-M.jpg?default=false"
+            ],
+            "area": "Special aspects of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794748906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Como nos tornamos os professores que somos",
+            "subtitle": "Uma problematizacao da heranca estruturalista nas praticas de ensinar e aprender filosofia",
+            "author": "Augusto Rodrigues",
+            "isbn": "9786586546200",
+            "mms": "9928794737806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794737806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9786586546200/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9786586546200-M.jpg?default=false"
+            ],
+            "area": "Theory and practice of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794737806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Hochschulweiterbildung Zwischen Wissenschaftsinstitution und Weiterbildungsmarkt",
+            "subtitle": "Konventionenökonomische Analyse an Schweizer Hochschulen",
+            "author": "Bianca Maria Tokarski",
+            "isbn": "9783658437817",
+            "mms": "9928794730106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794730106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783658437817/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783658437817-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794730106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Bilinguisme et apprentissage précoce des langues",
+            "subtitle": "Entre idées reçues et fausses croyances",
+            "author": "A. Comblain",
+            "isbn": "9782870193075",
+            "mms": "9928794724006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794724006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782870193075-M.jpg?default=false"
+            ],
+            "area": "Special aspects of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794724006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Les valeurs au risque de l’école",
+            "subtitle": "",
+            "author": "Jean Baubérot",
+            "isbn": "9782757421932",
+            "mms": "9928794718406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794718406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782757421932-M.jpg?default=false"
+            ],
+            "area": "Special aspects of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794718406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Karjeros valdymas",
+            "subtitle": "Organizacinė perspektyva : mokomoji knyga",
+            "author": "Nijolė Petkevičiūtė",
+            "isbn": "",
+            "mms": "9928794711106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794711106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Special aspects of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794711106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Modellierung des Fachwissens von Lehrkräften in der Teilchenphysik. Volume 315",
+            "subtitle": "",
+            "author": "Michaela Oettle",
+            "isbn": "",
+            "mms": "9928794698206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794698206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Theory and practice of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794698206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Aide humaine à l'École. Le livre des AESH",
+            "subtitle": "",
+            "author": "Corinne Gallet",
+            "isbn": "9782366161120",
+            "mms": "9928794692206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794692206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782366161120-M.jpg?default=false"
+            ],
+            "area": "Special aspects of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794692206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Abrir \"o Paço\" à cidade",
+            "subtitle": "",
+            "author": "Maria Manuel Oliveira",
+            "isbn": "",
+            "mms": "9928794687306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794687306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Theory and practice of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794687306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Curriculum Et Didactique",
+            "subtitle": "Perspectives en éducation physique et sportive",
+            "author": "Mathilde Musard",
+            "isbn": "9782385491406",
+            "mms": "9928794682706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794682706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782385491406-M.jpg?default=false"
+            ],
+            "area": "Theory and practice of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794682706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        }
+    ]
+}

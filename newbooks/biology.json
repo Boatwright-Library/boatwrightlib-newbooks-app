@@ -1,0 +1,712 @@
+{
+    "subject": "Biology",
+    "generated": "2026-12-16T15:15:59-05:00",
+    "count": 40,
+    "items": [
+        {
+            "title": "In Silico Systems Biology",
+            "subtitle": "",
+            "author": "Maria Victoria Schneider",
+            "isbn": "9781627034500",
+            "mms": "9928795782706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795782706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781627034500/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781627034500-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795782706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Mangrove Ecosystem Restoration",
+            "subtitle": "",
+            "author": "Sahadev Sharma",
+            "isbn": "9781839628009",
+            "mms": "9928794909106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794909106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781839628009/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781839628009-M.jpg?default=false"
+            ],
+            "area": "Biology (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794909106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Cryopreservation",
+            "subtitle": "Current advances and evaluations",
+            "author": "Marian Quain",
+            "isbn": "9781838802066",
+            "mms": "9928794892406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794892406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781838802066/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781838802066-M.jpg?default=false"
+            ],
+            "area": "Natural history (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794892406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Multiscale Simulation of Composite Structures",
+            "subtitle": "Damage Assessment, Mechanical Analysis and Prediction",
+            "author": "Stelios K. Georgantzinos",
+            "isbn": "9783036565422",
+            "mms": "9928794890306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794890306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9783036565422-M.jpg?default=false"
+            ],
+            "area": "Natural history (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794890306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Polylactide-Based Materials",
+            "subtitle": "Synthesis and Biomedical Applications",
+            "author": "Marek Brzeziński",
+            "isbn": "9783036566412",
+            "mms": "9928794889306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794889306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9783036566412-M.jpg?default=false"
+            ],
+            "area": "Natural history (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794889306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Prevention, Diagnosis and Treatment of Skin Cancer",
+            "subtitle": "",
+            "author": "Aimilios Lallas",
+            "isbn": "9783036566801",
+            "mms": "9928794888406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794888406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9783036566801-M.jpg?default=false"
+            ],
+            "area": "Natural history (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794888406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Grasses and grassland",
+            "subtitle": "New perspectives",
+            "author": "Muhammad Aamir Iqbāl",
+            "isbn": "9781839698347",
+            "mms": "9928794885706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794885706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781839698347/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781839698347-M.jpg?default=false"
+            ],
+            "area": "Biology (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794885706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Ion transporters",
+            "subtitle": "From basic properties to medical treatment",
+            "author": "Zuzana Ševčíková Tomášková",
+            "isbn": "9781803555508",
+            "mms": "9928794884906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794884906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781803555508/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781803555508-M.jpg?default=false"
+            ],
+            "area": "Biology (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794884906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Metabolic Role of Peroxisome in Health and Disease",
+            "subtitle": "",
+            "author": "Hasan Basri İla",
+            "isbn": "",
+            "mms": "9928794884606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794884606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Biology (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794884606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Biocomputing 2013 - Proceedings of the Pacific Symposium",
+            "subtitle": "",
+            "author": "Pacific Symposium on Biocomputing",
+            "isbn": "9789814447973",
+            "mms": "9928794874906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794874906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9789814447973/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9789814447973-M.jpg?default=false"
+            ],
+            "area": "Biology (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794874906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Ecophysiology of root systems-environment interaction",
+            "subtitle": "",
+            "author": "Omer Falik",
+            "isbn": "9782889192854",
+            "mms": "9928794870406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794870406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782889192854-M.jpg?default=false"
+            ],
+            "area": "Biology (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794870406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Chromatin & transcriptional tango on the immune dance floor",
+            "subtitle": "",
+            "author": "Ananda L Roy",
+            "isbn": "",
+            "mms": "9928794870006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794870006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Biology (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794870006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Recent Topics in Genetic Polymorphisms",
+            "subtitle": "",
+            "author": "Mahmut Çalışkan",
+            "isbn": "",
+            "mms": "9928794859506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794859506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Biology (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794859506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Katastrophen machen Geschichte",
+            "subtitle": "Umweltgeschichtliche Prozesse im Spannungsfeld von Ressourcennutzung und Extremereignis",
+            "author": "Sprenger Jana",
+            "isbn": "",
+            "mms": "9928794857606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794857606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Biology (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794857606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Special Issue in Honor of Professor James D. McChesney on the Occasion of his 80th Birthday",
+            "subtitle": "",
+            "author": "Muhammad Ilias",
+            "isbn": "",
+            "mms": "9928794796606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794796606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Natural history (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794796606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Translocator Protein (TSPO)",
+            "subtitle": "",
+            "author": "Giovanni Natile",
+            "isbn": "",
+            "mms": "9928794781206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794781206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Biology (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794781206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Le spécimen et le collecteur",
+            "subtitle": "Savoirs naturalistes, pouvoirs et altérités (xviiie-xxe siècles)",
+            "author": "Santiago Aragón",
+            "isbn": "9782856538814",
+            "mms": "9928794775306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794775306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782856538814-M.jpg?default=false"
+            ],
+            "area": "Natural history (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794775306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Pacific Symposium on Biocomputing 2020",
+            "subtitle": "Kohala Coast, Hawaii, USA, 3-7 January 2020",
+            "author": "Hawaii) 2020 : (25th Pacific Symposium on Biocomputing Kohala Coast",
+            "isbn": "9789811215636",
+            "mms": "9928794760406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794760406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9789811215636/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9789811215636-M.jpg?default=false"
+            ],
+            "area": "Natural history (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794760406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Cells, Cells and Nothing but Cells",
+            "subtitle": "Discoveries, Challenges and Directions",
+            "author": "Alexander Kalyuzhny",
+            "isbn": "",
+            "mms": "9928794754806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794754806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Biology (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794754806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Molecular cloning",
+            "subtitle": "",
+            "author": "Sadik Dincer",
+            "isbn": "9781803554518",
+            "mms": "9928794707606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794707606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781803554518/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781803554518-M.jpg?default=false"
+            ],
+            "area": "Biology (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794707606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Regenerative Medicine",
+            "subtitle": "",
+            "author": "Mahmood S. Choudhery",
+            "isbn": "",
+            "mms": "9928794682206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794682206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Biology (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794682206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Repetitive DNA Sequences",
+            "subtitle": "",
+            "author": "Andrew G. Clark",
+            "isbn": "",
+            "mms": "9928794664206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794664206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Biology (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794664206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Root systems biology",
+            "subtitle": "",
+            "author": "Wolfgang Schmidt",
+            "isbn": "9782889192755",
+            "mms": "9928794584006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794584006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782889192755-M.jpg?default=false"
+            ],
+            "area": "Natural history (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794584006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "El naturalista francés Alcide Dessaline d’Orbigny en la visión de los bolivianos",
+            "subtitle": "",
+            "author": "René D. Arze Aguirre",
+            "isbn": "9782821844728",
+            "mms": "9928794547506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794547506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782821844728-M.jpg?default=false"
+            ],
+            "area": "Natural history (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794547506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Structure information from HPLC and on-line measured absorption spectra: flavones, flavonols and phenolic acids",
+            "subtitle": "",
+            "author": "Maria da Graca Campos",
+            "isbn": "",
+            "mms": "9928794468006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794468006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Biology (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794468006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Guia básico de morfologia interna de carrapatos ixodídeos",
+            "subtitle": "",
+            "author": "Maria Izabel Camargo Mathias",
+            "isbn": "9786557144763",
+            "mms": "9928794440606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794440606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9786557144763/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9786557144763-M.jpg?default=false"
+            ],
+            "area": "Natural history (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794440606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Genetic Polymorphisms",
+            "subtitle": "New Insights",
+            "author": "Mahmut Çalışkan",
+            "isbn": "",
+            "mms": "9928794435106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794435106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Biology (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794435106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Understanding the Molecular Crosstalk in Biological Processes",
+            "subtitle": "",
+            "author": "Mohamed El-Esawi",
+            "isbn": "9781789848939",
+            "mms": "9928794425206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794425206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781789848939/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781789848939-M.jpg?default=false"
+            ],
+            "area": "Natural history (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794425206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Enjeux de la transition écologique",
+            "subtitle": "Enseigner la transition écologique aux étudiants de licence à l'université",
+            "author": "Jean-Michel Lourtioz",
+            "isbn": "",
+            "mms": "9928794421406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794421406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Biology (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794421406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Radiation damage in biomolecules and cells",
+            "subtitle": "",
+            "author": "Francesca Ballarini",
+            "isbn": "9783036574868",
+            "mms": "9928794416906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794416906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9783036574868-M.jpg?default=false"
+            ],
+            "area": "Biology (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794416906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Le Muséum au premier siècle de son histoire",
+            "subtitle": "",
+            "author": "Toby Anita Appel",
+            "isbn": "9782856538456",
+            "mms": "9928794372306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794372306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782856538456-M.jpg?default=false"
+            ],
+            "area": "Natural history (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794372306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Genèse d’une découverte",
+            "subtitle": "La division des infusoires (1765-1766)",
+            "author": "Marc J. Ratcliff",
+            "isbn": "9782856538777",
+            "mms": "9928794368306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794368306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782856538777-M.jpg?default=false"
+            ],
+            "area": "Natural history (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794368306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Invasive Species",
+            "subtitle": "Introduction pathways, economic impact, and possible management options",
+            "author": "Hamadttu El-Shafie",
+            "isbn": "9781789858501",
+            "mms": "9928794365006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794365006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781789858501/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781789858501-M.jpg?default=false"
+            ],
+            "area": "Natural history (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794365006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Purinergic Signaling in Neuroinflammation",
+            "subtitle": "",
+            "author": "Dmitry Aminin",
+            "isbn": "",
+            "mms": "9928794318106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794318106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Natural history (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794318106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Bioproducts for Health II",
+            "subtitle": "",
+            "author": "Maria Manuela Pintado",
+            "isbn": "9783036569925",
+            "mms": "9928794303006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794303006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9783036569925-M.jpg?default=false"
+            ],
+            "area": "Natural history (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794303006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Worldwide evaluations of Quinoa",
+            "subtitle": "Biodiversity and food security under climate change pressures",
+            "author": "Cataldo Pulvento",
+            "isbn": "9783036570426",
+            "mms": "9928794301506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794301506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9783036570426-M.jpg?default=false"
+            ],
+            "area": "Biology (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794301506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "10th Anniversary of axioms",
+            "subtitle": "Mathematical physics",
+            "author": "Hans Haubold",
+            "isbn": "9783036568669",
+            "mms": "9928794300206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794300206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9783036568669-M.jpg?default=false"
+            ],
+            "area": "Natural history (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794300206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Dilemas do pós-modernismo na cultura de massa",
+            "subtitle": "",
+            "author": "Lilian Victorino",
+            "isbn": "9786557144992",
+            "mms": "9928794275706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794275706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9786557144992/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9786557144992-M.jpg?default=false"
+            ],
+            "area": "Natural history (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794275706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Genetic Variation",
+            "subtitle": "",
+            "author": "Rafael Trindade Maia",
+            "isbn": "9781838810979",
+            "mms": "9928794273906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794273906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781838810979/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781838810979-M.jpg?default=false"
+            ],
+            "area": "Biology (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794273906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Mechanisms of Mitotic Chromosome Segregation",
+            "subtitle": "",
+            "author": "J. Richard MacIntosh",
+            "isbn": "",
+            "mms": "9928794261506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794261506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Biology (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794261506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        }
+    ]
+}

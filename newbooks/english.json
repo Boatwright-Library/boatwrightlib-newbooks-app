@@ -1,0 +1,715 @@
+{
+    "subject": "English",
+    "generated": "2026-12-16T15:18:31-05:00",
+    "count": 40,
+    "items": [
+        {
+            "title": "Bog witch",
+            "subtitle": "",
+            "author": "Bryony Kimmings",
+            "isbn": "9781839045301",
+            "mms": "9928793273406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793273406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781839045301/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781839045301-M.jpg?default=false"
+            ],
+            "area": "English literature",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793273406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Contemporary immigrant writing and Black America",
+            "subtitle": "",
+            "author": "Emad Mirmotahari",
+            "isbn": "9781685971007",
+            "mms": "9928794819806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794819806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781685971007/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781685971007-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794819806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Chasing champions",
+            "subtitle": "The Sam Langford story",
+            "author": "Jacob Sampson",
+            "isbn": "9780369105615",
+            "mms": "9928793273306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793273306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780369105615/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780369105615-M.jpg?default=false"
+            ],
+            "area": "English literature",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793273306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Un tacito conversare",
+            "subtitle": "Natura, etica e poesia in Mary Oliver, Denise Levertov e Louise Glück",
+            "author": "Camilla Binasco",
+            "isbn": "9788855267212",
+            "mms": "9928794759506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794759506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9788855267212-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794759506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "DOE",
+            "subtitle": "",
+            "author": "Conor Hultman",
+            "isbn": "",
+            "mms": "9928793273106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793273106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "American literature",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793273106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Jack and Jekyll",
+            "subtitle": "La dégénérescence en Grande-Bretagne, 1880-1914",
+            "author": "Nathalie Saudo-Welby",
+            "isbn": "",
+            "mms": "9928794705506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794705506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "English literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794705506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "From the pocket of Agent Dickinson",
+            "subtitle": "",
+            "author": "Zack Darsee",
+            "isbn": "",
+            "mms": "9928793272806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "American literature",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Windfall apples",
+            "subtitle": "Tanka and kyoka",
+            "author": "Richard Stevenson",
+            "isbn": "9786612852053",
+            "mms": "9928794660106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794660106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9786612852053/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9786612852053-M.jpg?default=false"
+            ],
+            "area": "English literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794660106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Grave in the sway",
+            "subtitle": "",
+            "author": "David Mutschlecner",
+            "isbn": "9781737430766",
+            "mms": "9928793272706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781737430766/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781737430766-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "En marge",
+            "subtitle": "",
+            "author": "Hélène Bouget",
+            "isbn": "",
+            "mms": "9928794636306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794636306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "English literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794636306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Lilacs",
+            "subtitle": "For coming to one's senses",
+            "author": "Diana Hamilton",
+            "isbn": "9781928650478",
+            "mms": "9928793272606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781928650478/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781928650478-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "La Nouvelle Alliance",
+            "subtitle": "Influences francophones sur la littérature écossaise moderne",
+            "author": "Paul Barnaby",
+            "isbn": "9782377471485",
+            "mms": "9928794604806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794604806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782377471485-M.jpg?default=false"
+            ],
+            "area": "English literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794604806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "My destination",
+            "subtitle": "",
+            "author": "Daisy Fried",
+            "isbn": "",
+            "mms": "9928793272406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "American literature",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Écrire la frontière",
+            "subtitle": "Walter Scott ou les chemins de l’errance",
+            "author": "Céline Sabiron",
+            "isbn": "",
+            "mms": "9928794562806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794562806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "English literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794562806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Quothing \"the raven\"",
+            "subtitle": "The first responses to america's most famous poem",
+            "author": "Paul Lewis",
+            "isbn": "",
+            "mms": "9928793272206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "American literature",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "De Drake à Chatwin",
+            "subtitle": "Rhétoriques de la découverte",
+            "author": "Frédéric Regard",
+            "isbn": "9782847884197",
+            "mms": "9928794533106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794533106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782847884197-M.jpg?default=false"
+            ],
+            "area": "English literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794533106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "AFTER LIFE",
+            "subtitle": "Selected poems",
+            "author": "PATRICIA CARLIN",
+            "isbn": "",
+            "mms": "9928792409606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792409606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "American literature",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792409606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Polskie przekłady Shakespeare'a w XIX wieku. Część II, Wybór tekstów",
+            "subtitle": "",
+            "author": "Anna Cetera-Włodarczyk",
+            "isbn": "9788323538981",
+            "mms": "9928794504606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794504606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9788323538981-M.jpg?default=false"
+            ],
+            "area": "English literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794504606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Brillo",
+            "subtitle": "",
+            "author": "Paul E. Cunningham",
+            "isbn": "9781956921540",
+            "mms": "9928792409406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792409406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9781956921540-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792409406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Emily Dickinson",
+            "subtitle": "Éclipses du sens",
+            "author": "Agnès Derail-Imbert",
+            "isbn": "9782728809882",
+            "mms": "9928794479906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794479906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782728809882-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794479906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Cataclysm moves me I regret to say",
+            "subtitle": "Poems",
+            "author": "Stephanie Yue Duhem",
+            "isbn": "",
+            "mms": "9928792409306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792409306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "American literature",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792409306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Shakespeare au XXe siècle",
+            "subtitle": "Mises en scène, mises en perspective de King Richard II",
+            "author": "Pascale Drouet",
+            "isbn": "9782753527126",
+            "mms": "9928794462906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794462906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782753527126-M.jpg?default=false"
+            ],
+            "area": "English literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794462906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Hackles",
+            "subtitle": "Poems",
+            "author": "Makayla Danielle Gay",
+            "isbn": "",
+            "mms": "9928792409206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792409206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "American literature",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792409206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Studies on Louis MacNeice",
+            "subtitle": "",
+            "author": "Wynne Hellegouarc'h Jacqueline Genet",
+            "isbn": "9782841334414",
+            "mms": "9928794460006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794460006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782841334414-M.jpg?default=false"
+            ],
+            "area": "English literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794460006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "After party",
+            "subtitle": "",
+            "author": "Morna Young",
+            "isbn": "9781350675735",
+            "mms": "9928789518906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781350675735/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781350675735-M.jpg?default=false"
+            ],
+            "area": "English literature",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Transmission and Transgression",
+            "subtitle": "Cultural challenges in early modern England",
+            "author": "François-Xavier Adam",
+            "isbn": "",
+            "mms": "9928794400906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794400906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "English literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794400906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "As far as we know",
+            "subtitle": "",
+            "author": "Sam Ward",
+            "isbn": "9781350670044",
+            "mms": "9928789518806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781350670044/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781350670044-M.jpg?default=false"
+            ],
+            "area": "English literature",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Poèmes du Cycle de Rowley",
+            "subtitle": "",
+            "author": "Thomas Chatterton",
+            "isbn": "9782843103803",
+            "mms": "9928794396006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794396006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782843103803-M.jpg?default=false"
+            ],
+            "area": "English literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794396006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The Methuen Drama anthology of Native American plays",
+            "subtitle": "Indigenous spaces",
+            "author": "Courtney Elkin Mohler",
+            "isbn": "9781350514546",
+            "mms": "9928789518706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781350514546/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781350514546-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Enfers et délices à la Renaissance",
+            "subtitle": "",
+            "author": "Claire Balderman",
+            "isbn": "9782878548594",
+            "mms": "9928794392106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794392106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782878548594-M.jpg?default=false"
+            ],
+            "area": "English literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794392106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Reparations",
+            "subtitle": "",
+            "author": "Maryam Garad",
+            "isbn": "9781350668379",
+            "mms": "9928789518606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781350668379/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781350668379-M.jpg?default=false"
+            ],
+            "area": "English literature",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "La influencia de Os Lusíadas de Camões en la épica en castellano (1578-1627)",
+            "subtitle": "",
+            "author": "Cidália Alves dos Santos",
+            "isbn": "9789892613208",
+            "mms": "9928794377506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794377506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9789892613208-M.jpg?default=false"
+            ],
+            "area": "English literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794377506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "A slow fire",
+            "subtitle": "",
+            "author": "Simon Stephens",
+            "isbn": "9781350671966",
+            "mms": "9928789518506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781350671966/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781350671966-M.jpg?default=false"
+            ],
+            "area": "English literature",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Jane Austen",
+            "subtitle": "Reflections of a Reader",
+            "author": "Nora Bartlett",
+            "isbn": "",
+            "mms": "9928794262806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794262806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "American literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794262806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Air ball",
+            "subtitle": "",
+            "author": "Molly Ledbetter",
+            "isbn": "9781733408271",
+            "mms": "9928789518406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781733408271/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781733408271-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Roy & me",
+            "subtitle": "This is not a memoir",
+            "author": "Maurice Yacowar",
+            "isbn": "9786612953231",
+            "mms": "9928794227106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794227106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9786612953231/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9786612953231-M.jpg?default=false"
+            ],
+            "area": "Canadian literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794227106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The book of embers",
+            "subtitle": "",
+            "author": "Kelly Puig",
+            "isbn": "",
+            "mms": "9928789518306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "American literature",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Les Affamées et autres nouvelles",
+            "subtitle": "",
+            "author": "Patricia Eakins",
+            "isbn": "9782843103810",
+            "mms": "9928794226506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794226506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782843103810-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794226506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Call the necromancer",
+            "subtitle": "",
+            "author": "Leia Penina Wilson",
+            "isbn": "9780900575280",
+            "mms": "9928789518206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780900575280/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780900575280-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Filigrane",
+            "subtitle": "Percorsi nell’opera critica di Caroline Patey",
+            "author": "Sara Sullam",
+            "isbn": "9788855267090",
+            "mms": "9928794199606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794199606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9788855267090-M.jpg?default=false"
+            ],
+            "area": "English literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794199606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        }
+    ]
+}

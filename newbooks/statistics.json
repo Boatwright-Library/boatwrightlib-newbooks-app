@@ -1,0 +1,708 @@
+{
+    "subject": "Statistics",
+    "generated": "2026-12-16T15:24:32-05:00",
+    "count": 40,
+    "items": [
+        {
+            "title": "Time series analysis",
+            "subtitle": "New insights",
+            "author": "Rifaat Abdalla",
+            "isbn": "",
+            "mms": "9928794882006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794882006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794882006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Vortex Dynamics",
+            "subtitle": "From Physical to Mathematical Aspects",
+            "author": "Ilkay Bakirtas",
+            "isbn": "",
+            "mms": "9928794713206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794713206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794713206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Gyroscopes",
+            "subtitle": "Principles and applications",
+            "author": "Xuye Zhuang",
+            "isbn": "9781789850581",
+            "mms": "9928794691706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794691706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781789850581/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781789850581-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794691706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Selected Papers from the 14th Estuarine and Coastal Modeling Conference",
+            "subtitle": "",
+            "author": "Multidisciplinary Digital Publishing Institute",
+            "isbn": "",
+            "mms": "9928794646006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794646006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794646006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Anwendung der Total-Least-Squares-Technik bei geodätischen Problemstellungen",
+            "subtitle": "",
+            "author": "Stephan Kupferer",
+            "isbn": "",
+            "mms": "9928794626406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794626406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794626406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Theoretical and Computational Research in Various Scheduling Models",
+            "subtitle": "",
+            "author": "Chin-Chia Wu",
+            "isbn": "",
+            "mms": "9928794557506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794557506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794557506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Fundamental Research and Application of Droplet Dynamics",
+            "subtitle": "",
+            "author": "Hongliang Luo",
+            "isbn": "",
+            "mms": "9928794508406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794508406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794508406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Mechanics and Analysis of Advanced Materials and Structures",
+            "subtitle": "",
+            "author": "Sanichiro Yoshida",
+            "isbn": "",
+            "mms": "9928794433206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794433206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794433206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "MaxEnt 2019-Proceedings, 2019, MaxEnt 2019The 39th International Workshop on Bayesian Inference and Maximum Entropy Methods in Science and Engineering",
+            "subtitle": "",
+            "author": "Udo Von Toussaint",
+            "isbn": "",
+            "mms": "9928794376906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794376906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794376906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Elementos básicos de estadística descriptiva para el análisis de datos",
+            "subtitle": "",
+            "author": "Gabriel Jaime Posada Hernández",
+            "isbn": "9789588943053",
+            "mms": "9928794308606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794308606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9789588943053-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794308606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Fuzzy Logic and Soft Computing",
+            "subtitle": "Dedicated to the Centenary of the Birth of Lotfi A. Zadeh (1921-2017)",
+            "author": "Ioan Dzitac",
+            "isbn": "",
+            "mms": "9928794274206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794274206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794274206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Boundary layer flows",
+            "subtitle": "Theory, applications and numerical methods",
+            "author": "Vallampati Ramachandra Prasad",
+            "isbn": "9781839681868",
+            "mms": "9928794258406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794258406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781839681868/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781839681868-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794258406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Un bisogno di complementarità",
+            "subtitle": "Il carteggio Cassola-Fortini",
+            "author": "a cura di Giada Perciballi",
+            "isbn": "",
+            "mms": "9928794048906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794048906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794048906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Spatial Analysis for Landscape Changes",
+            "subtitle": "",
+            "author": "Dario Gioia",
+            "isbn": "",
+            "mms": "9928794027806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794027806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794027806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Probability, Combinatorics and Control",
+            "subtitle": "",
+            "author": "Andrey Kostogryzov",
+            "isbn": "",
+            "mms": "9928793941806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793941806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793941806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Forecasting in Mathematics",
+            "subtitle": "Recent advances, new perspectives and applications",
+            "author": "Abdo Abou Jaoude",
+            "isbn": "",
+            "mms": "9928793941006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793941006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793941006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "La population réunionnaise",
+            "subtitle": "Analyse démographique",
+            "author": "Frédéric Sandron",
+            "isbn": "9782709917841",
+            "mms": "9928793909406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793909406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782709917841-M.jpg?default=false"
+            ],
+            "area": "Statistics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793909406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Vortex dynamics theories and applications",
+            "subtitle": "",
+            "author": "Zambri Harun",
+            "isbn": "9781839626173",
+            "mms": "9928793736106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793736106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781839626173/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781839626173-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793736106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Wprowadzenie do analizy wariancji z czynnikami losowymi",
+            "subtitle": "",
+            "author": "Katarzyna Grzeszkiewicz-Radulska",
+            "isbn": "9788383311777",
+            "mms": "9928793688706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793688706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9788383311777-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793688706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Die Mechanik der Pressekonzentration",
+            "subtitle": "",
+            "author": "Ulrich Nussberger",
+            "isbn": "9783111690087",
+            "mms": "9928793541806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793541806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783111690087/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783111690087-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793541806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Probability and Stochastic Processes with Applications to Communications, Systems and Networks",
+            "subtitle": "",
+            "author": "Gurami Tsitsiashvili",
+            "isbn": "9783036564869",
+            "mms": "9928793468406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793468406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9783036564869-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793468406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Torsion-Gravity and Spinors in Fundamental Theoretical Physics",
+            "subtitle": "",
+            "author": "Luca Fabbri",
+            "isbn": "",
+            "mms": "9928792888606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792888606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792888606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "ADSO 3.20. mode d’emploi",
+            "subtitle": "",
+            "author": "Alain Dubus",
+            "isbn": "9782757434499",
+            "mms": "9928792862506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792862506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782757434499-M.jpg?default=false"
+            ],
+            "area": "Statistics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792862506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Gouverner par les données?",
+            "subtitle": "Pour une sociologie politique du numérique",
+            "author": "Anaïs Theviot",
+            "isbn": "",
+            "mms": "9928792815006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792815006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792815006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Die Reaktionskinetik des Gipsabbindens",
+            "subtitle": "Makroskopische Reaktionsraten und Mechanismen in molekularem Masstab",
+            "author": "Lars Niemann",
+            "isbn": "",
+            "mms": "9928792684406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792684406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792684406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Multiculturalismo alla francese?",
+            "subtitle": "Dalla colonizzazione all’immigrazione",
+            "author": "Dino Costantini",
+            "isbn": "9788884533500",
+            "mms": "9928792656206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792656206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9788884533500/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9788884533500-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792656206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Spatial Variability in Environmental Science",
+            "subtitle": "Patterns, Processes, and Analyses",
+            "author": "John P. Tiefenbacher",
+            "isbn": "",
+            "mms": "9928792545306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792545306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792545306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Statistical Methodologies",
+            "subtitle": "",
+            "author": "Jan Peter Hessling",
+            "isbn": "9781789239980",
+            "mms": "9928792511506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792511506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781789239980/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781789239980-M.jpg?default=false"
+            ],
+            "area": "Statistics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792511506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Macht der Algorithmen",
+            "subtitle": "",
+            "author": "Thomas Grundmann",
+            "isbn": "",
+            "mms": "9928792483806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792483806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792483806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Fuzzy Logic Based in Optimization Methods and Control Systems and Its Applications",
+            "subtitle": "",
+            "author": "Ali Sadollah",
+            "isbn": "9781838817183",
+            "mms": "9928792124406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792124406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781838817183/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781838817183-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792124406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Surface Waves",
+            "subtitle": "New Trends and Developments",
+            "author": "Farzad Ebrahimi",
+            "isbn": "9781838813567",
+            "mms": "9928792121306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792121306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781838813567/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781838813567-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792121306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Principal component analysis",
+            "subtitle": "Engineering applications",
+            "author": "Parinya Sanguansat",
+            "isbn": "9789535156932",
+            "mms": "9928792115206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792115206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9789535156932/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9789535156932-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792115206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Greedy Algorithms",
+            "subtitle": "",
+            "author": "Witold Bednorz",
+            "isbn": "9789535157984",
+            "mms": "9928792111806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792111806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9789535157984/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9789535157984-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792111806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Fuzzy Controllers",
+            "subtitle": "Recent Advances in Theory and Applications",
+            "author": "Sohail Iqbal",
+            "isbn": "9789535156796",
+            "mms": "9928792106606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792106606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9789535156796/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9789535156796-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792106606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Statistics",
+            "subtitle": "Growing Data Sets and Growing Demand for Statistics",
+            "author": "Türkmen Göksel",
+            "isbn": "9781838813543",
+            "mms": "9928792095306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792095306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781838813543/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781838813543-M.jpg?default=false"
+            ],
+            "area": "Statistics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792095306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Response surface methodology in engineering",
+            "subtitle": "",
+            "author": "Palanikumar Kayaroganam",
+            "isbn": "9781839689185",
+            "mms": "9928792004006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792004006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781839689185/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781839689185-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792004006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "RF Systems, Circuits and Components",
+            "subtitle": "",
+            "author": "Mamun Bin Ibne Reaz",
+            "isbn": "9781839620966",
+            "mms": "9928791986406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928791986406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781839620966/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781839620966-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928791986406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Bayesian Inference",
+            "subtitle": "",
+            "author": "Javier Prieto Tejedor",
+            "isbn": "9789535135784",
+            "mms": "9928791984206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928791984206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9789535135784/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9789535135784-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928791984206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Hydrodynamics",
+            "subtitle": "Concepts and experiments",
+            "author": "Harry Edmar Schulz",
+            "isbn": "9789535163749",
+            "mms": "9928791955806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928791955806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9789535163749/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9789535163749-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928791955806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Nonlinear Systems and Matrix Analysis - Recent Advances in Theory and Applications",
+            "subtitle": "",
+            "author": "Peter Chen",
+            "isbn": "9781837694488",
+            "mms": "9928791948106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928791948106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781837694488/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781837694488-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928791948106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        }
+    ]
+}
