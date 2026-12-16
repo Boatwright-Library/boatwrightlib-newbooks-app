@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>New Books widget demo</title>
+<style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:980px;margin:2rem auto;padding:0 1rem;color:#222}
+code,pre{background:#f4f4f4;border-radius:4px}pre{padding:12px;overflow:auto;font-size:13px}</style></head>
+<body>
+<h1>New Books widget demo</h1>
+<p>Built from your real print and electronic sample reports (40 newest of 504 titles). On your site, <code>data-src</code> points at the JSON file the cron job writes.</p>
+
+<div class="newbooks" data-src="#demo-data" data-heading="New in Africana Studies" data-more-url="#"></div>
+
+<h2>eBooks only</h2>
+<div class="newbooks" data-src="#demo-data" data-format="electronic" data-heading="New eBooks"></div>
+
+<h2>Embed code</h2>
+<pre>&lt;div class="newbooks"
+     data-src="https://YOURSITE.com/newbooks/africana.json"
+     data-heading="New in Africana Studies"&gt;&lt;/div&gt;
+&lt;script src="https://YOURSITE.com/newbooks/newbooks-widget.js" defer&gt;&lt;/script&gt;</pre>
+
+<script type="application/json" id="demo-data">{
+    "subject": "Africana Studies",
+    "generated": "2026-12-14T17:42:00+00:00",
+    "count": 40,
+    "items": [
+        {
+            "title": "Parts and wholes",
+            "subtitle": "Spatial to modal",
+            "author": "Meg Wallace",
+            "isbn": "9781009087360",
+            "mms": "9928780148306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928780148306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781009087360/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781009087360-M.jpg?default=false"
+            ],
+            "area": "Speculative philosophy",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928780148306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Antisthène",
+            "subtitle": "Le discours propre",
+            "author": "Aldo Brancacci",
+            "isbn": "9782345001706",
+            "mms": "9928794905806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794905806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9782345001706/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9782345001706-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794905806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Wittgenstein",
+            "subtitle": "The senses of use",
+            "author": "Sandra Laugier",
+            "isbn": "9780226824574",
+            "mms": "9928780147706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928780147706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780226824574/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780226824574-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928780147706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Héraclite",
+            "subtitle": "Le temps est un enfant qui joue",
+            "author": "David Bouvier",
+            "isbn": "9782875624000",
+            "mms": "9928794899706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794899706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9782875624000/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9782875624000-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794899706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The savage anomaly",
+            "subtitle": "The power of Spinoza's metaphysics and politics",
+            "author": "Antonio Negri",
+            "isbn": "9780816618767",
+            "mms": "9928773946406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773946406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780816618767/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780816618767-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773946406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "How to Read Like You Mean It",
+            "subtitle": "",
+            "author": "Kyle Conway",
+            "isbn": "9781771993760",
+            "mms": "9928794883306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794883306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781771993760/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781771993760-M.jpg?default=false"
+            ],
+            "area": "Speculative philosophy",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794883306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Philosophy and social hope",
+            "subtitle": "",
+            "author": "Richard Rorty",
+            "isbn": "9780140262889",
+            "mms": "992249673606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma992249673606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780140262889/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780140262889-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma992249673606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Comment faire pour dire vrai?",
+            "subtitle": "Perspectives pragmatiques",
+            "author": "Éric Grillo",
+            "isbn": "9782377474769",
+            "mms": "9928794855406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794855406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9782377474769/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9782377474769-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794855406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Fear Appeal e Message Framing",
+            "subtitle": "Strategie persuasive in interazione per la promozione della salute",
+            "author": "Gianmarco Romani",
+            "isbn": "",
+            "mms": "9928794846106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794846106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Logic",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794846106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Humanistica Lovaniensia (Vol. XXII)",
+            "subtitle": "",
+            "author": "Gilbert Tournoy",
+            "isbn": "",
+            "mms": "9928794815306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794815306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794815306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Jean-Marie Guyau notre contemporain",
+            "subtitle": "",
+            "author": "Annamaria Contini",
+            "isbn": "",
+            "mms": "9928794765906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794765906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794765906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Kontingenz und Vernunft Grundlagen einer Theorie kommunikativen Handelns im Anschluss an Habermas und Merleau-Ponty Andreas Niederberger",
+            "subtitle": "",
+            "author": "Andreas Niederberger",
+            "isbn": "9783495997321",
+            "mms": "9928794765806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794765806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783495997321/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783495997321-M.jpg?default=false"
+            ],
+            "area": "Speculative philosophy",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794765806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Führt Moral unumgänglich zur Religion?: Zur Kritik der Kantischen Religionsphilosophie bei Jürgen Habermas - eine Entgegnung",
+            "subtitle": "",
+            "author": "Rudolf Langthaler",
+            "isbn": "",
+            "mms": "9928794740406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794740406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794740406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Cinq types de paix",
+            "subtitle": "Une histoire des plans de pacification perpétuelle : XVIIe-XXe siècles",
+            "author": "Bruno Arcidiacono",
+            "isbn": "9782940549030",
+            "mms": "9928794701406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794701406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9782940549030/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9782940549030-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794701406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Alternativen in der Raumzeit",
+            "subtitle": "Eine Studie Zur Philosophischen Anwendung Multimodaler Aussagenlogiken",
+            "author": "Niko Strobach",
+            "isbn": "9783832582074",
+            "mms": "9928794699606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794699606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783832582074/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783832582074-M.jpg?default=false"
+            ],
+            "area": "Speculative philosophy",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794699606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Einführung in Die Aussagenlogik",
+            "subtitle": "",
+            "author": "Elena Tatievskaia",
+            "isbn": "9783832581923",
+            "mms": "9928794699406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794699406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783832581923/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783832581923-M.jpg?default=false"
+            ],
+            "area": "Logic",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794699406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Dimensionen der Erziehung und Bildung",
+            "subtitle": "",
+            "author": "Andreas Hoffmann-Ocon",
+            "isbn": "",
+            "mms": "9928794663206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794663206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794663206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Fichte et l’ontologie",
+            "subtitle": "",
+            "author": "Faustino Fabbianelli",
+            "isbn": "",
+            "mms": "9928794655606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794655606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794655606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Études philoponiennes",
+            "subtitle": "Philosopher à l'École d'Alexandrie",
+            "author": "Étienne Évrard",
+            "isbn": "9782875623751",
+            "mms": "9928794655206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794655206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9782875623751/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9782875623751-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794655206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Castoriadis et la question de la vérité",
+            "subtitle": "",
+            "author": "Philippe Caumières",
+            "isbn": "9782802804055",
+            "mms": "9928794643006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794643006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9782802804055/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9782802804055-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794643006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Homme à la bourse au cou",
+            "subtitle": "",
+            "author": "Giuliano Milani",
+            "isbn": "",
+            "mms": "9928794621806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794621806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794621806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Das Analogiedenken",
+            "subtitle": "Vorstösse in ein neues Gebiet der Rationalitätstheorie",
+            "author": "Karen Gloy",
+            "isbn": "",
+            "mms": "9928794594606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794594606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794594606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Anthropologie sceptique et modernité",
+            "subtitle": "",
+            "author": "Sylvia Giocanti",
+            "isbn": "",
+            "mms": "9928794568006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794568006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Speculative philosophy",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794568006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Iustus Lipsius Europae Lumen et Columen",
+            "subtitle": "Proceedings of the International Colloquium, Leuven, 17-19 September, 1997",
+            "author": "Gilbert Tournoy",
+            "isbn": "",
+            "mms": "9928794553106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794553106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794553106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Contre Platon, vol. 2",
+            "subtitle": "",
+            "author": "Monique Dixsaut",
+            "isbn": "9782345001522",
+            "mms": "9928794534006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794534006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9782345001522/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9782345001522-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794534006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Humanismo e ciência: antiguidade e renascimento",
+            "subtitle": "",
+            "author": "João Manuel Nunes Torrão",
+            "isbn": "",
+            "mms": "9928794462506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794462506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794462506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Death in the middle ages",
+            "subtitle": "",
+            "author": "Herman Braet",
+            "isbn": "",
+            "mms": "9928794460806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794460806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Speculative philosophy",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794460806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Annals of the History and Philosophy of Biology 23/2018",
+            "subtitle": "",
+            "author": "Universitätsverlag Göttingen",
+            "isbn": "",
+            "mms": "9928794363506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794363506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794363506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Charles Péguy",
+            "subtitle": "Note sur M. Bergson et Note conjointe sur M. Descartes",
+            "author": "Andrea Cavazzini",
+            "isbn": "",
+            "mms": "9928794344606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794344606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794344606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "10th Anniversary of Axioms",
+            "subtitle": "Logic",
+            "author": "Oscar Castillo",
+            "isbn": "",
+            "mms": "9928794302406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794302406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Logic",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794302406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Joie et liberté chez Bergson et Spinoza",
+            "subtitle": "",
+            "author": "Lionel Astesiano",
+            "isbn": "9782271142528",
+            "mms": "9928794264706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794264706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9782271142528/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9782271142528-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794264706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Die Geburt des Logos Bei Den Frühen Griechen",
+            "subtitle": "",
+            "author": "Arno Schmidt",
+            "isbn": "9783832582395",
+            "mms": "9928794260306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794260306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783832582395/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783832582395-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794260306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Descartes et la précarité du monde",
+            "subtitle": "Essai sur les ontologies cartésiennes",
+            "author": "Thibaut Gress",
+            "isbn": "9782271142108",
+            "mms": "9928794225106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794225106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9782271142108/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9782271142108-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794225106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "A filosofia transcendental e a sua crítica: idealismo - fenomenologia - hermenêutica",
+            "subtitle": "",
+            "author": "Diogo Ferrer",
+            "isbn": "9789892610498",
+            "mms": "9928794088506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794088506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9789892610498/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9789892610498-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794088506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Intorno a Jean-Luc Nancy",
+            "subtitle": "",
+            "author": "Scuola di alta formazione filosofica Seminario",
+            "isbn": "9788878854420",
+            "mms": "9928794079306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794079306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9788878854420/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9788878854420-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794079306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Ereignis und Zeit. Ontologische Grundlagen der Kausalrelationen",
+            "subtitle": "",
+            "author": "Uwe Scheffler",
+            "isbn": "9783832581893",
+            "mms": "9928794035406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794035406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783832581893/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783832581893-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794035406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Der Glanz des Logos",
+            "subtitle": "Die Philosophie der Klassiker",
+            "author": "Arno Schmidt",
+            "isbn": "9783832582371",
+            "mms": "9928794015406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794015406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783832582371/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783832582371-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794015406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Das Elend des Logos",
+            "subtitle": "Antike Philosophie Nach Aristoteles",
+            "author": "Arno Schmidt",
+            "isbn": "9783832582388",
+            "mms": "9928794015106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794015106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783832582388/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783832582388-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794015106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Antiirrationalismus. Logisch-Philosophische Aufsätze",
+            "subtitle": "",
+            "author": "Horst Wessel",
+            "isbn": "9783832581954",
+            "mms": "9928794009106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794009106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783832581954/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783832581954-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794009106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Hommage à Alexandre Kojève",
+            "subtitle": "Actes de la \" Journée A. Kojève \" du 28 janvier 2003",
+            "author": "Florence de Lussy",
+            "isbn": "9782717725957",
+            "mms": "9928793989006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793989006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9782717725957/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9782717725957-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793989006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        }
+    ]
+}</script>
+<script>/*!
+ * New Books carousel widget
+ * Reads the JSON made by build_newbooks.php. Contains no API keys.
+ *
+ * Embed:
+ *   <div class="newbooks"
+ *        data-src="https://YOURSITE.com/newbooks/africana.json"
+ *        data-heading="New in Africana Studies"></div>
+ *   <script src="https://YOURSITE.com/newbooks/newbooks-widget.js" defer><\/script>  (written <\/script> so the file can also be pasted inline)
+ *
+ * Options (all optional, as data- attributes):
+ *   data-src           JSON URL, or "#id" of a <script type="application/json"> on the page
+ *   data-heading       Heading text (default: "New: <subject>")
+ *   data-format        all | print | electronic   (default all)
+ *   data-limit         max number of books shown
+ *   data-hide-missing  "true" = drop books whose cover can't be found
+ *   data-autoplay      seconds between automatic advances (off unless set; adds a pause button)
+ *   data-more-url      link for a "See all new books" button
+ * Colors and sizes: override --nbw-accent, --nbw-card-width, etc. in your own CSS.
+ */
+(function () {
+  'use strict';
+
+  var CSS = '\
+.nbw{--nbw-accent:#7a1f2b;--nbw-text:#1d1d1f;--nbw-muted:#5f6368;--nbw-card-width:150px;--nbw-gap:18px;\
+font-family:inherit;color:var(--nbw-text);position:relative;margin:1.5rem 0}\
+.nbw *{box-sizing:border-box}\
+.nbw-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}\
+.nbw-title{font-size:1.25rem;font-weight:600;margin:0}\
+.nbw-ctrls{display:flex;gap:6px;flex-shrink:0}\
+.nbw-btn{width:38px;height:38px;border-radius:50%;border:1px solid #c9c9cf;background:#fff;color:var(--nbw-text);\
+cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:18px;line-height:1;padding:0}\
+.nbw-btn:hover:not([disabled]){border-color:var(--nbw-accent);color:var(--nbw-accent)}\
+.nbw-btn:focus-visible{outline:3px solid var(--nbw-accent);outline-offset:2px}\
+.nbw-btn[disabled]{opacity:.35;cursor:default}\
+.nbw-track{list-style:none;margin:0;padding:4px 2px 10px;display:flex;gap:var(--nbw-gap);overflow-x:auto;\
+scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:thin;overscroll-behavior-x:contain}\
+.nbw-item{flex:0 0 var(--nbw-card-width);min-width:0;max-width:var(--nbw-card-width);scroll-snap-align:start;margin:0}\
+.nbw-link{display:block;position:relative;color:inherit;text-decoration:none;border-radius:6px}\
+.nbw-link:focus-visible{outline:3px solid var(--nbw-accent);outline-offset:3px}\
+.nbw-cover{position:relative;width:100%;aspect-ratio:2/3;border-radius:4px;overflow:hidden;background:#eceae6;\
+box-shadow:0 1px 2px rgba(0,0,0,.12),0 4px 12px rgba(0,0,0,.08);transition:transform .15s ease,box-shadow .15s ease}\
+.nbw-link:hover .nbw-cover{transform:translateY(-3px);box-shadow:0 2px 4px rgba(0,0,0,.14),0 10px 20px rgba(0,0,0,.12)}\
+.nbw-cover img{width:100%;height:100%;object-fit:cover;display:block}\
+.nbw-ph{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:14px 12px;\
+color:#fff;font-size:.85rem;line-height:1.25;font-weight:600;background:var(--nbw-accent)}\
+.nbw-ph small{font-weight:400;opacity:.85;font-size:.75rem}\
+.nbw-ph:before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:rgba(0,0,0,.18)}\
+.nbw-meta{padding-top:8px}\
+.nbw-name{font-size:.9rem;font-weight:600;line-height:1.3;margin:0;display:-webkit-box;-webkit-line-clamp:3;\
+-webkit-box-orient:vertical;overflow:hidden}\
+.nbw-link:hover .nbw-name{color:var(--nbw-accent);text-decoration:underline}\
+.nbw-by{font-size:.8rem;color:var(--nbw-muted);margin:3px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}\
+.nbw-tags{display:flex;gap:4px;margin-top:6px;flex-wrap:wrap}\
+.nbw-tag{font-size:.68rem;letter-spacing:.03em;text-transform:uppercase;padding:2px 6px;border-radius:3px;\
+background:#f1efeb;color:#444;font-weight:600}\
+.nbw-tag.e{background:#e6f0f7;color:#1c4f74}\
+.nbw-more{display:inline-block;margin-top:6px;color:var(--nbw-accent);font-weight:600;font-size:.9rem}\
+.nbw-msg{color:var(--nbw-muted);font-size:.9rem;padding:8px 0}\
+.nbw-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}\
+@media (prefers-reduced-motion:reduce){.nbw-track{scroll-behavior:auto}.nbw-cover{transition:none}}';
+
+  var PLACEHOLDER_COLORS = ['#7a1f2b', '#2f5d50', '#3b4a6b', '#7a5a1f', '#5a3b6b', '#1f5f7a'];
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+
+  function injectCss() {
+    if (document.getElementById('nbw-css')) return;
+    var s = el('style');
+    s.id = 'nbw-css';
+    s.textContent = CSS;
+    document.head.appendChild(s);
+  }
+
+  function loadData(src) {
+    if (src.charAt(0) === '#') {
+      var node = document.querySelector(src);
+      return Promise.resolve(JSON.parse(node.textContent));
+    }
+    return fetch(src, { credentials: 'omit' }).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    });
+  }
+
+  function placeholder(item, idx) {
+    var ph = el('div', 'nbw-ph');
+    ph.style.background = PLACEHOLDER_COLORS[idx % PLACEHOLDER_COLORS.length];
+    ph.appendChild(el('span', null, item.title));
+    if (item.author) ph.appendChild(el('small', null, item.author));
+    ph.setAttribute('aria-hidden', 'true');
+    return ph;
+  }
+
+  // Try each cover URL in turn. Syndetics answers "no cover" with a 1x1 image, so treat tiny images as missing.
+  // The <img> is put inside the card (hidden under the placeholder) so the browser actually loads it;
+  // with loading="lazy" it waits until the card scrolls near view.
+  function setCover(box, item, idx, onMissing) {
+    var urls = (item.covers || []).slice();
+    var ph = placeholder(item, idx);
+    box.appendChild(ph);
+    function next() {
+      var old = box.querySelector('img');
+      if (old) box.removeChild(old);
+      if (!urls.length) { setTimeout(onMissing, 0); return; }
+      var img = document.createElement('img');
+      img.alt = '';                       // the title is already in the link text
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      img.style.position = 'absolute';
+      img.style.inset = '0';
+      img.style.opacity = '0';
+      img.onload = function () {
+        if (img.naturalWidth < 20 || img.naturalHeight < 20) return next();
+        img.style.opacity = '1';
+        if (ph.parentNode) ph.parentNode.removeChild(ph);
+      };
+      img.onerror = next;
+      img.src = urls.shift();
+      box.appendChild(img);
+    }
+    next();
+  }
+
+  function build(root) {
+    var o = root.dataset;
+    var src = o.src;
+    if (!src) return;
+    root.classList.add('nbw');
+    root.innerHTML = '<p class="nbw-msg">Loading new books…</p>';
+
+    loadData(src).then(function (data) {
+      var fmt = (o.format || 'all').toLowerCase();
+      var items = (data.items || []).filter(function (it) {
+        return fmt === 'all' || (it.formats || []).indexOf(fmt) !== -1;
+      });
+      if (o.limit) items = items.slice(0, parseInt(o.limit, 10));
+      root.innerHTML = '';
+
+      var headingText = o.heading || ('New: ' + (data.subject || 'books'));
+      var head = el('div', 'nbw-head');
+      var h = el('h2', 'nbw-title', headingText);
+      h.id = 'nbw-' + Math.random().toString(36).slice(2, 9);
+      var ctrls = el('div', 'nbw-ctrls');
+      var prev = el('button', 'nbw-btn', '‹');
+      var next = el('button', 'nbw-btn', '›');
+      prev.type = next.type = 'button';
+      prev.setAttribute('aria-label', 'Previous books');
+      next.setAttribute('aria-label', 'Next books');
+      head.appendChild(h);
+      root.appendChild(head);
+
+      if (!items.length) {
+        root.appendChild(el('p', 'nbw-msg', 'No new books right now — check back soon.'));
+        return;
+      }
+
+      var track = el('ul', 'nbw-track');
+      track.setAttribute('aria-labelledby', h.id);
+      track.tabIndex = 0;   // lets keyboard users scroll it with arrow keys
+
+      items.forEach(function (it, idx) {
+        var li = el('li', 'nbw-item');
+        var link = el(it.url ? 'a' : 'div', 'nbw-link');
+        if (it.url) { link.href = it.url; link.target = '_blank'; link.rel = 'noopener'; }
+
+        var cover = el('div', 'nbw-cover');
+        setCover(cover, it, idx, function () {
+          if (o.hideMissing === 'true') { li.remove(); update(); }
+        });
+
+        var meta = el('div', 'nbw-meta');
+        meta.appendChild(el('p', 'nbw-name', it.title + (it.subtitle ? ': ' + it.subtitle : '')));
+        if (it.author) meta.appendChild(el('p', 'nbw-by', it.author));
+        var tags = el('div', 'nbw-tags');
+        (it.formats || []).forEach(function (f) {
+          tags.appendChild(el('span', 'nbw-tag' + (f === 'electronic' ? ' e' : ''), f === 'electronic' ? 'eBook' : 'Print'));
+        });
+        meta.appendChild(tags);
+        if (it.url) link.appendChild(el('span', 'nbw-sr', ' (opens in new tab)'));
+
+        link.insertBefore(cover, link.firstChild);
+        link.appendChild(meta);
+        li.appendChild(link);
+        track.appendChild(li);
+      });
+
+      function step() {
+        var first = track.querySelector('.nbw-item');
+        if (!first) return track.clientWidth;
+        var gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+        var per = first.getBoundingClientRect().width + gap;
+        return Math.max(per, Math.floor(track.clientWidth / per) * per);
+      }
+      function atEnd() { return track.scrollLeft + track.clientWidth >= track.scrollWidth - 4; }
+      function update() {
+        prev.disabled = track.scrollLeft <= 4;
+        next.disabled = atEnd();
+      }
+      prev.addEventListener('click', function () { track.scrollBy({ left: -step() }); });
+      next.addEventListener('click', function () { track.scrollBy({ left: step() }); });
+      track.addEventListener('scroll', function () { window.requestAnimationFrame(update); }, { passive: true });
+      window.addEventListener('resize', update);
+
+      // Optional autoplay, with a pause button. Off for people who prefer reduced motion.
+      var secs = parseFloat(o.autoplay);
+      if (secs > 0 && !reduceMotion) {
+        var paused = false, hovering = false;
+        var pause = el('button', 'nbw-btn', '❚❚');
+        pause.type = 'button';
+        pause.style.fontSize = '12px';
+        pause.setAttribute('aria-label', 'Pause automatic scrolling');
+        pause.addEventListener('click', function () {
+          paused = !paused;
+          pause.textContent = paused ? '▶' : '❚❚';
+          pause.setAttribute('aria-label', paused ? 'Start automatic scrolling' : 'Pause automatic scrolling');
+        });
+        ctrls.appendChild(pause);
+        root.addEventListener('mouseenter', function () { hovering = true; });
+        root.addEventListener('mouseleave', function () { hovering = false; });
+        root.addEventListener('focusin', function () { hovering = true; });
+        root.addEventListener('focusout', function () { hovering = false; });
+        setInterval(function () {
+          if (paused || hovering || document.hidden) return;
+          if (atEnd()) track.scrollTo({ left: 0 }); else track.scrollBy({ left: step() });
+        }, secs * 1000);
+      }
+
+      ctrls.appendChild(prev);
+      ctrls.appendChild(next);
+      head.appendChild(ctrls);
+      root.appendChild(track);
+
+      if (o.moreUrl) {
+        var more = el('a', 'nbw-more', 'See all new books →');
+        more.href = o.moreUrl;
+        root.appendChild(more);
+      }
+      update();
+    }).catch(function () {
+      root.innerHTML = '';
+      root.appendChild(el('p', 'nbw-msg', 'New books are unavailable right now.'));
+    });
+  }
+
+  function init() {
+    injectCss();
+    var roots = document.querySelectorAll('.newbooks[data-src]:not(.nbw)');
+    for (var i = 0; i < roots.length; i++) build(roots[i]);
+  }
+
+  window.NewBooksWidget = { init: init };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+</script>
+</body></html>

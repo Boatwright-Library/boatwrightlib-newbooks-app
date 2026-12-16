@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>New Books widget: local preview</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:1000px;margin:2rem auto;padding:0 1rem;color:#222}
+.bar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:12px;background:#f4f4f4;border-radius:6px}
+label{font-weight:600} select{font:inherit;padding:4px}
+.meta{color:#666;font-size:.9rem}
+code{background:#f4f4f4;padding:1px 4px;border-radius:3px}
+</style></head>
+<body>
+<h1>New Books: local preview</h1>
+<p class="meta">Reads <code>build/out/</code> from the build script. Serve the repo with
+<code>php -S localhost:8000 -t .</code> and open <code>http://localhost:8000/dev/preview.html</code>.</p>
+
+<div class="bar">
+  <label for="subj">Subject</label> <select id="subj"></select>
+  <label for="fmt">Format</label>
+  <select id="fmt"><option value="all">All</option><option value="print">Print</option><option value="electronic">eBooks</option></select>
+  <label><input type="checkbox" id="hide"> Hide missing covers</label>
+  <span class="meta" id="info"></span>
+</div>
+<div id="slot"></div>
+
+<script src="../public/newbooks/newbooks-widget.js"></script>
+<script>
+(function () {
+  var subj = document.getElementById('subj'), fmt = document.getElementById('fmt'),
+      hide = document.getElementById('hide'), slot = document.getElementById('slot'), info = document.getElementById('info');
+  var base = '../build/out/';
+
+  function render() {
+    var src = base + subj.value + '.json';
+    slot.innerHTML = '';
+    var d = document.createElement('div');
+    d.className = 'newbooks';
+    d.dataset.src = src;
+    d.dataset.format = fmt.value;
+    if (hide.checked) d.dataset.hideMissing = 'true';
+    slot.appendChild(d);
+    NewBooksWidget.init();
+    fetch(src).then(function (r) { return r.json(); }).then(function (j) {
+      info.textContent = j.count + ' items · generated ' + new Date(j.generated).toLocaleString();
+    }).catch(function () { info.textContent = ''; });
+  }
+
+  fetch(base + 'index.json').then(function (r) {
+    if (!r.ok) throw new Error();
+    return r.json();
+  }).then(function (idx) {
+    Object.keys(idx.subjects).forEach(function (k) {
+      var o = document.createElement('option'); o.value = k; o.textContent = idx.subjects[k]; subj.appendChild(o);
+    });
+    var want = location.hash.slice(1);
+    if (want && idx.subjects[want]) subj.value = want;
+    render();
+  }).catch(function () {
+    slot.innerHTML = '<p>No <code>build/out/index.json</code> yet. Run the build script first:<br>' +
+      '<code>php server/build_newbooks.php dev/config.fixtures.php</code> (offline sample) or ' +
+      '<code>php server/build_newbooks.php dev/config.dev.php</code> (real reports).</p>';
+  });
+  subj.onchange = function () { location.hash = subj.value; render(); };
+  fmt.onchange = hide.onchange = render;
+})();
+</script>
+</body></html>

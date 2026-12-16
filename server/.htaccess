@@ -1,0 +1,7 @@
+# This folder holds the API key. It belongs OUTSIDE public_html.
+# If it ever ends up inside public_html by mistake, refuse every web request.
+Require all denied
+<IfModule !mod_authz_core.c>
+  Order allow,deny
+  Deny from all
+</IfModule>

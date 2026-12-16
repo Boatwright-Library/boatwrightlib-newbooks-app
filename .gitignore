@@ -1,0 +1,27 @@
+# ---- Secrets: never commit ----
+server/config.php
+config.php
+server/reports*.md
+reports.md
+*API CALLS*
+*.env
+.env*
+secrets*
+
+# ---- Generated / local ----
+server/*.log
+server/cover-cache.json
+*.log
+public/newbooks/*.json
+build/
+/data/
+/site/
+alma-reports/
+*.xml
+!dev/fixtures/*.xml
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

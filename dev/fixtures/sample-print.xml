@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<report><QueryResult><ResumptionToken>TESTTOKEN</ResumptionToken><IsFinished>true</IsFinished><ResultXml>
+<rowset xmlns="urn:schemas-microsoft-com:xml-analysis:rowset">
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:saw-sql="urn:saw-sql" targetNamespace="urn:schemas-microsoft-com:xml-analysis:rowset">
+<xsd:complexType name="Row"><xsd:sequence>
+<xsd:element name="Column0" type="xsd:string" saw-sql:columnHeading="Author"/>
+<xsd:element name="Column1" type="xsd:string" saw-sql:columnHeading="MMS Id"/>
+<xsd:element name="Column2" type="xsd:string" saw-sql:columnHeading="Title (Complete)"/>
+<xsd:element name="Column3" type="xsd:string" saw-sql:columnHeading="CASE WHEN ISBN Valid THEN ISBN ELSE 'NO ISBN Valid' END"/>
+<xsd:element name="Column4" type="xsd:string" saw-sql:columnHeading="Group1 (Holdings)"/>
+</xsd:sequence></xsd:complexType></xsd:schema>
+<Row><Column0>Laugier, Sandra, author.</Column0><Column1>991012345670006431</Column1><Column2>Wittgenstein : the senses of use / Sandra Laugier.</Column2><Column3>9780226000000</Column3><Column4>Philosophy (General)</Column4></Row>
+<Row><Column0>Morrison, Toni, 1931-2019, author.</Column0><Column1>991012345680006431</Column1><Column2>Beloved : a novel / Toni Morrison.</Column2><Column3>9781400033416</Column3><Column4>American literature</Column4></Row>
+<Row><Column0></Column0><Column1>991012345690006431</Column1><Column2>Black feminist thought / edited by Patricia Hill Collins ; foreword by X.</Column2><Column3>NO ISBN Valid</Column3><Column4>Sociology</Column4></Row>
+</rowset></ResultXml></QueryResult></report>

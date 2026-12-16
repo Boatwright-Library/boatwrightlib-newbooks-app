@@ -1,0 +1,21 @@
+#!/bin/sh
+# Refuse commits that would add an Alma API key or the private config file.
+# Enable once per clone:  git config core.hooksPath .githooks
+
+fail=0
+
+if git diff --cached --name-only | grep -Eiq '(^|/)(config\.php|reports[^/]*\.md|[^/]*api calls[^/]*)$'; then
+  echo "pre-commit: config.php / reports.md hold API keys and must not be committed." >&2
+  fail=1
+fi
+
+# Any added line with apikey=<something real> or an Authorization: apikey header value.
+if git diff --cached -U0 --no-color | grep -E '^\+' | grep -v '^+++' \
+   | grep -Ei "apikey[=:\"' ]+[A-Za-z0-9_-]{12,}|api_?key['\"]?[[:space:]]*=>[[:space:]]*['\"][^'\"]{8,}" \
+   | grep -qv 'YOUR_KEY'; then
+  echo "pre-commit: staged changes contain what looks like an Alma API key (apikey=...)." >&2
+  echo "Keep the key in server/config.php only; feeds.php needs report paths, not keyed URLs." >&2
+  fail=1
+fi
+
+[ $fail -eq 0 ] || { echo "Commit blocked. (Bypass only if you're sure: git commit --no-verify)" >&2; exit 1; }

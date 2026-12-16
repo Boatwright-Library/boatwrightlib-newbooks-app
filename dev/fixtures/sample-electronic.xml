@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<report><QueryResult><ResumptionToken>TESTTOKEN</ResumptionToken><IsFinished>true</IsFinished><ResultXml>
+<rowset xmlns="urn:schemas-microsoft-com:xml-analysis:rowset">
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:saw-sql="urn:saw-sql" targetNamespace="urn:schemas-microsoft-com:xml-analysis:rowset">
+<xsd:complexType name="Row"><xsd:sequence>
+<xsd:element name="Column0" type="xsd:string" saw-sql:columnHeading="Author"/>
+<xsd:element name="Column1" type="xsd:string" saw-sql:columnHeading="MMS Id"/>
+<xsd:element name="Column2" type="xsd:string" saw-sql:columnHeading="Title (Complete)"/>
+<xsd:element name="Column3" type="xsd:string" saw-sql:columnHeading="CASE WHEN ISBN Valid THEN ISBN ELSE 'NO ISBN Valid' END"/>
+<xsd:element name="Column4" type="xsd:string" saw-sql:columnHeading="Group1"/>
+</xsd:sequence></xsd:complexType></xsd:schema>
+<Row><Column0>Morrison, Toni, author.</Column0><Column1>991099999990006431</Column1><Column2>Beloved [electronic resource] : a novel / Toni Morrison.</Column2><Column3>9781400033416</Column3><Column4>American literature</Column4></Row>
+<Row><Column0>Bartos&#204;&#140;, Jan, author.</Column0><Column1>991099999980006431</Column1><Column2>Cri&#204;&#129;tica de la razo&#204;&#129;n / Jan Bartos.</Column2><Column3>9780262046305</Column3><Column4>Philosophy (General)</Column4></Row>
+</rowset></ResultXml></QueryResult></report>
