@@ -1,0 +1,310 @@
+NEW BOOKS WIDGET: LIBGUIDES EMBED CODES
+=======================================
+
+How to add one to a guide:
+  1. Edit the guide. In the box where you want it: Add / Reorder -> Media / Widget.
+  2. Name it (e.g. "New Books - Finance") and paste the code into the Embed Code field.
+  3. Save, then check it with Preview or on the published guide.
+  Use Media / Widget, not a Rich Text box (Rich Text may strip the script).
+  Saved widgets go to the Asset library: on other guides use Add / Reorder -> Reuse Existing Content.
+
+Optional extras (add inside the <div ...> tag):
+  data-format="electronic"     only ebooks   (or "print")
+  data-limit="12"              show at most 12 books
+  data-hide-missing="true"     drop books without a cover
+  data-autoplay="6"            auto-advance every 6 seconds (adds a pause button)
+  data-more-url="https://..."  adds a "See all new books" link
+  The heading text can be changed freely. Two widgets on one page are fine.
+
+The lists update every morning. If a subject heading is renamed in server/subjects.md,
+its file name changes and the embed code below must be updated.
+
+36 subjects
+
+------------------------------------------------------------------------
+Africana Studies
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/africana-studies.json"
+     data-heading="New in Africana Studies"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+American Studies
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/american-studies.json"
+     data-heading="New in American Studies"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Anthropology
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/anthropology.json"
+     data-heading="New in Anthropology"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Art and Art History
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/art-and-art-history.json"
+     data-heading="New in Art and Art History"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Biology
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/biology.json"
+     data-heading="New in Biology"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Business Administration
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/business-administration.json"
+     data-heading="New in Business Administration"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Chemistry
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/chemistry.json"
+     data-heading="New in Chemistry"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Classical Studies
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/classical-studies.json"
+     data-heading="New in Classical Studies"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Computer Science
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/computer-science.json"
+     data-heading="New in Computer Science"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Dance
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/dance.json"
+     data-heading="New in Dance"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Economics
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/economics.json"
+     data-heading="New in Economics"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Education
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/education.json"
+     data-heading="New in Education"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+English
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/english.json"
+     data-heading="New in English"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Environmental Studies
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/environmental-studies.json"
+     data-heading="New in Environmental Studies"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Finance
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/finance.json"
+     data-heading="New in Finance"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Geography
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/geography.json"
+     data-heading="New in Geography"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Global Studies
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/global-studies.json"
+     data-heading="New in Global Studies"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Healthcare Studies
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/healthcare-studies.json"
+     data-heading="New in Healthcare Studies"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+History
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/history.json"
+     data-heading="New in History"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+International Business
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/international-business.json"
+     data-heading="New in International Business"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Languages, Literature, and Cultures
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/languages-literature-and-cultures.json"
+     data-heading="New in Languages, Literature, and Cultures"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Latin American & Iberian Studies
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/latin-american-iberian-studies.json"
+     data-heading="New in Latin American &amp; Iberian Studies"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Linguistics
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/linguistics.json"
+     data-heading="New in Linguistics"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Marketing
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/marketing.json"
+     data-heading="New in Marketing"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Mathematics
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/mathematics.json"
+     data-heading="New in Mathematics"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Military Science
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/military-science.json"
+     data-heading="New in Military Science"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Music
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/music.json"
+     data-heading="New in Music"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Philosophy
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/philosophy.json"
+     data-heading="New in Philosophy"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Physics
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/physics.json"
+     data-heading="New in Physics"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Political Science
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/political-science.json"
+     data-heading="New in Political Science"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Psychology
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/psychology.json"
+     data-heading="New in Psychology"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Religion
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/religion.json"
+     data-heading="New in Religion"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Rhetoric
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/rhetoric.json"
+     data-heading="New in Rhetoric"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Sociology
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/sociology.json"
+     data-heading="New in Sociology"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Statistics
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/statistics.json"
+     data-heading="New in Statistics"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
+
+------------------------------------------------------------------------
+Gender and Sexuality Studies
+------------------------------------------------------------------------
+<div class="newbooks"
+     data-src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/gender-and-sexuality-studies.json"
+     data-heading="New in Gender and Sexuality Studies"></div>
+<script src="https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/newbooks-widget.js" defer></script>
