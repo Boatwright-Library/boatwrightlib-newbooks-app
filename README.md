@@ -91,6 +91,8 @@ again. Ask Syndetics to authorize your LibGuides domain so covers appear.
 | `data-hide-missing` | `true` | Drop books with no cover found |
 | `data-autoplay` | `6` | Auto-advance every 6 s (adds a pause button; off for reduced-motion users) |
 | `data-more-url` | `https://…` | "See all new books" link |
+| `data-heading-level` | `3` or `none` | Heading level (default 2). Use `3` under a LibGuides box title, or `none` to drop the visible heading (the list keeps its name for screen readers) |
+| `data-new-tab` | `false` | Open books in the same tab (default: new tab, marked with an icon and screen-reader text) |
 
 Colors: `.newbooks { --nbw-accent: #003a70; --nbw-card-width: 140px; }` in your own CSS.
 
