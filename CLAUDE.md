@@ -196,5 +196,8 @@ it in a normal browser. Claude's in-app file preview blocks outside images, so c
 - [ ] Ask Syndetics to authorize the production domain(s).
 - [ ] Tighten `Access-Control-Allow-Origin` once the embed domain is known.
 - [x] Subject list: 36 subjects in server/subjects.md (keyless, limit=1000).
-- [ ] Push to GitHub (ideally an org), add `ALMA_API_KEY` secret, set Pages source to GitHub Actions, run once.
-      The workflow has not run on GitHub yet; `ci-build.sh` was tested locally with fixtures.
+- [x] Live on GitHub Pages (Dec 16 2026): repo Boatwright-Library/boatwrightlib-newbooks-app (public, org secret
+      ALMA_API_KEY shared with it). Site: https://boatwright-library.github.io/boatwrightlib-newbooks-app/newbooks/<slug>.json
+      First full run ~10 min; with cover cache ~8 min (mostly Alma Analytics time). All 36 subjects, 40 items each.
+- [ ] Reports have no date column yet → MMS-ID ordering. Adding dates + a recent-date filter also speeds up runs.
+- Pushing: the local git CLI has no GitHub credentials; the user pushes with GitHub Desktop.
