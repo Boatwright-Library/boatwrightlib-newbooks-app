@@ -33,7 +33,7 @@ Syndetics (client=urich, generic icon filtered server-side)  →  Open Library  
 | `server/.htaccess` | `Require all denied` (self-hosting backstop). |
 | `public/newbooks/newbooks-widget.js` | Self-contained widget, CSS injected, no dependencies. |
 | `public/newbooks/.htaccess` | Self-hosting only: CORS, 1h JSON cache, no listing. |
-| `.github/workflows/build-newbooks.yml` | Daily 10:15 UTC + manual + on push to code/subjects. Checks secret, checks out `newbooks-data` (orphan on first run), runs `ci-build.sh`, commits data, deploys Pages, fails the run if any subject failed. |
+| `.github/workflows/build-newbooks.yml` | Daily 10:15 UTC + manual + on push to code/subjects. Job `build`: checks secret, checks out `newbooks-data` (orphan on first run), runs `ci-build.sh`, commits data, uploads Pages artifact. Job `deploy` (needs build): deploy-pages, then fails if any subject failed. deploy-pages must be in a separate job or it can't find the artifact. First real run: 36 subjects, ~10 min. |
 | `ci/config.ci.php` | CI settings; key from `ALMA_API_KEY` env; data dir from `NB_DATA_DIR`; logs to stdout. |
 | `scripts/ci-build.sh DATA SITE [CONFIG]` | Build + assemble site. Exit 0 ok, 1 some subjects failed (still publish), 2 don't publish (no index.json or key-like string / the key itself found in site). |
 | `scripts/package.sh` | Bluehost zips; includes subjects.md; refuses keys/config.php/reports*.md. |

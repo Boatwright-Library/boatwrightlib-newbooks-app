@@ -1,7 +1,8 @@
 # Daily New Books build: Alma Analytics -> JSON -> GitHub Pages.
 #
 # One-time setup (repo Settings):
-#   1. Secrets and variables -> Actions -> New repository secret: ALMA_API_KEY = your Alma Analytics (read-only) key
+#   1. Secrets and variables -> Actions: ALMA_API_KEY = your Alma Analytics (read-only) key
+#      (a repository secret, or an organization secret shared with this repo)
 #   2. Pages -> Build and deployment -> Source: GitHub Actions
 # Then run it once from the Actions tab (Build new books -> Run workflow).
 #
@@ -24,32 +25,32 @@ on:
       - '.github/workflows/build-newbooks.yml'
 
 permissions:
-  contents: write                # push the newbooks-data branch
-  pages: write                   # publish to GitHub Pages
-  id-token: write                # required by deploy-pages
+  contents: read
 
 concurrency:
   group: newbooks
   cancel-in-progress: false
 
 jobs:
+  # 1. Fetch the reports, write the JSON, save it to newbooks-data, and package the site.
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    permissions:
+      contents: write            # push the newbooks-data branch
+    outputs:
+      status: ${{ steps.build.outputs.status }}
     steps:
       - name: Check the API key secret is set
         env:
           ALMA_API_KEY: ${{ secrets.ALMA_API_KEY }}
         run: |
           if [ -z "$ALMA_API_KEY" ]; then
-            echo "::error::Add the ALMA_API_KEY repository secret (Settings -> Secrets and variables -> Actions)."
+            echo "::error::Add the ALMA_API_KEY secret (Settings -> Secrets and variables -> Actions) and share it with this repo."
             exit 1
           fi
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Get the last published data
         run: |
@@ -79,8 +80,13 @@ jobs:
           scripts/ci-build.sh data site
           echo "status=$?" >> "$GITHUB_OUTPUT"
 
+      - name: Stop if the site is unsafe or empty
+        if: steps.build.outputs.status == '2'
+        run: |
+          echo "::error::Nothing was published. See the Build step."
+          exit 1
+
       - name: Save data for the next run
-        if: steps.build.outputs.status != '2'
         run: |
           cd data
           git add -A
@@ -93,25 +99,29 @@ jobs:
               commit -q -m "Update new books data"
           git push origin newbooks-data
 
-      - uses: actions/configure-pages@v5
-        if: steps.build.outputs.status != '2'
+      - uses: actions/configure-pages@v6
 
-      - uses: actions/upload-pages-artifact@v3
-        if: steps.build.outputs.status != '2'
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
+  # 2. Publish the packaged site to GitHub Pages.
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write               # deploy to Pages
+      id-token: write            # verify the deployment comes from this workflow
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - name: Publish
         id: deploy
-        if: steps.build.outputs.status != '2'
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
-      - name: Report problems
-        if: steps.build.outputs.status != '0'
+      - name: Report subjects that failed
+        if: needs.build.outputs.status == '1'
         run: |
-          if [ "${{ steps.build.outputs.status }}" = "2" ]; then
-            echo "::error::Nothing was published. See the Build step."
-          else
-            echo "::error::Some subjects failed and kept their previous list. See the Build step for which ones."
-          fi
+          echo "::error::Some subjects failed and kept their previous list. See the build job's Build step for which ones."
           exit 1
