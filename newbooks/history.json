@@ -1,6 +1,6 @@
 {
     "subject": "History",
-    "generated": "2026-12-16T16:50:54-05:00",
+    "generated": "2026-12-17T11:39:02-05:00",
     "count": 40,
     "items": [
         {
@@ -23,19 +23,21 @@
             }
         },
         {
-            "title": "Studia Universitatis Babeș-Bolyai. Historia",
-            "subtitle": "",
-            "author": "",
-            "isbn": "",
-            "mms": "9928795797906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795797906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "History (General)",
+            "title": "The Spanish cockpit",
+            "subtitle": "An eye-witness account of the political and social conflicts of the Spanish Civil War",
+            "author": "Franz Borkenau",
+            "isbn": "9780472910786",
+            "mms": "9928795904306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795904306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910786-M.jpg?default=false"
+            ],
+            "area": "History of Spain",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795797906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795904306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -58,22 +60,21 @@
             }
         },
         {
-            "title": "From Hate to Hallows: Reframing Black Church Arson",
-            "subtitle": "",
-            "author": "Todne Thomas",
-            "isbn": "9781478062981",
-            "mms": "9928795797606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795797606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Netherlanders in America",
+            "subtitle": "Dutch immigration the the United States and Canada, 1789-1950",
+            "author": "Henry Stephen Lucas",
+            "isbn": "9780472910885",
+            "mms": "9928795900806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795900806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781478062981/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781478062981-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472910885-M.jpg?default=false"
             ],
             "area": "United States",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795797606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795900806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -96,22 +97,21 @@
             }
         },
         {
-            "title": "Matraqueando Saberes",
+            "title": "Shawnese traditions",
             "subtitle": "",
-            "author": "Freddy Armando Tenorio Ordoñez",
-            "isbn": "9789587324181",
-            "mms": "9928795795006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795795006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "C. C. Trowbridge",
+            "isbn": "9780472910892",
+            "mms": "9928795900306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795900306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9789587324181/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9789587324181-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472910892-M.jpg?default=false"
             ],
-            "area": "Latin America. Spanish America",
+            "area": "America",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795795006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795900306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -134,21 +134,21 @@
             }
         },
         {
-            "title": "Oxford dictionary of national biography",
+            "title": "Student's manual to accompany The United States since 1865 by Foster Rhea Dulles",
             "subtitle": "",
-            "author": "general editor",
-            "isbn": "9780197932193",
-            "mms": "9928795778306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795778306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "Warren A. Beck",
+            "isbn": "9780472912513",
+            "mms": "9928795900206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795900206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780197932193-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472912513-M.jpg?default=false"
             ],
-            "area": "History of Great Britain",
+            "area": "United States",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795778306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795900206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -170,22 +170,21 @@
             }
         },
         {
-            "title": "In a land of aid",
-            "subtitle": "Essays on the Palestinian condition",
-            "author": "Sa'ed Atshan",
-            "isbn": "9781503648975",
-            "mms": "9928795416406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795416406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The southern frontier, 1670-1732",
+            "subtitle": "",
+            "author": "Verner W. Crane",
+            "isbn": "9780472913770",
+            "mms": "9928795897806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795897806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781503648975/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781503648975-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472913770-M.jpg?default=false"
             ],
-            "area": "History of Asia",
+            "area": "United States local history",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795416406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795897806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -208,19 +207,21 @@
             }
         },
         {
-            "title": "Slovenski izseljenci in zahodna Evropa v obdobju prve Jugoslavije",
-            "subtitle": "",
-            "author": "Marjan Drnovšek",
-            "isbn": "",
-            "mms": "9928794913206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794913206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "History of Balkan Peninsula",
+            "title": "Great Britain since 1688",
+            "subtitle": "A modern history",
+            "author": "K. B. Smellie",
+            "isbn": "9780472911066",
+            "mms": "9928795895306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795895306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911066-M.jpg?default=false"
+            ],
+            "area": "History of Great Britain",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794913206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795895306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -243,19 +244,21 @@
             }
         },
         {
-            "title": "Trama del paesaggio",
-            "subtitle": "Racconti e immagini del Grand Tour tra geografia, storia e progetto territoriale",
-            "author": "",
-            "isbn": "",
-            "mms": "9928794911806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "History of Italy",
+            "title": "A second Jacobean journal",
+            "subtitle": "Being a record of those things most talked of during the years 1607 to 1610",
+            "author": "G. B. Harrison",
+            "isbn": "9780472912308",
+            "mms": "9928795894306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795894306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472912308-M.jpg?default=false"
+            ],
+            "area": "History of Great Britain",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795894306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -278,19 +281,21 @@
             }
         },
         {
-            "title": "Dobri muslimani, moderni državljani",
-            "subtitle": "Islamski preporod med Huiji na severozahodu Kitajske = Good Muslims, modern citizens : Hui Islamic revival in Northwest China",
-            "author": "Maja Veselič",
-            "isbn": "",
-            "mms": "9928794911406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "History of Asia",
+            "title": "William Plumer's memorandum of proceedings in the United States Senate, 1803-1807",
+            "subtitle": "",
+            "author": "Everett S. Brown",
+            "isbn": "9780472910168",
+            "mms": "9928795894106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795894106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910168-M.jpg?default=false"
+            ],
+            "area": "United States",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795894106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -313,22 +318,21 @@
             }
         },
         {
-            "title": "La Facultad de Derecho de Madrid Durante la Dictadura de Primo de Rivera",
+            "title": "The Greek view of life",
             "subtitle": "",
-            "author": "José María Puyol Montero",
-            "isbn": "9788410702356",
-            "mms": "9928794907506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794907506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "G. Lowes Dickinson",
+            "isbn": "9780472913640",
+            "mms": "9928795892806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9788410702356/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9788410702356-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472913640-M.jpg?default=false"
             ],
-            "area": "History of Spain",
+            "area": "History of Greece",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794907506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -351,21 +355,21 @@
             }
         },
         {
-            "title": "D'un Regnum À L'autre. La Lotharingie, Un Espace De L'entre-deux ?",
-            "subtitle": "",
-            "author": "Tristan Martine",
-            "isbn": "9782384511365",
-            "mms": "9928794899806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794899806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The Elizabethan journals",
+            "subtitle": "Being a record of those things most talked of during the years 1591-1603",
+            "author": "G. B. Harrison",
+            "isbn": "9780472912384",
+            "mms": "9928795892406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782384511365-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472912384-M.jpg?default=false"
             ],
-            "area": "History of France",
+            "area": "History of Great Britain",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794899806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -387,21 +391,21 @@
             }
         },
         {
-            "title": "Sfinks sÅ,owiaÅ\"ski i mumia polska",
+            "title": "Aubrey's Brief lives",
             "subtitle": "",
-            "author": "Monika Rudaś-Grodzka",
-            "isbn": "9788367637725",
-            "mms": "9928794884306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794884306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "John Aubrey",
+            "isbn": "9780472912407",
+            "mms": "9928795892106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9788367637725-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472912407-M.jpg?default=false"
             ],
-            "area": "History of Poland",
+            "area": "History of Great Britain",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794884306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -424,22 +428,21 @@
             }
         },
         {
-            "title": "The wolves at my shadow",
-            "subtitle": "The story of Ingelore Rothschild",
-            "author": "edited by Darilyn Stahl Listort and Dennis Listort Ingelore Rothschild",
-            "isbn": "9781771990646",
-            "mms": "9928794881206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794881206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Soknopaiou Nesos",
+            "subtitle": "The University of Michigan excavations at Dime in 1931-34",
+            "author": "Arthur E. R. Boak",
+            "isbn": "9780472913879",
+            "mms": "9928795891606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781771990646/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781771990646-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472913879-M.jpg?default=false"
             ],
-            "area": "History of Asia",
+            "area": "History of Africa",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794881206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -459,19 +462,21 @@
             }
         },
         {
-            "title": "L'Oïkos en fête",
-            "subtitle": "Célébrations familiales et sociabilité en Grèce ancienne",
-            "author": "Florence Gherchanoc",
-            "isbn": "",
-            "mms": "9928794876806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794876806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "History of Greece",
+            "title": "Escape in Italy",
+            "subtitle": "The narrative of Lieutenant William L. Newnan United States Rangers",
+            "author": "William L. Newnan",
+            "isbn": "9780472912483",
+            "mms": "9928795889506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795889506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472912483-M.jpg?default=false"
+            ],
+            "area": "History (General)",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794876806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795889506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -494,22 +499,21 @@
             }
         },
         {
-            "title": "Política externa como ação afirmativa projeto e ação do governo Lula na África (2003-2006)",
-            "subtitle": "",
-            "author": "Irene Vida Gala",
-            "isbn": "9786589992301",
-            "mms": "9928794875706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794875706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Peloponnesian War",
+            "subtitle": "The Thomas Hobbes translation",
+            "author": "Thucydides. History of the Peloponnesian War",
+            "isbn": "9780472911295",
+            "mms": "9928795887806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795887806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9786589992301/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9786589992301-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472911295-M.jpg?default=false"
             ],
-            "area": "Latin America. Spanish America",
+            "area": "History of Greece",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794875706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795887806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -532,19 +536,21 @@
             }
         },
         {
-            "title": "Lausanne in the Turkish and World Press",
+            "title": "Preliminary report of the University of Michigan excavations at Sepphoris, Palestine, in 1931",
             "subtitle": "",
-            "author": "Mustafa Budak",
-            "isbn": "",
-            "mms": "9928794874706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794874706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "History of Balkan Peninsula",
+            "author": "Leroy Waterman",
+            "isbn": "9780472911349",
+            "mms": "9928795886306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795886306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911349-M.jpg?default=false"
+            ],
+            "area": "History of Asia",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794874706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795886306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -567,19 +573,21 @@
             }
         },
         {
-            "title": "Govor sela Vratarnica v vostočnoj Serbii v istoričeskom i areal'nom osveščenii",
-            "subtitle": "K postanovke problemy južnoslavjanskoj č-, c-zony",
-            "author": "Andrej N. Sobolev",
-            "isbn": "",
-            "mms": "9928794872206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794872206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "History of Balkan Peninsula",
+            "title": "Life in a noble household, 1641-1700",
+            "subtitle": "",
+            "author": "Gladys Scott Thomson",
+            "isbn": "9780472911356",
+            "mms": "9928795885906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911356-M.jpg?default=false"
+            ],
+            "area": "History of Great Britain",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794872206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -602,124 +610,129 @@
             }
         },
         {
-            "title": "中國與世界之多元歷史探論",
+            "title": "Studia Universitatis Babeș-Bolyai. Historia",
             "subtitle": "",
-            "author": "陳明銶",
+            "author": "",
             "isbn": "",
-            "mms": "9928794868106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794868106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "History of Asia",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794868106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "La vie religieuse au Liban sous l'Empire romain",
-            "subtitle": "",
-            "author": "Aliquot, Julien, 1977",
-            "isbn": "9782821816077",
-            "mms": "9928794863206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794863206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782821816077-M.jpg?default=false"
-            ],
-            "area": "History of Asia",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794863206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Culture, occupation et résistance en Belgique et dans le nord de la France",
-            "subtitle": "",
-            "author": "Robert Vandenbussche",
-            "isbn": "9782490296408",
-            "mms": "9928794855306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794855306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782490296408-M.jpg?default=false"
-            ],
-            "area": "History (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794855306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Völkerkunde zur NS-Zeit aus Wien (1938-1945). Band 1-Band 3, Institutionen, Biographien und Praktiken in Netzwerken",
-            "subtitle": "",
-            "author": "Verlag der Österreichischen Akademie der Wissenschaften",
-            "isbn": "",
-            "mms": "9928794853106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794853106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "History of Germany",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794853106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Et merde pour le roi d'Angleterre",
-            "subtitle": "Stéréotypes xénophobes en Europe",
-            "author": "Yves Plasseraud",
-            "isbn": "",
-            "mms": "9928794847106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794847106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "mms": "9928795797906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795797906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [],
             "area": "History (General)",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794847106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795797906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
-            "title": "The Moynihan myth",
-            "subtitle": "Race and a national icon",
-            "author": "John M. Hoberman",
-            "isbn": "9780252049453",
-            "mms": "9928794819406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794819406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "From Hate to Hallows: Reframing Black Church Arson",
+            "subtitle": "",
+            "author": "Todne Thomas",
+            "isbn": "9781478062981",
+            "mms": "9928795797606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795797606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780252049453/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780252049453-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781478062981/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781478062981-M.jpg?default=false"
             ],
             "area": "United States",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794819406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795797606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
-            "title": "L’Europe et les Turcs",
-            "subtitle": "La croisade de l’humaniste Paolo Giovio",
-            "author": "Emmanuelle Pujeau",
-            "isbn": "9782810708680",
-            "mms": "9928794816506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794816506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Matraqueando Saberes",
+            "subtitle": "",
+            "author": "Freddy Armando Tenorio Ordoñez",
+            "isbn": "9789587324181",
+            "mms": "9928795795006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795795006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782810708680-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9789587324181/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9789587324181-M.jpg?default=false"
+            ],
+            "area": "Latin America. Spanish America",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795795006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Oxford dictionary of national biography",
+            "subtitle": "",
+            "author": "general editor",
+            "isbn": "9780197932193",
+            "mms": "9928795778306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795778306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780197932193-M.jpg?default=false"
+            ],
+            "area": "History of Great Britain",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795778306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Roman history and mythology",
+            "subtitle": "",
+            "author": "Henry A. Sanders",
+            "isbn": "9780472910502",
+            "mms": "9928795776006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795776006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910502-M.jpg?default=false"
+            ],
+            "area": "History of Italy",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795776006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "University of Michigan historical essays",
+            "subtitle": "",
+            "author": "A. E. R. Boak",
+            "isbn": "9780472912636",
+            "mms": "9928795775806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795775806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472912636-M.jpg?default=false"
             ],
             "area": "History (General)",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794816506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795775806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Antislavery",
+            "subtitle": "The crusade for freedom in America",
+            "author": "Dwight Lowell Dumond",
+            "isbn": "9780472911028",
+            "mms": "9928795775606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795775606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911028-M.jpg?default=false"
+            ],
+            "area": "United States",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795775606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

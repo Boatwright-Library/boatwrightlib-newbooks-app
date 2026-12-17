@@ -1,6 +1,6 @@
 {
     "subject": "Linguistics",
-    "generated": "2026-12-16T16:51:34-05:00",
+    "generated": "2026-12-17T11:39:41-05:00",
     "count": 40,
     "items": [
         {
@@ -23,19 +23,21 @@
             }
         },
         {
-            "title": "Kaleidoskop der jungen DaF-/DaZ-Forschung",
-            "subtitle": "Dokumentation zur zweiten Nachwuchstagung des Fachverbandes Deutsch als Fremdsprache",
-            "author": "Kristina Peuschel",
-            "isbn": "",
-            "mms": "9928794877006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794877006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "title": "Phonetics",
+            "subtitle": "A critical analysis of phonetic theory and a technic for the practical description of sounds",
+            "author": "Kenneth L. Pike",
+            "isbn": "9780472912896",
+            "mms": "9928795901806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795901806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472912896-M.jpg?default=false"
+            ],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794877006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795901806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -55,6 +57,40 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773945706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Phonology and morphology of Royal Achaemenid Elamite",
+            "subtitle": "",
+            "author": "Herbert H. Paper",
+            "isbn": "9780472911943",
+            "mms": "9928795758806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795758806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911943-M.jpg?default=false"
+            ],
+            "area": "Philology. Linguistics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795758806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Kaleidoskop der jungen DaF-/DaZ-Forschung",
+            "subtitle": "Dokumentation zur zweiten Nachwuchstagung des Fachverbandes Deutsch als Fremdsprache",
+            "author": "Kristina Peuschel",
+            "isbn": "",
+            "mms": "9928794877006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794877006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Philology. Linguistics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794877006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -657,43 +693,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794423306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Reflektierte algorithmische Textanalyse",
-            "subtitle": "Interdisziplinäre(s) Arbeiten in der CRETA-Werkstatt",
-            "author": "Jonas Kuhn",
-            "isbn": "9783110693973",
-            "mms": "9928794404406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794404406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783110693973/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783110693973-M.jpg?default=false"
-            ],
-            "area": "Philology. Linguistics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794404406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Contemporary African Screen Worlds",
-            "subtitle": "",
-            "author": "Lindiwe Dovey",
-            "isbn": "9781478060413",
-            "mms": "9928794401206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794401206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9781478060413-M.jpg?default=false"
-            ],
-            "area": "Philology. Linguistics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794401206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

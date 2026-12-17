@@ -1,8 +1,62 @@
 {
     "subject": "Psychology",
-    "generated": "2026-12-16T16:53:16-05:00",
+    "generated": "2026-12-17T11:41:23-05:00",
     "count": 40,
     "items": [
+        {
+            "title": "Psychophysical thresholds",
+            "subtitle": "Experimental studies of methods of measurement",
+            "author": "H. Richard Blackwell",
+            "isbn": "9780472911851",
+            "mms": "9928795890006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795890006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911851-M.jpg?default=false"
+            ],
+            "area": "Psychology",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795890006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The field theory of meaning",
+            "subtitle": "",
+            "author": "Andrew Paul Ushenko",
+            "isbn": "9780472912575",
+            "mms": "9928795886206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795886206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472912575-M.jpg?default=false"
+            ],
+            "area": "Psychology",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795886206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Frustration",
+            "subtitle": "The study of behavior without a goal",
+            "author": "Norman R. F. Maier",
+            "isbn": "9780472913008",
+            "mms": "9928795763506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795763506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472913008-M.jpg?default=false"
+            ],
+            "area": "Psychology",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795763506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
         {
             "title": "The King as a Nodal Point of Neo-Assyrian Identity",
             "subtitle": "",
@@ -632,59 +686,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793998606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "O cantor-ator",
-            "subtitle": "Um estudo sobre a atuacao cenica do cantor na opera",
-            "author": "Cristine Bello Guse",
-            "isbn": "9786557145333",
-            "mms": "9928793982906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793982906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9786557145333/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9786557145333-M.jpg?default=false"
-            ],
-            "area": "Psychology",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793982906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Neural information processing with dynamical synapses",
-            "subtitle": "",
-            "author": "Misha Tsodyks",
-            "isbn": "9782889193837",
-            "mms": "9928793917706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793917706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782889193837-M.jpg?default=false"
-            ],
-            "area": "Psychology",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793917706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Perspective taking",
-            "subtitle": "Building a neurocognitive framework for integrating the \"social\" and the \"spatial\"",
-            "author": "Klaus Kessler",
-            "isbn": "",
-            "mms": "9928793912606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793912606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Psychology",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793912606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

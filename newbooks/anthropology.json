@@ -1,6 +1,6 @@
 {
     "subject": "Anthropology",
-    "generated": "2026-12-16T16:46:02-05:00",
+    "generated": "2026-12-17T11:34:32-05:00",
     "count": 40,
     "items": [
         {
@@ -20,6 +20,78 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773946206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The Indian journals, 1859-62",
+            "subtitle": "",
+            "author": "Lewis Henry Morgan",
+            "isbn": "9780472913732",
+            "mms": "9928795890906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795890906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472913732-M.jpg?default=false"
+            ],
+            "area": "Anthropology",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795890906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Anthropology",
+            "subtitle": "",
+            "author": "Edward B. Tylor",
+            "isbn": "9780472911202",
+            "mms": "9928795890706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795890706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911202-M.jpg?default=false"
+            ],
+            "area": "Anthropology",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795890706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Meearmeear traditions",
+            "subtitle": "",
+            "author": "C. C. Trowbridge",
+            "isbn": "9780472911363",
+            "mms": "9928795885406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911363-M.jpg?default=false"
+            ],
+            "area": "Anthropology",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Folklore from the Schoharie Hills, New York",
+            "subtitle": "",
+            "author": "Emelyn Elizabeth Gardner",
+            "isbn": "9780472913930",
+            "mms": "9928795765806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795765806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472913930-M.jpg?default=false"
+            ],
+            "area": "Folklore",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795765806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -619,72 +691,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794283106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Kulturni genom Prostor in njegovi ideogrami mitične zgodbe",
-            "subtitle": "",
-            "author": "Andrej Pleterski",
-            "isbn": "9789610503606",
-            "mms": "9928794255006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794255006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9789610503606-M.jpg?default=false"
-            ],
-            "area": "Folklore",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794255006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Magdalenska gora",
-            "subtitle": "Družbena struktura in grobni rituali železnodobne skupnosti = Magdalenska gora : social structure and burial rites of the Iron Age community",
-            "author": "Sneža Tecco Hvala",
-            "isbn": "",
-            "mms": "9928794253306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794253306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Anthropology",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794253306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Japanese Americans at Heart Mountain",
-            "subtitle": "Networks, Power, and Everyday Life",
-            "author": "Saara Kekki",
-            "isbn": "",
-            "mms": "9928794232106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794232106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Anthropology",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794232106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Beseda ni konj",
-            "subtitle": "Estetska struktura slovenskih folklornih obrazcev = Word is not a horse : it doesn't hurt to ask : aesthetic structure of Slovenian short folklore forms",
-            "author": "Saša Babič",
-            "isbn": "",
-            "mms": "9928794221006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794221006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Folklore",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794221006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

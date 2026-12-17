@@ -1,6 +1,6 @@
 {
     "subject": "Africana Studies",
-    "generated": "2026-12-16T16:45:32-05:00",
+    "generated": "2026-12-17T11:34:03-05:00",
     "count": 40,
     "items": [
         {
@@ -20,6 +20,24 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928755951206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Excavations at Carthage, 1925",
+            "subtitle": "A preliminary report",
+            "author": "Francis W. Kelsey",
+            "isbn": "9780472910038",
+            "mms": "9928795771306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795771306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910038-M.jpg?default=false"
+            ],
+            "area": "History of Africa",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795771306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -695,24 +713,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793537106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Alexandrie des Ptolémées",
-            "subtitle": "",
-            "author": "André Bernand",
-            "isbn": "9782271078414",
-            "mms": "9928793471206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793471206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782271078414-M.jpg?default=false"
-            ],
-            "area": "History of Africa",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793471206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

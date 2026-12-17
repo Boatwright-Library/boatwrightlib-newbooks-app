@@ -1,8 +1,152 @@
 {
     "subject": "Physics",
-    "generated": "2026-12-16T16:52:50-05:00",
+    "generated": "2026-12-17T11:40:58-05:00",
     "count": 40,
     "items": [
+        {
+            "title": "Heat transfer",
+            "subtitle": "A symposium held at the University of Michigan during the summer of 1952",
+            "author": "Engineering Research Institute University of Michigan",
+            "isbn": "9780472910922",
+            "mms": "9928795899106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795899106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910922-M.jpg?default=false"
+            ],
+            "area": "Physics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795899106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "IGY: year of discovery",
+            "subtitle": "The story of the International Geophysical Year",
+            "author": "Sydney Chapman",
+            "isbn": "9780472913480",
+            "mms": "9928795895506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795895506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472913480-M.jpg?default=false"
+            ],
+            "area": "Physics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795895506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The glacial anticyclones",
+            "subtitle": "The poles of the atmospheric circulation",
+            "author": "William Herbert Hobbs",
+            "isbn": "9780472910199",
+            "mms": "9928795765706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795765706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910199-M.jpg?default=false"
+            ],
+            "area": "Physics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795765706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "A shock-tube investigation of detonative combustion",
+            "subtitle": "",
+            "author": "Richard Boyd Morrison",
+            "isbn": "9780472912964",
+            "mms": "9928795765006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795765006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472912964-M.jpg?default=false"
+            ],
+            "area": "Physics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795765006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Physics and philosophy",
+            "subtitle": "",
+            "author": "James Jeans",
+            "isbn": "9780472911776",
+            "mms": "9928795763306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795763306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911776-M.jpg?default=false"
+            ],
+            "area": "Physics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795763306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Photometric atlas of stellar spectra. Book I, spectrographic data and dispersion tables",
+            "subtitle": "",
+            "author": "W. A. Hiltner",
+            "isbn": "9780472913015",
+            "mms": "9928795763106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795763106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472913015-M.jpg?default=false"
+            ],
+            "area": "Physics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795763106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "New background of science",
+            "subtitle": "",
+            "author": "James Jeans",
+            "isbn": "9780472913091",
+            "mms": "9928795760906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795760906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472913091-M.jpg?default=false"
+            ],
+            "area": "Physics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795760906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Study of flow phenomena in the wake of smokestacks",
+            "subtitle": "",
+            "author": "Robert Henry Sherlock",
+            "isbn": "9780472913152",
+            "mms": "9928795759006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795759006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472913152-M.jpg?default=false"
+            ],
+            "area": "Physics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795759006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
         {
             "title": "Micro/Nano Structures and Systems",
             "subtitle": "Analysis, Design, Manufacturing, and Reliability",
@@ -569,145 +713,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794264006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "The power of the periphery",
-            "subtitle": "How Norway became an environmental pioneer for the world",
-            "author": "Peder Anker",
-            "isbn": "",
-            "mms": "9928794255106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794255106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Physics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794255106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Efficiency and sustainability of the distributed renewable hybrid power systems based on the energy internet, blockchain technology and smart contracts. Volume II",
-            "subtitle": "",
-            "author": "Nicu Bizon",
-            "isbn": "9783036563701",
-            "mms": "9928794233906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794233906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9783036563701-M.jpg?default=false"
-            ],
-            "area": "Physics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794233906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Le changement climatique",
-            "subtitle": "Quand le climat nous pousse à changer d'ère",
-            "author": "Sophie Le Flamanc",
-            "isbn": "9782757418635",
-            "mms": "9928794093206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794093206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782757418635-M.jpg?default=false"
-            ],
-            "area": "Physics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794093206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Sorption",
-            "subtitle": "From fundamentals to applications",
-            "author": "George Z. Kyzas",
-            "isbn": "",
-            "mms": "9928794087906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794087906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Physics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794087906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Atomes et rayonnement ; leçon inaugurale prononcée le jeudi 18 avril 2013",
-            "subtitle": "",
-            "author": "J. Dalibard",
-            "isbn": "9782722602786",
-            "mms": "9928794084206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794084206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782722602786-M.jpg?default=false"
-            ],
-            "area": "Physics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794084206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Magnetosphere and Solar Winds, Humans and Communication",
-            "subtitle": "",
-            "author": "Khalid S. Essa",
-            "isbn": "9781803557489",
-            "mms": "9928794082206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794082206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781803557489/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781803557489-M.jpg?default=false"
-            ],
-            "area": "Physics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794082206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Use of meta-heuristic techniques in rainfall-runoff modelling",
-            "subtitle": "",
-            "author": "Kwok Wing Chau",
-            "isbn": "",
-            "mms": "9928794041406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794041406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Physics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794041406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Systems Education for a Sustainable Planet",
-            "subtitle": "",
-            "author": "Ockie Bosch",
-            "isbn": "9783038427902",
-            "mms": "9928794017206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794017206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9783038427902-M.jpg?default=false"
-            ],
-            "area": "Physics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794017206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

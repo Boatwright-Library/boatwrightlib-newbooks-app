@@ -1,8 +1,26 @@
 {
     "subject": "Geography",
-    "generated": "2026-12-16T16:49:54-05:00",
+    "generated": "2026-12-17T11:38:08-05:00",
     "count": 40,
     "items": [
+        {
+            "title": "Michigan papers in geography",
+            "subtitle": "",
+            "author": "Eugene S. McCartney",
+            "isbn": "9780472913435",
+            "mms": "9928795904006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795904006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472913435-M.jpg?default=false"
+            ],
+            "area": "Geography (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795904006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
         {
             "title": "Me´tamorphoses du de´chet",
             "subtitle": "",
@@ -673,22 +691,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794044106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Modeliranje pokrajine",
-            "subtitle": "",
-            "author": "Rok Ciglič",
-            "isbn": "",
-            "mms": "9928794021406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794021406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Geography (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794021406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

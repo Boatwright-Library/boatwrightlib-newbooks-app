@@ -1,8 +1,80 @@
 {
     "subject": "American Studies",
-    "generated": "2026-12-16T16:45:47-05:00",
+    "generated": "2026-12-17T11:34:19-05:00",
     "count": 40,
     "items": [
+        {
+            "title": "The southern frontier, 1670-1732",
+            "subtitle": "",
+            "author": "Verner W. Crane",
+            "isbn": "9780472913770",
+            "mms": "9928795897806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795897806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472913770-M.jpg?default=false"
+            ],
+            "area": "United States local history",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795897806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "New bearings in English poetry",
+            "subtitle": "A study of the contemporary situation",
+            "author": "F. R. Leavis",
+            "isbn": "9780472910991",
+            "mms": "9928795897206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795897206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910991-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795897206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Eastern Ojibwa",
+            "subtitle": "Grammatical sketch, texts and word list",
+            "author": "Leonard Bloomfield",
+            "isbn": "9780472911431",
+            "mms": "9928795890806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795890806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911431-M.jpg?default=false"
+            ],
+            "area": "Hyperborean, Indian, and artificial languages",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795890806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The story of Willow Run",
+            "subtitle": "",
+            "author": "Marion F. Wilson",
+            "isbn": "9780472911271",
+            "mms": "9928795885706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911271-M.jpg?default=false"
+            ],
+            "area": "United States local history",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
         {
             "title": "Matraqueando Saberes",
             "subtitle": "",
@@ -20,6 +92,96 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795795006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "George Croghan's journal of his trip to Detroit in 1767",
+            "subtitle": "With his correspondence relating thereto: now published for the first time from the Papers of General Thomas Gage in the William L. Clements Library",
+            "author": "Croghan, George, 1720?-1782",
+            "isbn": "9780472912650",
+            "mms": "9928795775406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795775406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472912650-M.jpg?default=false"
+            ],
+            "area": "United States local history",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795775406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Primitive man in Michigan",
+            "subtitle": "",
+            "author": "W. B. Hinsdale",
+            "isbn": "9780472910151",
+            "mms": "9928795767006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795767006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910151-M.jpg?default=false"
+            ],
+            "area": "United States local history",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795767006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Canada",
+            "subtitle": "A modern history",
+            "author": "John Bartlet Brebner",
+            "isbn": "9780472911844",
+            "mms": "9928795761406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795761406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911844-M.jpg?default=false"
+            ],
+            "area": "British America",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795761406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Can these bones live",
+            "subtitle": "",
+            "author": "Edward Dahlberg",
+            "isbn": "9780472911936",
+            "mms": "9928795759206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795759206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911936-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795759206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Sestina for a far-off summer",
+            "subtitle": "Poems 1957-1962",
+            "author": "Richmond Lattimore",
+            "isbn": "9780472910731",
+            "mms": "9928795758906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795758906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910731-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795758906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -559,162 +721,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794375806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "O meu país é o que o mar não quer e outras peças",
-            "subtitle": "",
-            "author": "Ricardo Correia",
-            "isbn": "9789892616537",
-            "mms": "9928794369706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794369706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9789892616537-M.jpg?default=false"
-            ],
-            "area": "Music",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794369706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Le Nombril du Monde Sur les chemins de la diaspora rapanui (île de Pâques, Chili et Polynésie française)",
-            "subtitle": "",
-            "author": "Diego Muñoz",
-            "isbn": "9782854301229",
-            "mms": "9928794336306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794336306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782854301229-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794336306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "La conquête de l’Amérique espagnole et la question du droit",
-            "subtitle": "",
-            "author": "Carmen Val Julián",
-            "isbn": "9782847884401",
-            "mms": "9928794326306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794326306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782847884401-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794326306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "San Francisco, à l’ouest d’Éden",
-            "subtitle": "",
-            "author": "Marie Bolton",
-            "isbn": "",
-            "mms": "9928794319906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794319906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "United States local history",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794319906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "La guerre rouge ou une politique maya du sacré",
-            "subtitle": "Un carnaval tzeltal au Chiapas, Mexique",
-            "author": "Alain Breton",
-            "isbn": "9782271128096",
-            "mms": "9928794318206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794318206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782271128096-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794318206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Circulaciones culturales",
-            "subtitle": "Lo afrocaribeño entre Cartagena, Veracruz y la Habana",
-            "author": "Kali Argyriadis",
-            "isbn": "9782709925495",
-            "mms": "9928794317706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794317706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782709925495-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794317706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "El istmo mexicano: une región inasequible",
-            "subtitle": "Estado, poderes locales y dinámicas espaciales (Siglos xvi-xxi)",
-            "author": "Alvaro Alcántara López",
-            "isbn": "9782709925556",
-            "mms": "9928794316706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794316706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782709925556-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794316706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Star of destiny",
-            "subtitle": "The private life of Sam and Margaret Houston",
-            "author": "Madge Thornall Roberts",
-            "isbn": "",
-            "mms": "9928794301206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794301206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "United States local history",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794301206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "La Estandarización Ortográfica Del Quichua Ecuatoriano",
-            "subtitle": "Consideraciones Históricas, Dialectológicas y Sociolingüísticas",
-            "author": "Luis Montaluisa Chasiquiza",
-            "isbn": "",
-            "mms": "9928794282006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794282006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Hyperborean, Indian, and artificial languages",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794282006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

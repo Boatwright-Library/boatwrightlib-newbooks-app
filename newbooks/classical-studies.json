@@ -1,6 +1,6 @@
 {
     "subject": "Classical Studies",
-    "generated": "2026-12-16T16:47:20-05:00",
+    "generated": "2026-12-17T11:35:52-05:00",
     "count": 40,
     "items": [
         {
@@ -23,22 +23,21 @@
             }
         },
         {
-            "title": "In a land of aid",
-            "subtitle": "Essays on the Palestinian condition",
-            "author": "Sa'ed Atshan",
-            "isbn": "9781503648975",
-            "mms": "9928795416406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795416406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The clouds",
+            "subtitle": "The complete Greek comedy",
+            "author": "Aristophanes",
+            "isbn": "9780472910809",
+            "mms": "9928795903806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795903806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781503648975/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781503648975-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472910809-M.jpg?default=false"
             ],
-            "area": "History of Asia",
+            "area": "Greek literature",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795416406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795903806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -61,22 +60,21 @@
             }
         },
         {
-            "title": "Une collecte d'images",
-            "subtitle": "Walter Benjamin à la bibliothèque nationale",
-            "author": "Steffen Haug",
-            "isbn": "9783035805604",
-            "mms": "9928794911606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Hobbes",
+            "subtitle": "",
+            "author": "Leslie Stephen",
+            "isbn": "9780472910830",
+            "mms": "9928795902706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783035805604/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783035805604-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472910830-M.jpg?default=false"
             ],
             "area": "Philosophy (General)",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -96,6 +94,548 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928757549406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The birds",
+            "subtitle": "The complete Greek comedy",
+            "author": "Aristophanes",
+            "isbn": "9780472910861",
+            "mms": "9928795901606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795901606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910861-M.jpg?default=false"
+            ],
+            "area": "Greek literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795901606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Auguste Comte and positivism",
+            "subtitle": "",
+            "author": "John Stuart Mill",
+            "isbn": "9780472910878",
+            "mms": "9928795901006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795901006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910878-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795901006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Structural patterns and proportions in Vergil's Aeneid",
+            "subtitle": "A study in mathematical composition",
+            "author": "George E. Duckworth",
+            "isbn": "9780472913725",
+            "mms": "9928795899806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795899806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472913725-M.jpg?default=false"
+            ],
+            "area": "Roman literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795899806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The story of the Iliad",
+            "subtitle": "",
+            "author": "E. T. Owen",
+            "isbn": "9780472910946",
+            "mms": "9928795898306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795898306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910946-M.jpg?default=false"
+            ],
+            "area": "Greek literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795898306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Papyri in the University of Michigan collection",
+            "subtitle": "Miscellaneous papyri",
+            "author": "John Garrett Winter",
+            "isbn": "9780472911011",
+            "mms": "9928795896406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795896406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911011-M.jpg?default=false"
+            ],
+            "area": "Greek literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795896406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Elementary Latin: the basic structures",
+            "subtitle": "Part II",
+            "author": "Grace A. Crawford",
+            "isbn": "9780472912339",
+            "mms": "9928795893406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795893406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472912339-M.jpg?default=false"
+            ],
+            "area": "Latin philology and language",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795893406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The archive of Aurelius Isidorus",
+            "subtitle": "In the Egyptian Museum, Cairo, and the University of Michigan (P.Cair.Isidor.)",
+            "author": "Aurelius Isidorus",
+            "isbn": "9780472913602",
+            "mms": "9928795892006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472913602-M.jpg?default=false"
+            ],
+            "area": "Greek literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Japanese religion and philosophy",
+            "subtitle": "A guide to Japanese reference and research materials",
+            "author": "Donald Holzman",
+            "isbn": "9780472912421",
+            "mms": "9928795891806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472912421-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Soknopaiou Nesos",
+            "subtitle": "The University of Michigan excavations at Dime in 1931-34",
+            "author": "Arthur E. R. Boak",
+            "isbn": "9780472913879",
+            "mms": "9928795891606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472913879-M.jpg?default=false"
+            ],
+            "area": "History of Africa",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Chariton's Chaereas and Callirhoe",
+            "subtitle": "",
+            "author": "Chariton",
+            "isbn": "9780472913923",
+            "mms": "9928795890406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795890406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472913923-M.jpg?default=false"
+            ],
+            "area": "Greek literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795890406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Latin workshop experimental materials",
+            "subtitle": "Book Two",
+            "author": "Waldo E. Sweet",
+            "isbn": "9780472912476",
+            "mms": "9928795889906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795889906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472912476-M.jpg?default=false"
+            ],
+            "area": "Latin philology and language",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795889906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Gaius Valerius Catullus",
+            "subtitle": "The complete poetry",
+            "author": "Gaius Valerius Catullus",
+            "isbn": "9780472913787",
+            "mms": "9928795889706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795889706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472913787-M.jpg?default=false"
+            ],
+            "area": "Roman literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795889706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Escape in Italy",
+            "subtitle": "The narrative of Lieutenant William L. Newnan United States Rangers",
+            "author": "William L. Newnan",
+            "isbn": "9780472912483",
+            "mms": "9928795889506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795889506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472912483-M.jpg?default=false"
+            ],
+            "area": "History (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795889506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The art of literature",
+            "subtitle": "",
+            "author": "Arthur Schopenhauer",
+            "isbn": "9780472912506",
+            "mms": "9928795888406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795888406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472912506-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795888406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Tax rolls from Karanis. Part I., Text",
+            "subtitle": "",
+            "author": "Herbert Chayyim Youtie",
+            "isbn": "9780472911288",
+            "mms": "9928795888206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795888206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911288-M.jpg?default=false"
+            ],
+            "area": "Greek literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795888206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Peloponnesian War",
+            "subtitle": "The Thomas Hobbes translation",
+            "author": "Thucydides. History of the Peloponnesian War",
+            "isbn": "9780472911295",
+            "mms": "9928795887806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795887806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911295-M.jpg?default=false"
+            ],
+            "area": "History of Greece",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795887806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Egypt and the Roman Empire",
+            "subtitle": "",
+            "author": "Allan Chester Johnson",
+            "isbn": "9780472911301",
+            "mms": "9928795887406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795887406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911301-M.jpg?default=false"
+            ],
+            "area": "Economic history and conditions",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795887406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The march up country",
+            "subtitle": "A translation of Xenophon's Anabasis",
+            "author": "Xenophon",
+            "isbn": "9780472911127",
+            "mms": "9928795885206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911127-M.jpg?default=false"
+            ],
+            "area": "Greek literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The golden house of Nero",
+            "subtitle": "Some aspects of Roman architecture",
+            "author": "Axel Boethius",
+            "isbn": "9780472913657",
+            "mms": "9928795776706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795776706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472913657-M.jpg?default=false"
+            ],
+            "area": "Architecture",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795776706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Roman history and mythology",
+            "subtitle": "",
+            "author": "Henry A. Sanders",
+            "isbn": "9780472910502",
+            "mms": "9928795776006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795776006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910502-M.jpg?default=false"
+            ],
+            "area": "History of Italy",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795776006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "University of Michigan historical essays",
+            "subtitle": "",
+            "author": "A. E. R. Boak",
+            "isbn": "9780472912636",
+            "mms": "9928795775806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795775806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472912636-M.jpg?default=false"
+            ],
+            "area": "History (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795775806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Roman historical sources and institutions",
+            "subtitle": "",
+            "author": "Henry A. Sanders",
+            "isbn": "9780472910489",
+            "mms": "9928795775506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795775506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910489-M.jpg?default=false"
+            ],
+            "area": "History of Italy",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795775506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The Latin pronouns is, hic, iste, ipse",
+            "subtitle": "A semasiological study",
+            "author": "Clarence Linton Meader",
+            "isbn": "9780472910397",
+            "mms": "9928795772806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795772806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910397-M.jpg?default=false"
+            ],
+            "area": "Latin philology and language",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795772806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The usage of idem, ipse and words of related meaning",
+            "subtitle": "",
+            "author": "Clarence Linton Meader",
+            "isbn": "9780472910632",
+            "mms": "9928795772506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795772506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910632-M.jpg?default=false"
+            ],
+            "area": "Latin philology and language",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795772506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Zenon papyri in the University of Michigan collection",
+            "subtitle": "",
+            "author": "C. C. Edgar",
+            "isbn": "9780472912766",
+            "mms": "9928795770706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795770706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472912766-M.jpg?default=false"
+            ],
+            "area": "Greek literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795770706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Greek themes in modern musical settings",
+            "subtitle": "",
+            "author": "Albert A. Stanley",
+            "isbn": "9780472910182",
+            "mms": "9928795766106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795766106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910182-M.jpg?default=false"
+            ],
+            "area": "Literature on music",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795766106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Athenian lekythoi",
+            "subtitle": "With outline drawing in matt color on a white ground",
+            "author": "Arthur Fairbanks",
+            "isbn": "9780472910526",
+            "mms": "9928795762806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795762806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910526-M.jpg?default=false"
+            ],
+            "area": "Decorative arts",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795762806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "A study in Latin abstract substantives",
+            "subtitle": "",
+            "author": "Stewart A. Manson",
+            "isbn": "9780472910687",
+            "mms": "9928795759706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795759706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910687-M.jpg?default=false"
+            ],
+            "area": "Latin philology and language",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795759706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "In a land of aid",
+            "subtitle": "Essays on the Palestinian condition",
+            "author": "Sa'ed Atshan",
+            "isbn": "9781503648975",
+            "mms": "9928795416406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795416406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781503648975/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781503648975-M.jpg?default=false"
+            ],
+            "area": "History of Asia",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795416406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Une collecte d'images",
+            "subtitle": "Walter Benjamin à la bibliothèque nationale",
+            "author": "Steffen Haug",
+            "isbn": "9783035805604",
+            "mms": "9928794911606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783035805604/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783035805604-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -180,530 +720,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794875406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "中國與世界之多元歷史探論",
-            "subtitle": "",
-            "author": "陳明銶",
-            "isbn": "",
-            "mms": "9928794868106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794868106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "History of Asia",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794868106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Naissance de l'anti-hégélianisme",
-            "subtitle": "Louis Althusser et Michel Foucault, lecteurs de Hegel",
-            "author": "Jean-Baptiste Vuillerod",
-            "isbn": "",
-            "mms": "9928794855906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794855906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Philosophy (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794855906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Culture, occupation et résistance en Belgique et dans le nord de la France",
-            "subtitle": "",
-            "author": "Robert Vandenbussche",
-            "isbn": "9782490296408",
-            "mms": "9928794855306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794855306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782490296408-M.jpg?default=false"
-            ],
-            "area": "History (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794855306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Le développement durable des territoires",
-            "subtitle": "",
-            "author": "Christian Vandermotten",
-            "isbn": "",
-            "mms": "9928794850606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794850606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Architecture",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794850606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Timaeus in paradise",
-            "subtitle": "Metaphors and beauty from Plato to Dante and beyond",
-            "author": "Piero Boitani",
-            "isbn": "9780691277264",
-            "mms": "9928794819706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794819706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780691277264/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780691277264-M.jpg?default=false"
-            ],
-            "area": "Philosophy (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794819706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Gens ordinaires dans la Grande Guerre Correspondances, récits, témoignages",
-            "subtitle": "",
-            "author": "Agnès Steuckardt",
-            "isbn": "9782735130269",
-            "mms": "9928794786206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794786206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782735130269-M.jpg?default=false"
-            ],
-            "area": "History (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794786206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Touching parchment. Volume 1, Officials and their books",
-            "subtitle": "How medieval users rubbed, handled, and kissed their manuscripts",
-            "author": "Kathryn M. Rudy",
-            "isbn": "9781800649613",
-            "mms": "9928794766806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794766806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781800649613/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781800649613-M.jpg?default=false"
-            ],
-            "area": "Books (General). Writing. Paleography",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794766806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Jean-Marie Guyau notre contemporain",
-            "subtitle": "",
-            "author": "Annamaria Contini",
-            "isbn": "",
-            "mms": "9928794765906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794765906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Philosophy (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794765906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Architekturzeichnungen der deutschen Renaissance",
-            "subtitle": "Funktion und Bildlichkeit zeichnerischer Produktion 1500-1650",
-            "author": "Sebastian Fitzner",
-            "isbn": "9783946198055",
-            "mms": "9928794745106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794745106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9783946198055-M.jpg?default=false"
-            ],
-            "area": "Architecture",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794745106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Last Years of Polish Jewry. Volume 1, At the edge of the abyss: essays, 1927-33",
-            "subtitle": "",
-            "author": "Yankev Leshchinksy",
-            "isbn": "9781800649941",
-            "mms": "9928794743106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794743106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9781800649941-M.jpg?default=false"
-            ],
-            "area": "History of Asia",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794743106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "A ideologia aristocrática nos Theognidea",
-            "subtitle": "",
-            "author": "Glória Braga Onelley",
-            "isbn": "9789892612072",
-            "mms": "9928794742306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794742306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9789892612072-M.jpg?default=false"
-            ],
-            "area": "Greek literature",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794742306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Führt Moral unumgänglich zur Religion?: Zur Kritik der Kantischen Religionsphilosophie bei Jürgen Habermas - eine Entgegnung",
-            "subtitle": "",
-            "author": "Rudolf Langthaler",
-            "isbn": "",
-            "mms": "9928794740406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794740406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Philosophy (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794740406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "La diplomatie romaine",
-            "subtitle": "L'autre instrument de la conquête : de la fondation à la fin des guerres samnites (753-290 av. J.-C)",
-            "author": "Claudine Auliard",
-            "isbn": "9782753531734",
-            "mms": "9928794728806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794728806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782753531734-M.jpg?default=false"
-            ],
-            "area": "History of Italy",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794728806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Wissen, Kommunikation und Selbstdarstellung",
-            "subtitle": "Zur Struktur und Charakteristik römischer Fachtexte der frühen Kaiserzeit",
-            "author": "Thorsten Fögen",
-            "isbn": "9782821846395",
-            "mms": "9928794725306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794725306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782821846395-M.jpg?default=false"
-            ],
-            "area": "Roman literature",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794725306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Il lessico miceneo riferito ai cereali",
-            "subtitle": "",
-            "author": "Nicola Antonello Vittiglio",
-            "isbn": "",
-            "mms": "9928794721206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794721206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Greek philology and language",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794721206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "La crise de la substance et de la causalité",
-            "subtitle": "Des petits écarts cartésiens au grand écart occasionaliste",
-            "author": "Véronique Le Ru",
-            "isbn": "9782271127884",
-            "mms": "9928794720306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794720306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782271127884-M.jpg?default=false"
-            ],
-            "area": "Philosophy (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794720306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Scholies aux Thesmophories d'Aristophane",
-            "subtitle": "Traduction et commentaire",
-            "author": "Cédric Germain",
-            "isbn": "9782377474042",
-            "mms": "9928794719706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794719706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782377474042-M.jpg?default=false"
-            ],
-            "area": "Greek literature",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794719706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Les juristes écrivains de la Rome antique",
-            "subtitle": "Les oeuvres des juristes comme littérature",
-            "author": "Dario Mantovani",
-            "isbn": "9782251907727",
-            "mms": "9928794711506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794711506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782251907727-M.jpg?default=false"
-            ],
-            "area": "Roman literature",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794711506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "1941",
-            "subtitle": "Texas goes to war",
-            "author": "Lee/Barnes",
-            "isbn": "9780585238777",
-            "mms": "9928794696906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794696906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780585238777/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780585238777-M.jpg?default=false"
-            ],
-            "area": "History (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794696906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Construction de l'« Odyssée »",
-            "subtitle": "",
-            "author": "Édouard Delebecque",
-            "isbn": "9782251914282",
-            "mms": "9928794692106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794692106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782251914282-M.jpg?default=false"
-            ],
-            "area": "History of Africa",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794692106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Between lines and notarial marks",
-            "subtitle": "Documentation sciences in rebuilding the past",
-            "author": "Ana Pereira Ferreira",
-            "isbn": "9789727783885",
-            "mms": "9928794689306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794689306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9789727783885-M.jpg?default=false"
-            ],
-            "area": "Books (General). Writing. Paleography",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794689306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Contacts linguistiques en Grèce ancienne Diachronie et synchronie",
-            "subtitle": "",
-            "author": "Alcorac Alonso Déniz",
-            "isbn": "9782356681577",
-            "mms": "9928794668806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794668806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782356681577-M.jpg?default=false"
-            ],
-            "area": "Greek philology and language",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794668806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Nec plus ultra",
-            "subtitle": "L’Extrême Occident méditerranéen dans l’espace politique romain (218 av. J.-C. – 305 apr. J.-C.)",
-            "author": "Gwladys Bernard",
-            "isbn": "9788490960851",
-            "mms": "9928794664006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794664006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9788490960851/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9788490960851-M.jpg?default=false"
-            ],
-            "area": "History of the Greco-Roman world",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794664006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Fichte et l’ontologie",
-            "subtitle": "",
-            "author": "Faustino Fabbianelli",
-            "isbn": "",
-            "mms": "9928794655606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794655606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Philosophy (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794655606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Études philoponiennes",
-            "subtitle": "Philosopher à l'École d'Alexandrie",
-            "author": "Étienne Évrard",
-            "isbn": "9782875623751",
-            "mms": "9928794655206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794655206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782875623751-M.jpg?default=false"
-            ],
-            "area": "Philosophy (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794655206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Castoriadis et la question de la vérité",
-            "subtitle": "",
-            "author": "Philippe Caumières",
-            "isbn": "9782802804055",
-            "mms": "9928794643006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794643006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782802804055-M.jpg?default=false"
-            ],
-            "area": "Philosophy (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794643006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Lire Ricœur depuis la périphérie",
-            "subtitle": "",
-            "author": "Ernst Wolff",
-            "isbn": "",
-            "mms": "9928794632206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794632206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Philosophy (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794632206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Digital Papyrology I",
-            "subtitle": "Methods, Tools and Trends",
-            "author": "Nicola Reggiani",
-            "isbn": "",
-            "mms": "9928794630406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794630406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Greek literature",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794630406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "La Chine imaginaire",
-            "subtitle": "La Chine vue par les Occidentaux de Marco Polo a nos jours",
-            "author": "Jonathan D. Spence",
-            "isbn": "9782760628632",
-            "mms": "9928794626606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794626606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782760628632-M.jpg?default=false"
-            ],
-            "area": "History of Asia",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794626606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Homme à la bourse au cou",
-            "subtitle": "",
-            "author": "Giuliano Milani",
-            "isbn": "",
-            "mms": "9928794621806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794621806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Philosophy (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794621806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

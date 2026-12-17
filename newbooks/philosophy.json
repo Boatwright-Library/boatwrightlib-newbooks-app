@@ -1,6 +1,6 @@
 {
     "subject": "Philosophy",
-    "generated": "2026-12-16T16:52:41-05:00",
+    "generated": "2026-12-17T11:40:48-05:00",
     "count": 40,
     "items": [
         {
@@ -60,22 +60,21 @@
             }
         },
         {
-            "title": "Une collecte d'images",
-            "subtitle": "Walter Benjamin à la bibliothèque nationale",
-            "author": "Steffen Haug",
-            "isbn": "9783035805604",
-            "mms": "9928794911606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Hobbes",
+            "subtitle": "",
+            "author": "Leslie Stephen",
+            "isbn": "9780472910830",
+            "mms": "9928795902706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783035805604/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783035805604-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472910830-M.jpg?default=false"
             ],
             "area": "Philosophy (General)",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -98,21 +97,21 @@
             }
         },
         {
-            "title": "Victor Krafts Konstruktiver Empirismus",
-            "subtitle": "Eine Historische und Philosophische Untersuchung",
-            "author": "Jan Radler",
-            "isbn": "9783832582043",
-            "mms": "9928794910106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794910106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Praise of folly",
+            "subtitle": "",
+            "author": "Erasmus, Desiderius, -1536",
+            "isbn": "9780472913619",
+            "mms": "9928795902206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9783832582043-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472913619-M.jpg?default=false"
             ],
             "area": "Philosophy (General)",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794910106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -132,6 +131,133 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma992249673606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Auguste Comte and positivism",
+            "subtitle": "",
+            "author": "John Stuart Mill",
+            "isbn": "9780472910878",
+            "mms": "9928795901006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795901006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910878-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795901006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Japanese religion and philosophy",
+            "subtitle": "A guide to Japanese reference and research materials",
+            "author": "Donald Holzman",
+            "isbn": "9780472912421",
+            "mms": "9928795891806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472912421-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The art of literature",
+            "subtitle": "",
+            "author": "Arthur Schopenhauer",
+            "isbn": "9780472912506",
+            "mms": "9928795888406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795888406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472912506-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795888406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Life and work of George Sylvester Morris",
+            "subtitle": "A chapter in the history of American thought in the nineteenth century",
+            "author": "R. M. Wenley",
+            "isbn": "9780472910458",
+            "mms": "9928795885306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910458-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The image",
+            "subtitle": "Knowledge in life and society",
+            "author": "Kenneth E. Boulding",
+            "isbn": "9780472913473",
+            "mms": "9928795884506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795884506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472913473-M.jpg?default=false"
+            ],
+            "area": "Logic",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795884506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Une collecte d'images",
+            "subtitle": "Walter Benjamin à la bibliothèque nationale",
+            "author": "Steffen Haug",
+            "isbn": "9783035805604",
+            "mms": "9928794911606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783035805604/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783035805604-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Victor Krafts Konstruktiver Empirismus",
+            "subtitle": "Eine Historische und Philosophische Untersuchung",
+            "author": "Jan Radler",
+            "isbn": "9783832582043",
+            "mms": "9928794910106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794910106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9783832582043-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794910106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -582,120 +708,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794639606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Lire Ricœur depuis la périphérie",
-            "subtitle": "",
-            "author": "Ernst Wolff",
-            "isbn": "",
-            "mms": "9928794632206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794632206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Philosophy (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794632206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Race, Ideology and the University. Number 8, PULP Fictions",
-            "subtitle": "",
-            "author": "PULP",
-            "isbn": "",
-            "mms": "9928794630306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794630306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Philosophy (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794630306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Homme à la bourse au cou",
-            "subtitle": "",
-            "author": "Giuliano Milani",
-            "isbn": "",
-            "mms": "9928794621806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794621806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Philosophy (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794621806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Leibniz et le principe de raison",
-            "subtitle": "Enjeux théoriques et pratiques",
-            "author": "Jean-Matthias Fleury",
-            "isbn": "9782722603400",
-            "mms": "9928794610806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794610806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782722603400-M.jpg?default=false"
-            ],
-            "area": "Philosophy (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794610806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Das Analogiedenken",
-            "subtitle": "Vorstösse in ein neues Gebiet der Rationalitätstheorie",
-            "author": "Karen Gloy",
-            "isbn": "",
-            "mms": "9928794594606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794594606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Philosophy (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794594606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Anthropologie sceptique et modernité",
-            "subtitle": "",
-            "author": "Sylvia Giocanti",
-            "isbn": "",
-            "mms": "9928794568006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794568006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Speculative philosophy",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794568006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Iustus Lipsius Europae Lumen et Columen",
-            "subtitle": "Proceedings of the International Colloquium, Leuven, 17-19 September, 1997",
-            "author": "Gilbert Tournoy",
-            "isbn": "",
-            "mms": "9928794553106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794553106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Philosophy (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794553106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

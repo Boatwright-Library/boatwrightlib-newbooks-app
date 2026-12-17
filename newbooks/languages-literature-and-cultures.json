@@ -1,6 +1,6 @@
 {
     "subject": "Languages, Literature, and Cultures",
-    "generated": "2026-12-16T16:51:17-05:00",
+    "generated": "2026-12-17T11:39:23-05:00",
     "count": 40,
     "items": [
         {
@@ -23,19 +23,21 @@
             }
         },
         {
-            "title": "Kaleidoskop der jungen DaF-/DaZ-Forschung",
-            "subtitle": "Dokumentation zur zweiten Nachwuchstagung des Fachverbandes Deutsch als Fremdsprache",
-            "author": "Kristina Peuschel",
-            "isbn": "",
-            "mms": "9928794877006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794877006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "title": "Phonetics",
+            "subtitle": "A critical analysis of phonetic theory and a technic for the practical description of sounds",
+            "author": "Kenneth L. Pike",
+            "isbn": "9780472912896",
+            "mms": "9928795901806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795901806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472912896-M.jpg?default=false"
+            ],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794877006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795901806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -55,21 +57,21 @@
             }
         },
         {
-            "title": "CALL",
-            "subtitle": "Nauka języków wspomagana komputerowo",
-            "author": "Marek Molenda",
-            "isbn": "9788383313115",
-            "mms": "9928794867606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794867606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Phonology and morphology of Royal Achaemenid Elamite",
+            "subtitle": "",
+            "author": "Herbert H. Paper",
+            "isbn": "9780472911943",
+            "mms": "9928795758806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795758806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9788383313115-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472911943-M.jpg?default=false"
             ],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794867606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795758806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -92,19 +94,19 @@
             }
         },
         {
-            "title": "Représentation Dans La Recherche En Langues Et Cultures Étrangères",
-            "subtitle": "Regarder autrement, regarder ailleurs",
-            "author": "Chrystelle Fortineau-Brémond",
+            "title": "Kaleidoskop der jungen DaF-/DaZ-Forschung",
+            "subtitle": "Dokumentation zur zweiten Nachwuchstagung des Fachverbandes Deutsch als Fremdsprache",
+            "author": "Kristina Peuschel",
             "isbn": "",
-            "mms": "9928794847506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794847506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "mms": "9928794877006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794877006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794847506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794877006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -127,19 +129,21 @@
             }
         },
         {
-            "title": "Ethnolinguistique - Anthropologie linguistique",
-            "subtitle": "Histoires et études de cas",
-            "author": "Cécile Leguy",
-            "isbn": "",
-            "mms": "9928794815406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794815406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "title": "CALL",
+            "subtitle": "Nauka języków wspomagana komputerowo",
+            "author": "Marek Molenda",
+            "isbn": "9788383313115",
+            "mms": "9928794867606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794867606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9788383313115-M.jpg?default=false"
+            ],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794815406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794867606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -162,19 +166,19 @@
             }
         },
         {
-            "title": "Strategic Communication in Context",
-            "subtitle": "Theoretical Debates and Applied Research",
-            "author": "Sara Balonas",
+            "title": "Représentation Dans La Recherche En Langues Et Cultures Étrangères",
+            "subtitle": "Regarder autrement, regarder ailleurs",
+            "author": "Chrystelle Fortineau-Brémond",
             "isbn": "",
-            "mms": "9928794798306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794798306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "mms": "9928794847506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794847506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794798306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794847506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -197,22 +201,19 @@
             }
         },
         {
-            "title": "You Can Say You to Me",
-            "subtitle": "Address in German",
-            "author": "Heinz L. Kretzenbacher",
-            "isbn": "9789027243188",
-            "mms": "9928794791106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794791106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9789027243188/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9789027243188-M.jpg?default=false"
-            ],
+            "title": "Ethnolinguistique - Anthropologie linguistique",
+            "subtitle": "Histoires et études de cas",
+            "author": "Cécile Leguy",
+            "isbn": "",
+            "mms": "9928794815406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794815406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794791106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794815406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -235,21 +236,19 @@
             }
         },
         {
-            "title": "Parcours de traduction",
-            "subtitle": "Étude expérimentale du processus de compréhension",
-            "author": "Jeanne Dancette",
-            "isbn": "9782757426296",
-            "mms": "9928794780406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794780406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782757426296-M.jpg?default=false"
-            ],
+            "title": "Strategic Communication in Context",
+            "subtitle": "Theoretical Debates and Applied Research",
+            "author": "Sara Balonas",
+            "isbn": "",
+            "mms": "9928794798306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794798306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794780406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794798306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -272,21 +271,22 @@
             }
         },
         {
-            "title": "Sprachliche Aufmerksamkeitslenkung",
-            "subtitle": "Historische Syntax und Pragmatik romanischer Zeigeaktkonstruktionen",
-            "author": "Felix Tacke",
-            "isbn": "9783465145790",
-            "mms": "9928794765006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794765006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "You Can Say You to Me",
+            "subtitle": "Address in German",
+            "author": "Heinz L. Kretzenbacher",
+            "isbn": "9789027243188",
+            "mms": "9928794791106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794791106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9783465145790-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9789027243188/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9789027243188-M.jpg?default=false"
             ],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794765006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794791106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -309,19 +309,21 @@
             }
         },
         {
-            "title": "O conjunto lexicográfico Prosodia (1634-1750), de Bento Pereira, S. J",
-            "subtitle": "",
-            "author": "Helena Freire Cameron",
-            "isbn": "",
-            "mms": "9928794755806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794755806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "title": "Parcours de traduction",
+            "subtitle": "Étude expérimentale du processus de compréhension",
+            "author": "Jeanne Dancette",
+            "isbn": "9782757426296",
+            "mms": "9928794780406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794780406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782757426296-M.jpg?default=false"
+            ],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794755806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794780406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -341,19 +343,21 @@
             }
         },
         {
-            "title": "Mensch-Technik-Interaktion in medikalisierten Alltagen",
-            "subtitle": "",
-            "author": "Sabine Wh̲lke",
-            "isbn": "",
-            "mms": "9928794753406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794753406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "title": "Sprachliche Aufmerksamkeitslenkung",
+            "subtitle": "Historische Syntax und Pragmatik romanischer Zeigeaktkonstruktionen",
+            "author": "Felix Tacke",
+            "isbn": "9783465145790",
+            "mms": "9928794765006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794765006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9783465145790-M.jpg?default=false"
+            ],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794753406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794765006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -376,19 +380,19 @@
             }
         },
         {
-            "title": "Psychomécanique guillaumienne et psychologie instituée",
+            "title": "O conjunto lexicográfico Prosodia (1634-1750), de Bento Pereira, S. J",
             "subtitle": "",
-            "author": "Jacques Wittwer",
+            "author": "Helena Freire Cameron",
             "isbn": "",
-            "mms": "9928794735906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794735906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "mms": "9928794755806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794755806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794735906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794755806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -408,21 +412,19 @@
             }
         },
         {
-            "title": "Caroline grammairienne en herbe",
-            "subtitle": "Ou comment les enfants inventent leur langue maternelle",
-            "author": "Henri Adamcezwski",
-            "isbn": "9782821866621",
-            "mms": "9928794724106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794724106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782821866621-M.jpg?default=false"
-            ],
+            "title": "Mensch-Technik-Interaktion in medikalisierten Alltagen",
+            "subtitle": "",
+            "author": "Sabine Wh̲lke",
+            "isbn": "",
+            "mms": "9928794753406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794753406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794724106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794753406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -445,19 +447,19 @@
             }
         },
         {
-            "title": "Literarisches Lernen mit Emil und die Detektive in einfacher Sprache. 1",
-            "subtitle": "Eine empirische Studie zur literarästhetischen Rezeption in der Sekundarstufe",
-            "author": "Lara Diederichs",
+            "title": "Psychomécanique guillaumienne et psychologie instituée",
+            "subtitle": "",
+            "author": "Jacques Wittwer",
             "isbn": "",
-            "mms": "9928794720906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794720906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "mms": "9928794735906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794735906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794720906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794735906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -480,21 +482,21 @@
             }
         },
         {
-            "title": "DoProfiL 2.0 – Das Dortmunder Profil für inklusionsorientierte Lehrerinnen- und Lehrerbildung",
-            "subtitle": "",
-            "author": "Stephan Hußmann",
-            "isbn": "9783830997368",
-            "mms": "9928794718706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794718706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Caroline grammairienne en herbe",
+            "subtitle": "Ou comment les enfants inventent leur langue maternelle",
+            "author": "Henri Adamcezwski",
+            "isbn": "9782821866621",
+            "mms": "9928794724106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794724106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9783830997368-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9782821866621-M.jpg?default=false"
             ],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794718706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794724106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -517,21 +519,19 @@
             }
         },
         {
-            "title": "Kvantifikacijski vidiki logične oblike v minimalistični teoriji jezika",
-            "subtitle": "",
-            "author": "Sašo Živanović",
-            "isbn": "9789610504122",
-            "mms": "9928794674206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794674206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9789610504122-M.jpg?default=false"
-            ],
+            "title": "Literarisches Lernen mit Emil und die Detektive in einfacher Sprache. 1",
+            "subtitle": "Eine empirische Studie zur literarästhetischen Rezeption in der Sekundarstufe",
+            "author": "Lara Diederichs",
+            "isbn": "",
+            "mms": "9928794720906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794720906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794674206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794720906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -554,19 +554,21 @@
             }
         },
         {
-            "title": "Besedje slovenskega knjižnega jezika 16. stoletja",
+            "title": "DoProfiL 2.0 – Das Dortmunder Profil für inklusionsorientierte Lehrerinnen- und Lehrerbildung",
             "subtitle": "",
-            "author": "Kozma Ahačič",
-            "isbn": "",
-            "mms": "9928794674106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794674106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "author": "Stephan Hußmann",
+            "isbn": "9783830997368",
+            "mms": "9928794718706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794718706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9783830997368-M.jpg?default=false"
+            ],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794674106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794718706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -589,19 +591,21 @@
             }
         },
         {
-            "title": "XIII. studentská vědecká konference Katedry českého jazyka a literatury",
+            "title": "Kvantifikacijski vidiki logične oblike v minimalistični teoriji jezika",
             "subtitle": "",
-            "author": "Gabriela Čermáková",
-            "isbn": "",
-            "mms": "9928794631106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794631106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "author": "Sašo Živanović",
+            "isbn": "9789610504122",
+            "mms": "9928794674206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794674206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9789610504122-M.jpg?default=false"
+            ],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794631106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794674206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -624,21 +628,19 @@
             }
         },
         {
-            "title": "Cartographie des émotions",
-            "subtitle": "Propositions linguistiques et sociolinguistiques",
-            "author": "Gerardo Acerenza",
-            "isbn": "9782878549638",
-            "mms": "9928794623506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794623506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782878549638-M.jpg?default=false"
-            ],
+            "title": "Besedje slovenskega knjižnega jezika 16. stoletja",
+            "subtitle": "",
+            "author": "Kozma Ahačič",
+            "isbn": "",
+            "mms": "9928794674106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794674106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794623506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794674106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -661,22 +663,19 @@
             }
         },
         {
-            "title": "Binnendifferenzierung Im Alphabetisierungskurs Im Bereich Deutsch Als Zweitsprache",
+            "title": "XIII. studentská vědecká konference Katedry českého jazyka a literatury",
             "subtitle": "",
-            "author": "Anja Böttinger",
-            "isbn": "9783631896495",
-            "mms": "9928794620706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794620706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783631896495/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783631896495-M.jpg?default=false"
-            ],
+            "author": "Gabriela Čermáková",
+            "isbn": "",
+            "mms": "9928794631106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794631106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794620706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794631106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -699,21 +698,21 @@
             }
         },
         {
-            "title": "Traducción literaria en el contexto de las lenguas ibéricas",
-            "subtitle": "",
-            "author": "Gerardo Beltrán Cejudo",
-            "isbn": "9788323542841",
-            "mms": "9928794618106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794618106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Cartographie des émotions",
+            "subtitle": "Propositions linguistiques et sociolinguistiques",
+            "author": "Gerardo Acerenza",
+            "isbn": "9782878549638",
+            "mms": "9928794623506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794623506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9788323542841-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9782878549638-M.jpg?default=false"
             ],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794618106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794623506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

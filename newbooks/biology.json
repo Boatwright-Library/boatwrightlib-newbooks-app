@@ -1,6 +1,6 @@
 {
     "subject": "Biology",
-    "generated": "2026-12-16T16:46:35-05:00",
+    "generated": "2026-12-17T11:35:05-05:00",
     "count": 40,
     "items": [
         {
@@ -20,6 +20,24 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795782706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Animal camouflage",
+            "subtitle": "",
+            "author": "Adolf Portmann",
+            "isbn": "9780472912629",
+            "mms": "9928795776106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795776106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472912629-M.jpg?default=false"
+            ],
+            "area": "Biology (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795776106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -690,22 +708,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794273906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Mechanisms of Mitotic Chromosome Segregation",
-            "subtitle": "",
-            "author": "J. Richard MacIntosh",
-            "isbn": "",
-            "mms": "9928794261506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794261506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Biology (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794261506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

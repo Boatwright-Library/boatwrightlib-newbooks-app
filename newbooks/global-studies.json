@@ -1,8 +1,44 @@
 {
     "subject": "Global Studies",
-    "generated": "2026-12-16T16:50:15-05:00",
+    "generated": "2026-12-17T11:38:24-05:00",
     "count": 40,
     "items": [
+        {
+            "title": "German democracy at work",
+            "subtitle": "A selective study",
+            "author": "James K. Pollock",
+            "isbn": "9780472911226",
+            "mms": "9928795889806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795889806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911226-M.jpg?default=false"
+            ],
+            "area": "Political institutions and public administration (Europe)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795889806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Study kit on Michigan local government",
+            "subtitle": "",
+            "author": "University of Michigan. Bureau of Government",
+            "isbn": "9780472912674",
+            "mms": "9928795774506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795774506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472912674-M.jpg?default=false"
+            ],
+            "area": "Local government. Municipal government",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795774506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
         {
             "title": "From Uncertainty to Policy",
             "subtitle": "A Guide to Migration Scenarios",
@@ -661,41 +697,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794482706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Rencontres Et Confrontations De L'antiquité Au Xxe Siècle",
-            "subtitle": "",
-            "author": "Éric Schnakenbourg",
-            "isbn": "",
-            "mms": "9928794479206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794479206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "International relations",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794479206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Political Participation in the Digital Age",
-            "subtitle": "An Ethnographic Comparison Between Iceland and Germany",
-            "author": "Julia Tiemann-Kollipost",
-            "isbn": "9783732848881",
-            "mms": "9928794466806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794466806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783732848881/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783732848881-M.jpg?default=false"
-            ],
-            "area": "Political institutions and public administration (Europe)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794466806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

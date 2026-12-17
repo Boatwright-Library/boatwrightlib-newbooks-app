@@ -1,6 +1,6 @@
 {
     "subject": "Finance",
-    "generated": "2026-12-16T16:49:37-05:00",
+    "generated": "2026-12-17T11:37:57-05:00",
     "count": 40,
     "items": [
         {
@@ -20,6 +20,42 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928775646206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Common stock values and yields",
+            "subtitle": "A study of common stocks as long-term investments with particular emphasis on investment yields",
+            "author": "Wilford J. Eiteman",
+            "isbn": "9780472914081",
+            "mms": "9928795886906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795886906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472914081-M.jpg?default=false"
+            ],
+            "area": "Finance",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795886906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Business looks at banks",
+            "subtitle": "A study of business behavior",
+            "author": "George Katona",
+            "isbn": "9780472911882",
+            "mms": "9928795760506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795760506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911882-M.jpg?default=false"
+            ],
+            "area": "Finance",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795760506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -677,38 +713,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793539406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "La violencia que no cesa",
-            "subtitle": "Huellas y persistencias del conflicto armado en el Perú contemporáneo",
-            "author": "José Pablo Baraybar",
-            "isbn": "",
-            "mms": "9928793497206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793497206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Finance",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793497206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Marketingwirkungen von Boersengaengen",
-            "subtitle": "Eine konzeptionelle Analyse",
-            "author": "Pascal Nevries",
-            "isbn": "",
-            "mms": "9928793438406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793438406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Finance",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793438406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

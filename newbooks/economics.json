@@ -1,6 +1,6 @@
 {
     "subject": "Economics",
-    "generated": "2026-12-16T16:48:12-05:00",
+    "generated": "2026-12-17T11:36:42-05:00",
     "count": 40,
     "items": [
         {
@@ -23,22 +23,21 @@
             }
         },
         {
-            "title": "Building blocks for greater corporate success",
-            "subtitle": "A new way to raise productivity, build financial strength, and increase stakeholder satisfaction",
-            "author": "James D. Spina",
-            "isbn": "9781837420339",
-            "mms": "9928795716306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795716306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Population",
+            "subtitle": "The first essay",
+            "author": "Donald Winch",
+            "isbn": "9780472911110",
+            "mms": "9928795903006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795903006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781837420339/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781837420339-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472911110-M.jpg?default=false"
             ],
-            "area": "Finance",
+            "area": "Economic theory. Demography",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795716306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795903006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -61,22 +60,21 @@
             }
         },
         {
-            "title": "The fiscal Fed",
-            "subtitle": "How the US Central Bank funds government",
-            "author": "Will Bateman",
-            "isbn": "9780226851273",
-            "mms": "9928795716206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795716206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Development index",
+            "subtitle": "A proposed pattern for organizing and facilitating the flow of infomation needed by man in furthering his own development, with particular reference to the development of buildings and communities and other forms of environmental control",
+            "author": "K. Lonberg-Holm",
+            "isbn": "9780472912049",
+            "mms": "9928795902106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780226851273/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780226851273-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472912049-M.jpg?default=false"
             ],
-            "area": "Finance",
+            "area": "Industries. Land use. Labor",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795716206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -96,22 +94,21 @@
             }
         },
         {
-            "title": "E-business",
-            "subtitle": "Higher education and intelligence applications",
-            "author": "Robert M.X. Wu",
-            "isbn": "9781789846850",
-            "mms": "9928794907606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794907606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Merchant class of medieval London",
+            "subtitle": "1300-1500",
+            "author": "Sylvia L. Thrupp",
+            "isbn": "9780472910960",
+            "mms": "9928795901506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795901506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781789846850/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781789846850-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472910960-M.jpg?default=false"
             ],
             "area": "Commerce",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794907606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795901506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -134,19 +131,21 @@
             }
         },
         {
-            "title": "Wirtschaft - das Füreinander-Leisten",
-            "subtitle": "Antrittsvorlesung am 11.05.2004 vor der Fakultät für Informatik der Universität Fridericiana zu Karlsruhe (TH)",
-            "author": "Götz W. Werner",
-            "isbn": "",
-            "mms": "9928794906806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794906806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Economic theory. Demography",
+            "title": "The effect of the products of combustion on the shrinkage of metal in the brass industry",
+            "subtitle": "",
+            "author": "Clair Upthegrove",
+            "isbn": "9780472913404",
+            "mms": "9928795896306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795896306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472913404-M.jpg?default=false"
+            ],
+            "area": "Industries. Land use. Labor",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794906806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795896306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -169,21 +168,21 @@
             }
         },
         {
-            "title": "Innovation in Energy Security and Long-Term Energy Efficiency Ⅱ",
-            "subtitle": "",
-            "author": "Manuela Tvaronavičienė",
-            "isbn": "9783036546629",
-            "mms": "9928794904106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794904106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "A history of business",
+            "subtitle": "From Babylon to the monopolists",
+            "author": "Miriam Beard",
+            "isbn": "9780472913534",
+            "mms": "9928795893506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795893506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9783036546629-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472913534-M.jpg?default=false"
             ],
             "area": "Industries. Land use. Labor",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794904106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795893506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -206,21 +205,21 @@
             }
         },
         {
-            "title": "La Mémoire de l'industrie",
-            "subtitle": "De l'usine au patrimoine",
-            "author": "Jean-Claude Daumas",
-            "isbn": "9782848678214",
-            "mms": "9928794903606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794903606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "History of business",
+            "subtitle": "From the monopolists to the organization man",
+            "author": "Miriam Beard",
+            "isbn": "9780472913695",
+            "mms": "9928795891906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782848678214-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472913695-M.jpg?default=false"
             ],
-            "area": "Commerce",
+            "area": "Industries. Land use. Labor",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794903606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -240,22 +239,21 @@
             }
         },
         {
-            "title": "Rethinking Gender Inequalities in Organizations",
+            "title": "Management, labor and technological change",
             "subtitle": "",
-            "author": "Penny Dick",
-            "isbn": "9781802207385",
-            "mms": "9928794895806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794895806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "John W. Riegel",
+            "isbn": "9780472911196",
+            "mms": "9928795891106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781802207385/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781802207385-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472911196-M.jpg?default=false"
             ],
             "area": "Industries. Land use. Labor",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794895806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -280,22 +278,21 @@
             }
         },
         {
-            "title": "Food Security and Islamic Ethics",
-            "subtitle": "Rights, Policies and Vulnerable Groups",
-            "author": "Ray Jureidini",
-            "isbn": "9781035333585",
-            "mms": "9928794893606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794893606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Egypt and the Roman Empire",
+            "subtitle": "",
+            "author": "Allan Chester Johnson",
+            "isbn": "9780472911301",
+            "mms": "9928795887406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795887406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781035333585/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781035333585-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472911301-M.jpg?default=false"
             ],
-            "area": "Industries. Land use. Labor",
+            "area": "Economic history and conditions",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794893606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795887406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -318,21 +315,21 @@
             }
         },
         {
-            "title": "El perfil emprendedor",
-            "subtitle": "",
-            "author": "Adriana Paola Rodríguez Riaño",
-            "isbn": "9789586519854",
-            "mms": "9928794892706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794892706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Common stock values and yields",
+            "subtitle": "A study of common stocks as long-term investments with particular emphasis on investment yields",
+            "author": "Wilford J. Eiteman",
+            "isbn": "9780472914081",
+            "mms": "9928795886906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795886906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9789586519854-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472914081-M.jpg?default=false"
             ],
-            "area": "Economic theory. Demography",
+            "area": "Finance",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794892706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795886906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -355,21 +352,21 @@
             }
         },
         {
-            "title": "Bibliographie Analytique De L'afrique Antique Liii (2019)",
+            "title": "Philosophy of value",
             "subtitle": "",
-            "author": "Claude Briand-Ponsart",
-            "isbn": "9782728318407",
-            "mms": "9928794891806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794891806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "De Witt H. Parker",
+            "isbn": "9780472911639",
+            "mms": "9928795769106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795769106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782728318407-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472911639-M.jpg?default=false"
             ],
-            "area": "Economic history and conditions",
+            "area": "Economic theory. Demography",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794891806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795769106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -392,19 +389,21 @@
             }
         },
         {
-            "title": "New Advances in the Dairy Industry",
-            "subtitle": "",
-            "author": "Muhammad Subhan Qureshi",
-            "isbn": "",
-            "mms": "9928794886506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794886506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "title": "The grain supply of England during the Napoleonic period",
+            "subtitle": "A thesis",
+            "author": "William Freeman Galpin",
+            "isbn": "9780472910472",
+            "mms": "9928795765406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795765406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910472-M.jpg?default=false"
+            ],
             "area": "Industries. Land use. Labor",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794886506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795765406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -427,19 +426,21 @@
             }
         },
         {
-            "title": "Integrating Quality and Risk Management in Logistics",
-            "subtitle": "",
-            "author": "Marieta Stefanova",
-            "isbn": "",
-            "mms": "9928794880506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794880506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Industries. Land use. Labor",
+            "title": "Business looks at banks",
+            "subtitle": "A study of business behavior",
+            "author": "George Katona",
+            "isbn": "9780472911882",
+            "mms": "9928795760506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795760506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911882-M.jpg?default=false"
+            ],
+            "area": "Finance",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794880506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795760506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -459,19 +460,22 @@
             }
         },
         {
-            "title": "Cuarto informe sobre delitos y violencias en la provincia de Buenos Aires 2009-2021",
-            "subtitle": "",
-            "author": "Paz Cabral",
-            "isbn": "",
-            "mms": "9928794876306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794876306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Economic history and conditions",
+            "title": "Building blocks for greater corporate success",
+            "subtitle": "A new way to raise productivity, build financial strength, and increase stakeholder satisfaction",
+            "author": "James D. Spina",
+            "isbn": "9781837420339",
+            "mms": "9928795716306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795716306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781837420339/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781837420339-M.jpg?default=false"
+            ],
+            "area": "Finance",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794876306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795716306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -494,19 +498,22 @@
             }
         },
         {
-            "title": "Sur les hautes terres comme au ciel",
-            "subtitle": "Identités et territoires en Éthiopie",
-            "author": "Alain Gascon",
-            "isbn": "",
-            "mms": "9928794875406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794875406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Industries. Land use. Labor",
+            "title": "The fiscal Fed",
+            "subtitle": "How the US Central Bank funds government",
+            "author": "Will Bateman",
+            "isbn": "9780226851273",
+            "mms": "9928795716206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795716206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780226851273/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780226851273-M.jpg?default=false"
+            ],
+            "area": "Finance",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794875406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795716206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -529,19 +536,22 @@
             }
         },
         {
-            "title": "Penser la paysannerie médiévale, un défi impossible?",
-            "subtitle": "",
-            "author": "Alain Dierkens",
-            "isbn": "",
-            "mms": "9928794873806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794873806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Industries. Land use. Labor",
+            "title": "E-business",
+            "subtitle": "Higher education and intelligence applications",
+            "author": "Robert M.X. Wu",
+            "isbn": "9781789846850",
+            "mms": "9928794907606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794907606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781789846850/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781789846850-M.jpg?default=false"
+            ],
+            "area": "Commerce",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794873806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794907606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -564,19 +574,19 @@
             }
         },
         {
-            "title": "La stereotomia scientifica in Amédée François Frézier",
-            "subtitle": "Prodromi della geometria descrittiva nella scienza del taglio delle pietre",
-            "author": "Marta Salvatore",
+            "title": "Wirtschaft - das Füreinander-Leisten",
+            "subtitle": "Antrittsvorlesung am 11.05.2004 vor der Fakultät für Informatik der Universität Fridericiana zu Karlsruhe (TH)",
+            "author": "Götz W. Werner",
             "isbn": "",
-            "mms": "9928794873506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794873506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "mms": "9928794906806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794906806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [],
-            "area": "Industries. Land use. Labor",
+            "area": "Economic theory. Demography",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794873506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794906806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -599,19 +609,21 @@
             }
         },
         {
-            "title": "Aide canadienne au développement",
+            "title": "Innovation in Energy Security and Long-Term Energy Efficiency Ⅱ",
             "subtitle": "",
-            "author": "Stéphane Roussel",
-            "isbn": "",
-            "mms": "9928794872306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794872306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "author": "Manuela Tvaronavičienė",
+            "isbn": "9783036546629",
+            "mms": "9928794904106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794904106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9783036546629-M.jpg?default=false"
+            ],
             "area": "Industries. Land use. Labor",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794872306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794904106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -634,92 +646,95 @@
             }
         },
         {
-            "title": "Elektronisches Geld und Geldpolitik",
-            "subtitle": "Eine Analyse der Wechselwirkungen : Elektron, Neuausg",
-            "author": "Monika E. Hartmann",
-            "isbn": "",
-            "mms": "9928794871806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794871806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Finance",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794871806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Las ciencias económicas toman la palabra",
-            "subtitle": "Diálogos en un mundo cambiante",
-            "author": "editoras",
-            "isbn": "9786287709041",
-            "mms": "9928794871606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794871606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "La Mémoire de l'industrie",
+            "subtitle": "De l'usine au patrimoine",
+            "author": "Jean-Claude Daumas",
+            "isbn": "9782848678214",
+            "mms": "9928794903606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794903606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9786287709041-M.jpg?default=false"
-            ],
-            "area": "Economic history and conditions",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794871606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Validación de un instrumento para la medición de la sostenibilidad empresarial en pequeñas y medianas empresas",
-            "subtitle": "",
-            "author": "Ubeimar Aurelio Osorio Atehortúa",
-            "isbn": "9789588943848",
-            "mms": "9928794870906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794870906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9789588943848-M.jpg?default=false"
-            ],
-            "area": "Finance",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794870906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "L'émergence De Nouveaux Marchés",
-            "subtitle": "",
-            "author": "Manuela Martini",
-            "isbn": "9782111621190",
-            "mms": "9928794863906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794863906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782111621190-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9782848678214-M.jpg?default=false"
             ],
             "area": "Commerce",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794863906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794903606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
-            "title": "Explaining the Gender Wage Gap",
-            "subtitle": "The Missing Aspects of Discrimination",
-            "author": "Alicja Sielska",
-            "isbn": "9781035312597",
-            "mms": "9928794863306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794863306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Rethinking Gender Inequalities in Organizations",
+            "subtitle": "",
+            "author": "Penny Dick",
+            "isbn": "9781802207385",
+            "mms": "9928794895806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794895806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781035312597/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781035312597-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781802207385/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781802207385-M.jpg?default=false"
             ],
             "area": "Industries. Land use. Labor",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794863306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794895806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Food Security and Islamic Ethics",
+            "subtitle": "Rights, Policies and Vulnerable Groups",
+            "author": "Ray Jureidini",
+            "isbn": "9781035333585",
+            "mms": "9928794893606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794893606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781035333585/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781035333585-M.jpg?default=false"
+            ],
+            "area": "Industries. Land use. Labor",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794893606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "El perfil emprendedor",
+            "subtitle": "",
+            "author": "Adriana Paola Rodríguez Riaño",
+            "isbn": "9789586519854",
+            "mms": "9928794892706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794892706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9789586519854-M.jpg?default=false"
+            ],
+            "area": "Economic theory. Demography",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794892706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Bibliographie Analytique De L'afrique Antique Liii (2019)",
+            "subtitle": "",
+            "author": "Claude Briand-Ponsart",
+            "isbn": "9782728318407",
+            "mms": "9928794891806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794891806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782728318407-M.jpg?default=false"
+            ],
+            "area": "Economic history and conditions",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794891806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

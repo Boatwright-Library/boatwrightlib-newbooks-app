@@ -1,6 +1,6 @@
 {
     "subject": "Religion",
-    "generated": "2026-12-16T16:53:48-05:00",
+    "generated": "2026-12-17T11:41:54-05:00",
     "count": 40,
     "items": [
         {
@@ -23,19 +23,21 @@
             }
         },
         {
-            "title": "Zwischen Wiener Wald und Moslemkutten",
-            "subtitle": "(Alp-)Träumereien eines weißen Mitteleuropäers",
-            "author": "Rüdiger Lohlker",
-            "isbn": "",
-            "mms": "9928794890806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794890806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Islam. Bahai Faith. Theosophy, etc.",
+            "title": "Heloise and Abelard",
+            "subtitle": "",
+            "author": "Etienne Gilson",
+            "isbn": "9780472914067",
+            "mms": "9928795903906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795903906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472914067-M.jpg?default=false"
+            ],
+            "area": "Christian Denominations",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794890806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795903906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -58,22 +60,21 @@
             }
         },
         {
-            "title": "An interreligious dialogue",
-            "subtitle": "Portrayal of Jews in Dutch French-language periodicals (1680-1715)",
-            "author": "Michael Green",
-            "isbn": "9788323373636",
-            "mms": "9928794889206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794889206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The Russian revolution",
+            "subtitle": "",
+            "author": "Nikolaĭ Berdi︠a︡ev",
+            "isbn": "9780472913398",
+            "mms": "9928795896806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795896806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9788323373636/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9788323373636-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472913398-M.jpg?default=false"
             ],
-            "area": "Judaism",
+            "area": "Christianity",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794889206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795896806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -96,19 +97,21 @@
             }
         },
         {
-            "title": "Horizons marins, itinéraires spirituels (Ve-XVIIIe siècles). Volume II, Marins, navires et affaires",
-            "subtitle": "",
-            "author": "Henri Dubois",
-            "isbn": "",
-            "mms": "9928794871706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794871706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Christianity",
+            "title": "Papyrus codex of the Shepherd of Hermas",
+            "subtitle": "(Similitudes 2-9) with a fragment of the Mandates",
+            "author": "2nd century",
+            "isbn": "9780472913954",
+            "mms": "9928795892606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472913954-M.jpg?default=false"
+            ],
+            "area": "The Bible",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794871706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -131,19 +134,22 @@
             }
         },
         {
-            "title": "Cofrades y Devotos",
-            "subtitle": "Estudios Institucionales, Sociales y Económicos Entre Andalucía y América (siglos XVI-XVIII)",
-            "author": "",
-            "isbn": "",
-            "mms": "9928794867406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794867406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Christianity",
+            "title": "Jugendliche und Die Bibel",
+            "subtitle": "Eine Empirische Analyse Von Subjektiven Bedeutungszuschreibungen und Zugängen",
+            "author": "Marie-Theres Ultsch",
+            "isbn": "9783839441060",
+            "mms": "9928795778006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795778006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783839441060/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783839441060-M.jpg?default=false"
+            ],
+            "area": "The Bible",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794867406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795778006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -166,22 +172,21 @@
             }
         },
         {
-            "title": "Ritualisierende Agency in Todesritualen",
-            "subtitle": "Eine Untersuchung der Positionierung(en) von gemeinschaftsungebundenen Ritualleiter*innen in der Deutschschweiz",
-            "author": "Lilo Ruther",
-            "isbn": "9783658435721",
-            "mms": "9928794864206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794864206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The Puritan mind",
+            "subtitle": "",
+            "author": "Herbert W. Schneider",
+            "isbn": "9780472910984",
+            "mms": "9928795775706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795775706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783658435721/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783658435721-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472910984-M.jpg?default=false"
             ],
-            "area": "Religions. Mythology. Rationalism",
+            "area": "Christian Denominations",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794864206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795775706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -204,21 +209,21 @@
             }
         },
         {
-            "title": "Genre en traduction",
-            "subtitle": "Identité culturelle et politiques de transmission",
-            "author": "Sherry Simon",
-            "isbn": "9782848325798",
-            "mms": "9928794862406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794862406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Old Testament manuscripts in the Freer Collection",
+            "subtitle": "",
+            "author": "Henry A. Sanders",
+            "isbn": "9780472910359",
+            "mms": "9928795775106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795775106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782848325798-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472910359-M.jpg?default=false"
             ],
             "area": "The Bible",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794862406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795775106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -241,21 +246,22 @@
             }
         },
         {
-            "title": "Les cornes de Moïse",
-            "subtitle": "Faire entrer la Bible dans l'histoire",
-            "author": "Thomas Römer",
-            "isbn": "9782821814660",
-            "mms": "9928794861606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794861606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "New Testament manuscripts in the Freer Collection. Part I, The Washington manuscript of the Four Gospels",
+            "subtitle": "",
+            "author": "Henry A. Sanders",
+            "isbn": "9780472751914",
+            "mms": "9928795774806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795774806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782821814660-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9780472751914/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780472751914-M.jpg?default=false"
             ],
             "area": "The Bible",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794861606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795774806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -275,6 +281,200 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma994105273606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Sources of the synoptic Gospels",
+            "subtitle": "",
+            "author": "Carl S. Patton",
+            "isbn": "9780472910519",
+            "mms": "9928795774306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795774306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910519-M.jpg?default=false"
+            ],
+            "area": "The Bible",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795774306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The complete commentary of Oecumenius on the Apocalypse",
+            "subtitle": "From manuscripts at Messina, Rome, Salonika, and Athos",
+            "author": "Bishop of Tricca Oecumenius",
+            "isbn": "9780472910090",
+            "mms": "9928795768606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795768606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910090-M.jpg?default=false"
+            ],
+            "area": "The Bible",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795768606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Minor prophets in the Freer Collection and the Berlin fragment of Genesis",
+            "subtitle": "",
+            "author": "Carl Schmidt",
+            "isbn": "9780472910236",
+            "mms": "9928795764106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795764106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910236-M.jpg?default=false"
+            ],
+            "area": "The Bible",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795764106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "New Testament manuscripts in the Freer Collection. Part II, The Washington manuscript of the Epistles of Paul",
+            "subtitle": "",
+            "author": "Henry A. Sanders",
+            "isbn": "9780472910342",
+            "mms": "9928795760406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795760406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910342-M.jpg?default=false"
+            ],
+            "area": "The Bible",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795760406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Zwischen Wiener Wald und Moslemkutten",
+            "subtitle": "(Alp-)Träumereien eines weißen Mitteleuropäers",
+            "author": "Rüdiger Lohlker",
+            "isbn": "",
+            "mms": "9928794890806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794890806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Islam. Bahai Faith. Theosophy, etc.",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794890806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "An interreligious dialogue",
+            "subtitle": "Portrayal of Jews in Dutch French-language periodicals (1680-1715)",
+            "author": "Michael Green",
+            "isbn": "9788323373636",
+            "mms": "9928794889206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794889206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9788323373636/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9788323373636-M.jpg?default=false"
+            ],
+            "area": "Judaism",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794889206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Horizons marins, itinéraires spirituels (Ve-XVIIIe siècles). Volume II, Marins, navires et affaires",
+            "subtitle": "",
+            "author": "Henri Dubois",
+            "isbn": "",
+            "mms": "9928794871706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794871706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Christianity",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794871706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Cofrades y Devotos",
+            "subtitle": "Estudios Institucionales, Sociales y Económicos Entre Andalucía y América (siglos XVI-XVIII)",
+            "author": "",
+            "isbn": "",
+            "mms": "9928794867406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794867406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Christianity",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794867406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Ritualisierende Agency in Todesritualen",
+            "subtitle": "Eine Untersuchung der Positionierung(en) von gemeinschaftsungebundenen Ritualleiter*innen in der Deutschschweiz",
+            "author": "Lilo Ruther",
+            "isbn": "9783658435721",
+            "mms": "9928794864206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794864206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783658435721/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783658435721-M.jpg?default=false"
+            ],
+            "area": "Religions. Mythology. Rationalism",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794864206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Genre en traduction",
+            "subtitle": "Identité culturelle et politiques de transmission",
+            "author": "Sherry Simon",
+            "isbn": "9782848325798",
+            "mms": "9928794862406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794862406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782848325798-M.jpg?default=false"
+            ],
+            "area": "The Bible",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794862406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Les cornes de Moïse",
+            "subtitle": "Faire entrer la Bible dans l'histoire",
+            "author": "Thomas Römer",
+            "isbn": "9782821814660",
+            "mms": "9928794861606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794861606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782821814660-M.jpg?default=false"
+            ],
+            "area": "The Bible",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794861606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -513,196 +713,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794722906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Per amor del cielo",
-            "subtitle": "",
-            "author": "Samuela Marconcini",
-            "isbn": "",
-            "mms": "9928794719606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794719606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Practical Theology",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794719606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "A dangerous awakening",
-            "subtitle": "The politicization of religion in Nigeria",
-            "author": "Iheanyi M. Enwerem",
-            "isbn": "9782821819627",
-            "mms": "9928794712906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794712906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782821819627-M.jpg?default=false"
-            ],
-            "area": "Christianity",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794712906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "L'affaire du carmel d'Auschwitz (1985-1993)",
-            "subtitle": "Implication des ©?glises belge et franȧise dans la ršolution du conflit",
-            "author": "Thérèse Hebbelinck",
-            "isbn": "9782875581938",
-            "mms": "9928794712806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794712806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782875581938-M.jpg?default=false"
-            ],
-            "area": "Judaism",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794712806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Mongolian Ritual Texts in Manuscript Collections in the Czech Republic. Part 1",
-            "subtitle": "",
-            "author": "Ondřej Srba",
-            "isbn": "",
-            "mms": "9928794710406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794710406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "The Bible",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794710406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Three Eras One Faculty",
-            "subtitle": "A History of the First Faculty of Theology in Turkey (1900-1933)",
-            "author": "Metin Unver",
-            "isbn": "9786050709322",
-            "mms": "9928794704406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794704406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9786050709322/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9786050709322-M.jpg?default=false"
-            ],
-            "area": "Islam. Bahai Faith. Theosophy, etc.",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794704406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "O poder dos candomblés",
-            "subtitle": "Perseguição e resistência no Recôncavo da Bahia",
-            "author": "Edmar Ferreira Santos",
-            "isbn": "",
-            "mms": "9928794703906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794703906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Religions. Mythology. Rationalism",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794703906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Mordvinian Mythology",
-            "subtitle": "",
-            "author": "T. P. Devi︠a︡tkina",
-            "isbn": "",
-            "mms": "9928794676206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794676206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Religions. Mythology. Rationalism",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794676206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Indian Sufism since the seventeenth century",
-            "subtitle": "Saints, books, and empires in the Muslim Deccan",
-            "author": "Nile Green",
-            "isbn": "9786610552801",
-            "mms": "9928794674906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794674906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9786610552801/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9786610552801-M.jpg?default=false"
-            ],
-            "area": "Islam. Bahai Faith. Theosophy, etc.",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794674906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Pèlerinages d'Empire",
-            "subtitle": "Une histoire européenne du pèlerinage à La Mecque",
-            "author": "Luc Chantre",
-            "isbn": "",
-            "mms": "9928794669806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794669806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Islam. Bahai Faith. Theosophy, etc.",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794669806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Essai sur le philosémitisme catholique",
-            "subtitle": "Entre le premier et le second Vatican. Un parcours dans la modernité chrétienne",
-            "author": "Olivier Rota",
-            "isbn": "9782848323589",
-            "mms": "9928794647306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794647306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782848323589-M.jpg?default=false"
-            ],
-            "area": "Judaism",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794647306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "L’esprit saint",
-            "subtitle": "",
-            "author": "René Laurentin",
-            "isbn": "9782802803140",
-            "mms": "9928794643606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794643606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782802803140-M.jpg?default=false"
-            ],
-            "area": "Doctrinal Theology",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794643606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

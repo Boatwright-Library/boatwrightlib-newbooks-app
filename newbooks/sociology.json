@@ -1,6 +1,6 @@
 {
     "subject": "Sociology",
-    "generated": "2026-12-16T16:54:16-05:00",
+    "generated": "2026-12-17T11:42:17-05:00",
     "count": 40,
     "items": [
         {
@@ -23,19 +23,21 @@
             }
         },
         {
-            "title": "Multikulturalizem in migracije",
+            "title": "Study of sociology",
             "subtitle": "",
-            "author": "Marina Lukšič-Hacin",
-            "isbn": "",
-            "mms": "9928794911706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "author": "Herbert Spencer",
+            "isbn": "9780472911400",
+            "mms": "9928795776506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795776506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911400-M.jpg?default=false"
+            ],
             "area": "Sociology",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795776506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -58,21 +60,21 @@
             }
         },
         {
-            "title": "DiDaT WeiÃbuch Verantwortungsvoller Umgang mit digitalen Daten - Orientierungen eines transdisziplinären Prozesses",
+            "title": "World technology and human destiny",
             "subtitle": "",
-            "author": "Roland W. Scholz",
-            "isbn": "9783748924111",
-            "mms": "9928794893906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794893906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "Raymond Aron",
+            "isbn": "9780472910755",
+            "mms": "9928795772906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795772906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9783748924111-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472910755-M.jpg?default=false"
             ],
             "area": "Sociology",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794893906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795772906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -95,22 +97,19 @@
             }
         },
         {
-            "title": "Facebook, the Media and Democracy",
-            "subtitle": "Big Tech, Small State?",
-            "author": "Leighton Andrews",
-            "isbn": "9780429881541",
-            "mms": "9928794886806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794886806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780429881541/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780429881541-M.jpg?default=false"
-            ],
+            "title": "Multikulturalizem in migracije",
+            "subtitle": "",
+            "author": "Marina Lukšič-Hacin",
+            "isbn": "",
+            "mms": "9928794911706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
             "area": "Sociology",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794886806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -133,22 +132,21 @@
             }
         },
         {
-            "title": "Les défis du pluralisme",
+            "title": "DiDaT WeiÃbuch Verantwortungsvoller Umgang mit digitalen Daten - Orientierungen eines transdisziplinären Prozesses",
             "subtitle": "",
-            "author": "Daniela Heimpel",
-            "isbn": "9782760639492",
-            "mms": "9928794874806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794874806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "Roland W. Scholz",
+            "isbn": "9783748924111",
+            "mms": "9928794893906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794893906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9782760639492/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9782760639492-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9783748924111-M.jpg?default=false"
             ],
             "area": "Sociology",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794874806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794893906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -168,6 +166,44 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773023906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Facebook, the Media and Democracy",
+            "subtitle": "Big Tech, Small State?",
+            "author": "Leighton Andrews",
+            "isbn": "9780429881541",
+            "mms": "9928794886806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794886806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780429881541/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780429881541-M.jpg?default=false"
+            ],
+            "area": "Sociology",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794886806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Les défis du pluralisme",
+            "subtitle": "",
+            "author": "Daniela Heimpel",
+            "isbn": "9782760639492",
+            "mms": "9928794874806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794874806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9782760639492/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9782760639492-M.jpg?default=false"
+            ],
+            "area": "Sociology",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794874806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -668,40 +704,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794384106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "W kręgu wyobrażeń zbiorowych",
-            "subtitle": "Polityka, władza, społeczeństwo",
-            "author": "Andrzej Dubicki",
-            "isbn": "9788380889514",
-            "mms": "9928794371806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794371806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9788380889514-M.jpg?default=false"
-            ],
-            "area": "Sociology",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794371806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Digitalisierung. Privatheit und o¨ffentlicher Raum",
-            "subtitle": "",
-            "author": "Akademie der Wissenschaften in Göttingen",
-            "isbn": "",
-            "mms": "9928794370506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794370506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Sociology",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794370506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]
