@@ -1,6 +1,6 @@
 {
     "subject": "Business Administration",
-    "generated": "2026-12-17T11:35:19-05:00",
+    "generated": "2026-12-18T11:16:47-05:00",
     "count": 40,
     "items": [
         {
@@ -57,22 +57,21 @@
             }
         },
         {
-            "title": "E-business",
-            "subtitle": "Higher education and intelligence applications",
-            "author": "Robert M.X. Wu",
-            "isbn": "9781789846850",
-            "mms": "9928794907606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794907606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "近代中國的商會網絡及社會功能",
+            "subtitle": "",
+            "author": "李培德編",
+            "isbn": "9789888053162",
+            "mms": "9928795882306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795882306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781789846850/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781789846850-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9789888053162-M.jpg?default=false"
             ],
             "area": "Commerce",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794907606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795882306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -92,21 +91,22 @@
             }
         },
         {
-            "title": "La Mémoire de l'industrie",
-            "subtitle": "De l'usine au patrimoine",
-            "author": "Jean-Claude Daumas",
-            "isbn": "9782848678214",
-            "mms": "9928794903606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794903606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "E-business",
+            "subtitle": "Higher education and intelligence applications",
+            "author": "Robert M.X. Wu",
+            "isbn": "9781789846850",
+            "mms": "9928794907606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794907606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782848678214-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781789846850/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781789846850-M.jpg?default=false"
             ],
             "area": "Commerce",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794903606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794907606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -129,21 +129,21 @@
             }
         },
         {
-            "title": "L'émergence De Nouveaux Marchés",
-            "subtitle": "",
-            "author": "Manuela Martini",
-            "isbn": "9782111621190",
-            "mms": "9928794863906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794863906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "La Mémoire de l'industrie",
+            "subtitle": "De l'usine au patrimoine",
+            "author": "Jean-Claude Daumas",
+            "isbn": "9782848678214",
+            "mms": "9928794903606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794903606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782111621190-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9782848678214-M.jpg?default=false"
             ],
             "area": "Commerce",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794863906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794903606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -166,19 +166,21 @@
             }
         },
         {
-            "title": "The AI-Orchestrated Enterprise",
-            "subtitle": "Designing Trusted Agentic AI Systems for Oracle, SAP, and Mission-Critical Business Operations",
-            "author": "Javid Ur Rahaman",
-            "isbn": "",
-            "mms": "9928794832406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794832406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Unknown",
+            "title": "L'émergence De Nouveaux Marchés",
+            "subtitle": "",
+            "author": "Manuela Martini",
+            "isbn": "9782111621190",
+            "mms": "9928794863906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794863906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782111621190-M.jpg?default=false"
+            ],
+            "area": "Commerce",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794832406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794863906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -198,6 +200,22 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928753748306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The AI-Orchestrated Enterprise",
+            "subtitle": "Designing Trusted Agentic AI Systems for Oracle, SAP, and Mission-Critical Business Operations",
+            "author": "Javid Ur Rahaman",
+            "isbn": "",
+            "mms": "9928794832406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794832406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794832406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -690,25 +708,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794065806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Gramáticas actuales de la relación hombre-trabajo",
-            "subtitle": "",
-            "author": "Sigmar Malvezzi",
-            "isbn": "9789588436814",
-            "mms": "9928794049506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794049506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9789588436814/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9789588436814-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794049506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

@@ -1,6 +1,6 @@
 {
     "subject": "Mathematics",
-    "generated": "2026-12-17T11:40:05-05:00",
+    "generated": "2026-12-18T11:21:27-05:00",
     "count": 40,
     "items": [
         {
@@ -163,6 +163,63 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795888906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Prealgebra 2e",
+            "subtitle": "",
+            "author": "Lynn Marecek",
+            "isbn": "9781951693190",
+            "mms": "9928795875006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795875006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781951693190/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781951693190-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795875006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Elementary algebra 2e",
+            "subtitle": "",
+            "author": "Lynn Marecek",
+            "isbn": "9781951693206",
+            "mms": "9928795868406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795868406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781951693206/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781951693206-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795868406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Intermediate algebra 2e",
+            "subtitle": "",
+            "author": "Lynn Marecek",
+            "isbn": "9781951693244",
+            "mms": "9928795866106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795866106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781951693244/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781951693244-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795866106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -651,57 +708,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794689706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Nonlinear Evolution Equations",
-            "subtitle": "",
-            "author": "Boling Guo",
-            "isbn": "9783110615470",
-            "mms": "9928794683706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794683706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783110615470/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783110615470-M.jpg?default=false"
-            ],
-            "area": "Mathematics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794683706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "New Development of Neutrosophic Probability, Neutrosophic Statistics, Neutrosophic Algebraic Structures, and Neutrosophic & Plithogenic Optimizations",
-            "subtitle": "",
-            "author": "Florentin Smarandache",
-            "isbn": "",
-            "mms": "9928794670906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794670906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Mathematics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794670906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Exact and Heuristic Scheduling Algorithms",
-            "subtitle": "",
-            "author": "Frank Werner",
-            "isbn": "",
-            "mms": "9928794663406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794663406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Mathematics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794663406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

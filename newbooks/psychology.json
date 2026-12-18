@@ -1,6 +1,6 @@
 {
     "subject": "Psychology",
-    "generated": "2026-12-17T11:41:23-05:00",
+    "generated": "2026-12-18T11:22:44-05:00",
     "count": 40,
     "items": [
         {
@@ -37,6 +37,43 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795886206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Psychology 2e",
+            "subtitle": "",
+            "author": "Rose M. Spielman",
+            "isbn": "9781951693237",
+            "mms": "9928795874906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795874906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781951693237/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781951693237-M.jpg?default=false"
+            ],
+            "area": "Psychology",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795874906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Psychologia",
+            "subtitle": "",
+            "author": "",
+            "isbn": "9788394883881",
+            "mms": "9928795868506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795868506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9788394883881-M.jpg?default=false"
+            ],
+            "area": "Psychology",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795868506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -652,40 +689,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794050206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Investigación de fenómenos psicosociales",
-            "subtitle": "Una aproximación para el encuentro con el otro",
-            "author": "Paola Andrea Carmona-Toro",
-            "isbn": "9789588943688",
-            "mms": "9928794027506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794027506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9789588943688-M.jpg?default=false"
-            ],
-            "area": "Psychology",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794027506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "COVID-19 Outbreak and Beyond",
-            "subtitle": "",
-            "author": "Paolo Roma",
-            "isbn": "",
-            "mms": "9928793998606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793998606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Psychology",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793998606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

@@ -1,6 +1,6 @@
 {
     "subject": "Global Studies",
-    "generated": "2026-12-17T11:38:24-05:00",
+    "generated": "2026-12-18T11:19:52-05:00",
     "count": 40,
     "items": [
         {
@@ -19,6 +19,62 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795889806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "香港文化政治",
+            "subtitle": "",
+            "author": "馬傑偉",
+            "isbn": "9789888053193",
+            "mms": "9928795882806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795882806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9789888053193-M.jpg?default=false"
+            ],
+            "area": "Political institutions and public administration (Asia, Africa, Australia, Pacific Area, etc.)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795882806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The civil service in Hong Kong",
+            "subtitle": "Continuity and change",
+            "author": "Ahmed Shafiqul Huque",
+            "isbn": "9781282705777",
+            "mms": "9928795879606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795879606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781282705777/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781282705777-M.jpg?default=false"
+            ],
+            "area": "Political institutions and public administration (Asia, Africa, Australia, Pacific Area, etc.)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795879606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Decolonizing colonial heritage",
+            "subtitle": "New agendas, actors and practices in and beyond europe",
+            "author": "Britta Timm Knudsen",
+            "isbn": "9781000473605",
+            "mms": "9928795874806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795874806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781000473605/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781000473605-M.jpg?default=false"
+            ],
+            "area": "Colonies and colonization. Emigration and immigration. International migration",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795874806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -641,62 +697,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794503506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Genre, Nouvelle Division Internationale du Travail et Migrations",
-            "subtitle": "",
-            "author": "Christine Verschuur",
-            "isbn": "9782940503902",
-            "mms": "9928794502806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794502806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782940503902-M.jpg?default=false"
-            ],
-            "area": "Colonies and colonization. Emigration and immigration. International migration",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794502806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Engaging citizens in policy making",
-            "subtitle": "E-participation practices in Europe",
-            "author": "Veiko Lember",
-            "isbn": "9781800374362",
-            "mms": "9928794485706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794485706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781800374362/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781800374362-M.jpg?default=false"
-            ],
-            "area": "Political institutions and public administration",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794485706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Grand challenges of planetary governance",
-            "subtitle": "Global order in turbulent times",
-            "author": "Oran R. Young",
-            "isbn": "9781802200720",
-            "mms": "9928794482706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794482706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781802200720/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781802200720-M.jpg?default=false"
-            ],
-            "area": "International relations",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794482706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

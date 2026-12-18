@@ -1,6 +1,6 @@
 {
     "subject": "Political Science",
-    "generated": "2026-12-17T11:41:12-05:00",
+    "generated": "2026-12-18T11:22:33-05:00",
     "count": 40,
     "items": [
         {
@@ -289,6 +289,63 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Zhonghua jue qi wei ?",
+            "subtitle": "Quan qiu hua shi dai zhong ruan shi li de jing sai",
+            "author": "林垂宙",
+            "isbn": "9789888053483",
+            "mms": "9928795881506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795881506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9789888053483/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9789888053483-M.jpg?default=false"
+            ],
+            "area": "History of Asia",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795881506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "In der Arena der preußischen Verfassungsdebatte",
+            "subtitle": "Adlige Gutsbesitzer der Mark und Provinz Brandenburg 1806-1847",
+            "author": "Karsten Holste",
+            "isbn": "9783050064512",
+            "mms": "9928795880906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795880906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783050064512/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783050064512-M.jpg?default=false"
+            ],
+            "area": "History of Germany",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795880906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "A Revolution Across Art and Science",
+            "subtitle": "Participatory Knowledge Production in China's Great Leap Forward",
+            "author": "Christine I. Ho",
+            "isbn": "9789888900435",
+            "mms": "9928795878606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795878606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9789888900435/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9789888900435-M.jpg?default=false"
+            ],
+            "area": "History of Asia",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795878606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -667,57 +724,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795760706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "In a land of aid",
-            "subtitle": "Essays on the Palestinian condition",
-            "author": "Sa'ed Atshan",
-            "isbn": "9781503648975",
-            "mms": "9928795416406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795416406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781503648975/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781503648975-M.jpg?default=false"
-            ],
-            "area": "History of Asia",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795416406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Slovenski izseljenci in zahodna Evropa v obdobju prve Jugoslavije",
-            "subtitle": "",
-            "author": "Marjan Drnovšek",
-            "isbn": "",
-            "mms": "9928794913206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794913206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "History of Balkan Peninsula",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794913206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Trama del paesaggio",
-            "subtitle": "Racconti e immagini del Grand Tour tra geografia, storia e progetto territoriale",
-            "author": "",
-            "isbn": "",
-            "mms": "9928794911806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "History of Italy",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

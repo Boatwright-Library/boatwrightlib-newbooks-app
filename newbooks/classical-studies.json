@@ -1,6 +1,6 @@
 {
     "subject": "Classical Studies",
-    "generated": "2026-12-17T11:35:52-05:00",
+    "generated": "2026-12-18T11:17:19-05:00",
     "count": 40,
     "items": [
         {
@@ -75,25 +75,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Women officeholders in early Christianity",
-            "subtitle": "Epigraphical and literary studies",
-            "author": "Ute E. Eisen",
-            "isbn": "9780814659502",
-            "mms": "9928757549406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928757549406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780814659502/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780814659502-M.jpg?default=false"
-            ],
-            "area": "Christianity",
-            "formats": [
-                "print"
-            ],
-            "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928757549406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -720,6 +701,22 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794875406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "中國與世界之多元歷史探論",
+            "subtitle": "",
+            "author": "陳明銶",
+            "isbn": "",
+            "mms": "9928794868106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794868106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "History of Asia",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794868106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

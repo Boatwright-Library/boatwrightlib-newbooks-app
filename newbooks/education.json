@@ -1,6 +1,6 @@
 {
     "subject": "Education",
-    "generated": "2026-12-17T11:37:13-05:00",
+    "generated": "2026-12-18T11:18:42-05:00",
     "count": 40,
     "items": [
         {
@@ -252,6 +252,25 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795884906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Bildungsregionen in der wissenschaftlichen Weiterbildung",
+            "subtitle": "",
+            "author": "Bastian Steinmuller",
+            "isbn": "9783763967025",
+            "mms": "9928795863606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795863606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783763967025/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783763967025-M.jpg?default=false"
+            ],
+            "area": "Theory and practice of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795863606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -691,24 +710,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794791806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Accommodements Religieux",
-            "subtitle": "",
-            "author": "Myriam Bizien-Filippi",
-            "isbn": "9782753593435",
-            "mms": "9928794783806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794783806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782753593435-M.jpg?default=false"
-            ],
-            "area": "Special aspects of education",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794783806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

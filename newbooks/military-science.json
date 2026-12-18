@@ -1,8 +1,27 @@
 {
     "subject": "Military Science",
-    "generated": "2026-12-17T11:40:19-05:00",
+    "generated": "2026-12-18T11:21:38-05:00",
     "count": 40,
     "items": [
+        {
+            "title": "Strategy and airpower in the East and South China Sea",
+            "subtitle": "China, the United States, and great power rivalry",
+            "author": "Dag Henriksen",
+            "isbn": "9781003681113",
+            "mms": "9928795861706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795861706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781003681113/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781003681113-M.jpg?default=false"
+            ],
+            "area": "Air forces. Air warfare",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795861706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
         {
             "title": "Feature papers of drones. Volume 1",
             "subtitle": "",
@@ -688,24 +707,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928791461206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "UAV or Drones for Remote Sensing Applications. Volume 1",
-            "subtitle": "",
-            "author": "Felipe Gonzalez Toro",
-            "isbn": "9783038970927",
-            "mms": "9928791182506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928791182506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9783038970927-M.jpg?default=false"
-            ],
-            "area": "Air forces. Air warfare",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928791182506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

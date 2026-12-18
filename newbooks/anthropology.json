@@ -1,6 +1,6 @@
 {
     "subject": "Anthropology",
-    "generated": "2026-12-17T11:34:32-05:00",
+    "generated": "2026-12-18T11:16:02-05:00",
     "count": 40,
     "items": [
         {
@@ -74,6 +74,24 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Of Humans, Pigs, and Souls",
+            "subtitle": "An Essay on the Yagwoia Womba Complex",
+            "author": "Jadran Mimica",
+            "isbn": "9781912808359",
+            "mms": "9928795869306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795869306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9781912808359-M.jpg?default=false"
+            ],
+            "area": "Folklore",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795869306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -675,22 +693,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794288406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Tolkien et la Terre du Milieu",
-            "subtitle": "Un monde en palimpsestes",
-            "author": "Quentin Feltgen",
-            "isbn": "",
-            "mms": "9928794283106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794283106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Anthropology",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794283106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

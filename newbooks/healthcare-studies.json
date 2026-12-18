@@ -1,6 +1,6 @@
 {
     "subject": "Healthcare Studies",
-    "generated": "2026-12-17T11:38:42-05:00",
+    "generated": "2026-12-18T11:20:09-05:00",
     "count": 40,
     "items": [
         {
@@ -33,6 +33,25 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795910306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Sperm Stories",
+            "subtitle": "Ethics on Borders and Boundaries",
+            "author": "Stine Willum Adrian",
+            "isbn": "9781807914868",
+            "mms": "9928795883106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795883106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781807914868/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781807914868-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795883106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -736,25 +755,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795784306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Microelectrode Biosensors",
-            "subtitle": "",
-            "author": "Stéphane Marinesco",
-            "isbn": "9781627033701",
-            "mms": "9928795784206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795784206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781627033701/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781627033701-M.jpg?default=false"
-            ],
-            "area": "Unknown",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795784206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

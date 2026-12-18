@@ -1,6 +1,6 @@
 {
     "subject": "History",
-    "generated": "2026-12-17T11:39:02-05:00",
+    "generated": "2026-12-18T11:20:26-05:00",
     "count": 40,
     "items": [
         {
@@ -336,43 +336,6 @@
             }
         },
         {
-            "title": "Beyond the war",
-            "subtitle": "Argentines and islanders in an unknown Falklands",
-            "author": "Sebastián Carassai",
-            "isbn": "9781009556613",
-            "mms": "9928765509106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765509106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781009556613/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781009556613-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "print"
-            ],
-            "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765509106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "The Elizabethan journals",
-            "subtitle": "Being a record of those things most talked of during the years 1591-1603",
-            "author": "G. B. Harrison",
-            "isbn": "9780472912384",
-            "mms": "9928795892406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472912384-M.jpg?default=false"
-            ],
-            "area": "History of Great Britain",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
             "title": "Hiroshima, 8:15",
             "subtitle": "The lost memoir",
             "author": "Kiyoshi Tanimoto",
@@ -391,21 +354,21 @@
             }
         },
         {
-            "title": "Aubrey's Brief lives",
-            "subtitle": "",
-            "author": "John Aubrey",
-            "isbn": "9780472912407",
-            "mms": "9928795892106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The Elizabethan journals",
+            "subtitle": "Being a record of those things most talked of during the years 1591-1603",
+            "author": "G. B. Harrison",
+            "isbn": "9780472912384",
+            "mms": "9928795892406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472912407-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472912384-M.jpg?default=false"
             ],
             "area": "History of Great Britain",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -428,21 +391,21 @@
             }
         },
         {
-            "title": "Soknopaiou Nesos",
-            "subtitle": "The University of Michigan excavations at Dime in 1931-34",
-            "author": "Arthur E. R. Boak",
-            "isbn": "9780472913879",
-            "mms": "9928795891606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Aubrey's Brief lives",
+            "subtitle": "",
+            "author": "John Aubrey",
+            "isbn": "9780472912407",
+            "mms": "9928795892106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472913879-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472912407-M.jpg?default=false"
             ],
-            "area": "History of Africa",
+            "area": "History of Great Britain",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -462,95 +425,21 @@
             }
         },
         {
-            "title": "Escape in Italy",
-            "subtitle": "The narrative of Lieutenant William L. Newnan United States Rangers",
-            "author": "William L. Newnan",
-            "isbn": "9780472912483",
-            "mms": "9928795889506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795889506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Soknopaiou Nesos",
+            "subtitle": "The University of Michigan excavations at Dime in 1931-34",
+            "author": "Arthur E. R. Boak",
+            "isbn": "9780472913879",
+            "mms": "9928795891606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472912483-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472913879-M.jpg?default=false"
             ],
-            "area": "History (General)",
+            "area": "History of Africa",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795889506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Two ships",
-            "subtitle": "Jamestown 1619, Plymouth 1620, and the struggle for the soul of America",
-            "author": "David S. Reynolds",
-            "isbn": "9780593490235",
-            "mms": "9928757249906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928757249906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780593490235/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780593490235-M.jpg?default=false"
-            ],
-            "area": "United States",
-            "formats": [
-                "print"
-            ],
-            "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928757249906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Peloponnesian War",
-            "subtitle": "The Thomas Hobbes translation",
-            "author": "Thucydides. History of the Peloponnesian War",
-            "isbn": "9780472911295",
-            "mms": "9928795887806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795887806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472911295-M.jpg?default=false"
-            ],
-            "area": "History of Greece",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795887806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "The risorgimento",
-            "subtitle": "Italy's path to modernity, 1770-1870",
-            "author": "Gabriele B. Clemens",
-            "isbn": "9783412533151",
-            "mms": "9928753750306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928753750306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783412533151/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783412533151-M.jpg?default=false"
-            ],
-            "area": "History of Italy",
-            "formats": [
-                "print"
-            ],
-            "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928753750306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Preliminary report of the University of Michigan excavations at Sepphoris, Palestine, in 1931",
-            "subtitle": "",
-            "author": "Leroy Waterman",
-            "isbn": "9780472911349",
-            "mms": "9928795886306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795886306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472911349-M.jpg?default=false"
-            ],
-            "area": "History of Asia",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795886306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -573,21 +462,21 @@
             }
         },
         {
-            "title": "Life in a noble household, 1641-1700",
-            "subtitle": "",
-            "author": "Gladys Scott Thomson",
-            "isbn": "9780472911356",
-            "mms": "9928795885906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Escape in Italy",
+            "subtitle": "The narrative of Lieutenant William L. Newnan United States Rangers",
+            "author": "William L. Newnan",
+            "isbn": "9780472912483",
+            "mms": "9928795889506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795889506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472911356-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472912483-M.jpg?default=false"
             ],
-            "area": "History of Great Britain",
+            "area": "History (General)",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795889506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -607,6 +496,117 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991919293606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Peloponnesian War",
+            "subtitle": "The Thomas Hobbes translation",
+            "author": "Thucydides. History of the Peloponnesian War",
+            "isbn": "9780472911295",
+            "mms": "9928795887806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795887806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911295-M.jpg?default=false"
+            ],
+            "area": "History of Greece",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795887806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Preliminary report of the University of Michigan excavations at Sepphoris, Palestine, in 1931",
+            "subtitle": "",
+            "author": "Leroy Waterman",
+            "isbn": "9780472911349",
+            "mms": "9928795886306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795886306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911349-M.jpg?default=false"
+            ],
+            "area": "History of Asia",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795886306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Life in a noble household, 1641-1700",
+            "subtitle": "",
+            "author": "Gladys Scott Thomson",
+            "isbn": "9780472911356",
+            "mms": "9928795885906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911356-M.jpg?default=false"
+            ],
+            "area": "History of Great Britain",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Zhonghua jue qi wei ?",
+            "subtitle": "Quan qiu hua shi dai zhong ruan shi li de jing sai",
+            "author": "林垂宙",
+            "isbn": "9789888053483",
+            "mms": "9928795881506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795881506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9789888053483/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9789888053483-M.jpg?default=false"
+            ],
+            "area": "History of Asia",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795881506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "In der Arena der preußischen Verfassungsdebatte",
+            "subtitle": "Adlige Gutsbesitzer der Mark und Provinz Brandenburg 1806-1847",
+            "author": "Karsten Holste",
+            "isbn": "9783050064512",
+            "mms": "9928795880906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795880906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783050064512/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783050064512-M.jpg?default=false"
+            ],
+            "area": "History of Germany",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795880906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "A Revolution Across Art and Science",
+            "subtitle": "Participatory Knowledge Production in China's Great Leap Forward",
+            "author": "Christine I. Ho",
+            "isbn": "9789888900435",
+            "mms": "9928795878606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795878606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9789888900435/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9789888900435-M.jpg?default=false"
+            ],
+            "area": "History of Asia",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795878606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
