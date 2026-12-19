@@ -1,6 +1,6 @@
 {
     "subject": "Marketing",
-    "generated": "2026-12-18T11:21:09-05:00",
+    "generated": "2026-12-19T10:34:04-05:00",
     "count": 40,
     "items": [
         {
@@ -17,6 +17,76 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928778684406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The Research Contributions of Donald R. Lehmann to Marketing, Volume 4",
+            "subtitle": "Customer Behavior",
+            "author": "Jeffrey R. Parker",
+            "isbn": "9783031880674",
+            "mms": "9928795715906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783031880674/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783031880674-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The consumer insights handbook",
+            "subtitle": "Using audience research to make smart decisions",
+            "author": "Danielle Sarver Coombs",
+            "isbn": "",
+            "mms": "9928773946006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773946006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Commerce",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773946006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Marketing Scales Handbook",
+            "subtitle": "Multi-Item Measures for Consumer Insight Research. Volume 13",
+            "author": "Gordon C. Bruner",
+            "isbn": "",
+            "mms": "9928795415806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795415806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795415806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Resurrecting the street",
+            "subtitle": "Overcoming the greatest operational crisis in history",
+            "author": "Jeff Ingber",
+            "isbn": "9780985410001",
+            "mms": "9928765145406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765145406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780985410001/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780985410001-M.jpg?default=false"
+            ],
+            "area": "Commerce",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765145406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -39,22 +109,6 @@
             }
         },
         {
-            "title": "The consumer insights handbook",
-            "subtitle": "Using audience research to make smart decisions",
-            "author": "Danielle Sarver Coombs",
-            "isbn": "",
-            "mms": "9928773946006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773946006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Commerce",
-            "formats": [
-                "print"
-            ],
-            "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773946006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
             "title": "Soziale Marktwirtschaft in der digitalen Zukunft",
             "subtitle": "Foresight-BerichtStrategischer Vorausschauprozess des BMWi Dirk Holtmannspötter und viele andere",
             "author": "Dirk Holtmannspötter",
@@ -70,25 +124,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794612306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Resurrecting the street",
-            "subtitle": "Overcoming the greatest operational crisis in history",
-            "author": "Jeff Ingber",
-            "isbn": "9780985410001",
-            "mms": "9928765145406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765145406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780985410001/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780985410001-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "print"
-            ],
-            "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765145406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -690,41 +725,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928790645406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Longitudinale Betrachtung der Kognitiven Dissonanz",
-            "subtitle": "",
-            "author": "Monika Koller",
-            "isbn": "9783631574584",
-            "mms": "9928790545306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928790545306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783631574584/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783631574584-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928790545306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Der Einfluss von Kundenzufriedenheit auf die Kundenloyalitaet und die Wirkung der Wettbewerbsintensitaet am Beispiel der Gemeinschaftsverpflegungsgastronomie",
-            "subtitle": "",
-            "author": "Thomas Peschta",
-            "isbn": "",
-            "mms": "9928790538206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928790538206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928790538206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

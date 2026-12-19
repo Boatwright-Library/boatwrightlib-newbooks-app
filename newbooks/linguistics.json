@@ -1,6 +1,6 @@
 {
     "subject": "Linguistics",
-    "generated": "2026-12-18T11:21:05-05:00",
+    "generated": "2026-12-19T10:34:01-05:00",
     "count": 40,
     "items": [
         {
@@ -75,6 +75,25 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795758806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The Philosophy of Translation",
+            "subtitle": "",
+            "author": "Damion Searls",
+            "isbn": "9780300280654",
+            "mms": "9928795415706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795415706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780300280654/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780300280654-M.jpg?default=false"
+            ],
+            "area": "Philology. Linguistics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795415706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -677,22 +696,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794442006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Sprachatlas des Dolomitenladinischen und angrenzender Gebiete. Volume 2",
-            "subtitle": "",
-            "author": "Hans Goebl",
-            "isbn": "",
-            "mms": "9928794423306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794423306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Philology. Linguistics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794423306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

@@ -1,6 +1,6 @@
 {
     "subject": "American Studies",
-    "generated": "2026-12-18T11:15:47-05:00",
+    "generated": "2026-12-19T10:29:03-05:00",
     "count": 40,
     "items": [
         {
@@ -182,6 +182,25 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795758906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Parables, fantasies, fragments",
+            "subtitle": "",
+            "author": "Nathaniel Hawthorne",
+            "isbn": "9781598538618",
+            "mms": "9928795757606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795757606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781598538618/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781598538618-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795757606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -705,22 +724,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794424906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Estudios de escritura indígena tradicional azteca-náhuatl",
-            "subtitle": "",
-            "author": "Joaquín Galarza",
-            "isbn": "",
-            "mms": "9928794375806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794375806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794375806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

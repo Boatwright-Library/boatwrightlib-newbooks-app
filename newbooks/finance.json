@@ -1,6 +1,6 @@
 {
     "subject": "Finance",
-    "generated": "2026-12-18T11:19:22-05:00",
+    "generated": "2026-12-19T10:32:25-05:00",
     "count": 40,
     "items": [
         {
@@ -94,6 +94,25 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795716206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The State and Your Hard-Earned Money: A Global Perspective on Morality and Public Finance",
+            "subtitle": "",
+            "author": "Paolo Mauro",
+            "isbn": "9780691258386",
+            "mms": "9928795414506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795414506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780691258386/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780691258386-M.jpg?default=false"
+            ],
+            "area": "Public finance",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795414506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -695,24 +714,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793540906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "La place financière de Paris au XXe siècle",
-            "subtitle": "Des ambitions contrariées",
-            "author": "Laure Quennouëlle-Corre",
-            "isbn": "9782821853959",
-            "mms": "9928793539406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793539406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782821853959-M.jpg?default=false"
-            ],
-            "area": "Finance",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793539406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

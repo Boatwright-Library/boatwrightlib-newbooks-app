@@ -1,6 +1,6 @@
 {
     "subject": "Economics",
-    "generated": "2026-12-18T11:18:09-05:00",
+    "generated": "2026-12-19T10:31:12-05:00",
     "count": 40,
     "items": [
         {
@@ -554,25 +554,6 @@
             }
         },
         {
-            "title": "American icon",
-            "subtitle": "Alan Mulally and the fight to save Ford Motor Company",
-            "author": "Bryce G. Hoffman",
-            "isbn": "9780307886064",
-            "mms": "9928753448206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928753448206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780307886064/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780307886064-M.jpg?default=false"
-            ],
-            "area": "Industries. Land use. Labor",
-            "formats": [
-                "print"
-            ],
-            "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928753448206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
             "title": "The fiscal Fed",
             "subtitle": "How the US Central Bank funds government",
             "author": "Will Bateman",
@@ -589,6 +570,60 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795716206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The Research Contributions of Donald R. Lehmann to Marketing, Volume 4",
+            "subtitle": "Customer Behavior",
+            "author": "Jeffrey R. Parker",
+            "isbn": "9783031880674",
+            "mms": "9928795715906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783031880674/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783031880674-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Marketing Scales Handbook",
+            "subtitle": "Multi-Item Measures for Consumer Insight Research. Volume 13",
+            "author": "Gordon C. Bruner",
+            "isbn": "",
+            "mms": "9928795415806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795415806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795415806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The State and Your Hard-Earned Money: A Global Perspective on Morality and Public Finance",
+            "subtitle": "",
+            "author": "Paolo Mauro",
+            "isbn": "9780691258386",
+            "mms": "9928795414506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795414506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780691258386/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780691258386-M.jpg?default=false"
+            ],
+            "area": "Public finance",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795414506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -698,42 +733,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794893606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "El perfil emprendedor",
-            "subtitle": "",
-            "author": "Adriana Paola Rodríguez Riaño",
-            "isbn": "9789586519854",
-            "mms": "9928794892706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794892706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9789586519854-M.jpg?default=false"
-            ],
-            "area": "Economic theory. Demography",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794892706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Bibliographie Analytique De L'afrique Antique Liii (2019)",
-            "subtitle": "",
-            "author": "Claude Briand-Ponsart",
-            "isbn": "9782728318407",
-            "mms": "9928794891806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794891806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782728318407-M.jpg?default=false"
-            ],
-            "area": "Economic history and conditions",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794891806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

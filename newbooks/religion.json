@@ -1,6 +1,6 @@
 {
     "subject": "Religion",
-    "generated": "2026-12-18T11:23:14-05:00",
+    "generated": "2026-12-19T10:36:02-05:00",
     "count": 40,
     "items": [
         {
@@ -334,6 +334,25 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795760406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Ecopiety Green Media and the Dilemma of Environmental Virtue",
+            "subtitle": "",
+            "author": "Sarah McFarland Taylor",
+            "isbn": "9781479844883",
+            "mms": "9928795416206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795416206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781479844883/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781479844883-M.jpg?default=false"
+            ],
+            "area": "Religions. Mythology. Rationalism",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795416206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -694,22 +713,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794722906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Per amor del cielo",
-            "subtitle": "",
-            "author": "Samuela Marconcini",
-            "isbn": "",
-            "mms": "9928794719606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794719606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Practical Theology",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794719606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

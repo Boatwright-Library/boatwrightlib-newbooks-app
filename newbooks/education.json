@@ -1,6 +1,6 @@
 {
     "subject": "Education",
-    "generated": "2026-12-18T11:18:42-05:00",
+    "generated": "2026-12-19T10:31:42-05:00",
     "count": 40,
     "items": [
         {
@@ -380,6 +380,44 @@
             }
         },
         {
+            "title": "Classroom Mindscapes",
+            "subtitle": "An Introduction to Neurodiversity for Educators",
+            "author": "Sarah E. Silverman",
+            "isbn": "9780806197371",
+            "mms": "9928795715706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780806197371/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780806197371-M.jpg?default=false"
+            ],
+            "area": "Theory and practice of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Skipping school",
+            "subtitle": "A history of American homeschooling and how it went mainstream",
+            "author": "Dixie Dillon Lane",
+            "isbn": "9781467470094",
+            "mms": "9928795415406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795415406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781467470094/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781467470094-M.jpg?default=false"
+            ],
+            "area": "Special aspects of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795415406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
             "title": "Decolonialidade afro-brasileira",
             "subtitle": "A educação para a diferença",
             "author": "Eduardo Oliveira Miranda",
@@ -676,40 +714,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794845006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Pensar para resolver",
-            "subtitle": "Estrategias de enseñanza basadas en investigación e integradas al currículo",
-            "author": "Janeth Patricia Narváez Palacios",
-            "isbn": "9786287765115",
-            "mms": "9928794813906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794813906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9786287765115-M.jpg?default=false"
-            ],
-            "area": "Theory and practice of education",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794813906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Teaching history to face the world today",
-            "subtitle": "Socially-conscious approaches, activity proposals and historical thinking competencies",
-            "author": "Cosme J. Gómez Carrasco",
-            "isbn": "",
-            "mms": "9928794791806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794791806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Theory and practice of education",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794791806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

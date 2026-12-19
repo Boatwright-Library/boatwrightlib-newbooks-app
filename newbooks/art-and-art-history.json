@@ -1,6 +1,6 @@
 {
     "subject": "Art and Art History",
-    "generated": "2026-12-18T11:16:16-05:00",
+    "generated": "2026-12-19T10:29:31-05:00",
     "count": 40,
     "items": [
         {
@@ -189,80 +189,6 @@
             }
         },
         {
-            "title": "Vitamin D2",
-            "subtitle": "New perspectives in drawing",
-            "author": "",
-            "isbn": "9780714876443",
-            "mms": "9928765246906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765246906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780714876443/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780714876443-M.jpg?default=false"
-            ],
-            "area": "Drawing. Design. Illustration",
-            "formats": [
-                "print"
-            ],
-            "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765246906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Carolingian art",
-            "subtitle": "A study of early medieval painting and sculpture in Western Europe",
-            "author": "R. P. Hinks",
-            "isbn": "9780472910724",
-            "mms": "9928795774206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795774206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472910724-M.jpg?default=false"
-            ],
-            "area": "Visual arts",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795774206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Claudette Johnson",
-            "subtitle": "Presence",
-            "author": "Dorothy Price",
-            "isbn": "9781913645540",
-            "mms": "9928765246806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765246806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781913645540/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781913645540-M.jpg?default=false"
-            ],
-            "area": "Visual arts",
-            "formats": [
-                "print"
-            ],
-            "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765246806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "East Christian paintings in the Freer Collection",
-            "subtitle": "",
-            "author": "Charles Rufus Morey",
-            "isbn": "9780472910649",
-            "mms": "9928795773906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795773906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472910649-M.jpg?default=false"
-            ],
-            "area": "Painting",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795773906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
             "title": "The dirty south",
             "subtitle": "Contemporary art, material culture, and the sonic impulse",
             "author": "Valerie Cassel Oliver",
@@ -282,21 +208,21 @@
             }
         },
         {
-            "title": "Roman glass from Karanis found by the University of Michigan archaeological expedition in Egypt, 1924-29",
-            "subtitle": "",
-            "author": "Donald B. Harden",
-            "isbn": "9780472912810",
-            "mms": "9928795770006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795770006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Carolingian art",
+            "subtitle": "A study of early medieval painting and sculpture in Western Europe",
+            "author": "R. P. Hinks",
+            "isbn": "9780472910724",
+            "mms": "9928795774206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795774206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472912810-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472910724-M.jpg?default=false"
             ],
-            "area": "Decorative arts",
+            "area": "Visual arts",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795770006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795774206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -319,21 +245,21 @@
             }
         },
         {
-            "title": "Figurines from Seleucia on the Tigris",
-            "subtitle": "Discovered by the expeditions conducted by the University of Michigan with the cooperation of the Toledo Museum of Art and the Cleveland Museum of Art, 1927-1933",
-            "author": "Wilhelmina Van Ingen Elarth",
-            "isbn": "9780472912827",
-            "mms": "9928795769706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795769706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "East Christian paintings in the Freer Collection",
+            "subtitle": "",
+            "author": "Charles Rufus Morey",
+            "isbn": "9780472910649",
+            "mms": "9928795773906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795773906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472912827-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472910649-M.jpg?default=false"
             ],
-            "area": "Sculpture",
+            "area": "Painting",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795769706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795773906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -356,21 +282,21 @@
             }
         },
         {
-            "title": "A study of patents dealing with the electrodeposition of chromium",
+            "title": "Roman glass from Karanis found by the University of Michigan archaeological expedition in Egypt, 1924-29",
             "subtitle": "",
-            "author": "Richard Schneidewind",
-            "isbn": "9780472910250",
-            "mms": "9928795763406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795763406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "Donald B. Harden",
+            "isbn": "9780472912810",
+            "mms": "9928795770006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795770006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472910250-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472912810-M.jpg?default=false"
             ],
-            "area": "Manufactures",
+            "area": "Decorative arts",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795763406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795770006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -393,58 +319,21 @@
             }
         },
         {
-            "title": "Athenian lekythoi",
-            "subtitle": "With outline drawing in matt color on a white ground",
-            "author": "Arthur Fairbanks",
-            "isbn": "9780472910526",
-            "mms": "9928795762806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795762806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Figurines from Seleucia on the Tigris",
+            "subtitle": "Discovered by the expeditions conducted by the University of Michigan with the cooperation of the Toledo Museum of Art and the Cleveland Museum of Art, 1927-1933",
+            "author": "Wilhelmina Van Ingen Elarth",
+            "isbn": "9780472912827",
+            "mms": "9928795769706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795769706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472910526-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472912827-M.jpg?default=false"
             ],
-            "area": "Decorative arts",
+            "area": "Sculpture",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795762806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Mining the museum",
-            "subtitle": "An installation",
-            "author": "Fred Wilson",
-            "isbn": "9781565841086",
-            "mms": "9928765245806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765245806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781565841086/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781565841086-M.jpg?default=false"
-            ],
-            "area": "Visual arts",
-            "formats": [
-                "print"
-            ],
-            "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765245806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Scaling of steel at heat-treating temperatures",
-            "subtitle": "",
-            "author": "Clair Upthegrove",
-            "isbn": "9780472913138",
-            "mms": "9928795759806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795759806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472913138-M.jpg?default=false"
-            ],
-            "area": "Manufactures",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795759806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795769706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -467,21 +356,21 @@
             }
         },
         {
-            "title": "A study of corrugated fiberboard",
-            "subtitle": "The effect of adhesive on the strength of corrugated board",
-            "author": "Donald W. McCready",
-            "isbn": "9780472913145",
-            "mms": "9928795759406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795759406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "A study of patents dealing with the electrodeposition of chromium",
+            "subtitle": "",
+            "author": "Richard Schneidewind",
+            "isbn": "9780472910250",
+            "mms": "9928795763406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795763406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472913145-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472910250-M.jpg?default=false"
             ],
             "area": "Manufactures",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795759406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795763406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -504,21 +393,21 @@
             }
         },
         {
-            "title": "Art du paraître",
-            "subtitle": "Apparences de l'humain, de la Préhistoire à nos jours",
-            "author": "Hala Alarashi",
-            "isbn": "9782904110672",
-            "mms": "9928794909206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794909206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Athenian lekythoi",
+            "subtitle": "With outline drawing in matt color on a white ground",
+            "author": "Arthur Fairbanks",
+            "isbn": "9780472910526",
+            "mms": "9928795762806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795762806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782904110672-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472910526-M.jpg?default=false"
             ],
             "area": "Decorative arts",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794909206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795762806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -541,21 +430,21 @@
             }
         },
         {
-            "title": "Quelles traces pour l'histoire de l'art et l'archéologie ?",
-            "subtitle": "Essais pour une histoire de l'art diachronique et pluridisciplinaire III",
-            "author": "Catherine Breniquet",
-            "isbn": "9782383773184",
-            "mms": "9928794906106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794906106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Scaling of steel at heat-treating temperatures",
+            "subtitle": "",
+            "author": "Clair Upthegrove",
+            "isbn": "9780472913138",
+            "mms": "9928795759806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795759806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782383773184-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472913138-M.jpg?default=false"
             ],
-            "area": "Visual arts",
+            "area": "Manufactures",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794906106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795759806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -578,21 +467,21 @@
             }
         },
         {
-            "title": "Photography in the Third Reich",
-            "subtitle": "Art, physiognomy and propaganda",
-            "author": "Christopher Webster",
-            "isbn": "9781783749171",
-            "mms": "9928794899506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794899506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "A study of corrugated fiberboard",
+            "subtitle": "The effect of adhesive on the strength of corrugated board",
+            "author": "Donald W. McCready",
+            "isbn": "9780472913145",
+            "mms": "9928795759406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795759406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9781783749171-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472913145-M.jpg?default=false"
             ],
-            "area": "Photography",
+            "area": "Manufactures",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794899506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795759406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -615,21 +504,22 @@
             }
         },
         {
-            "title": "Corpus Des Céramiques Domestiques Du Premier Moyen Âge (vie-xiie S.)",
-            "subtitle": "Dans Le Sillon Lorrain",
-            "author": "Rachel Prouteau",
-            "isbn": "9782384511266",
-            "mms": "9928794897706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794897706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Caribbean eco-aesthetics: Strategies of survival through contemporary art",
+            "subtitle": "",
+            "author": "Kate Keohane",
+            "isbn": "9781526179906",
+            "mms": "9928795714606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795714606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782384511266-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781526179906/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781526179906-M.jpg?default=false"
             ],
-            "area": "Chemical technology",
+            "area": "Visual arts",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794897706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795714606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -652,19 +542,22 @@
             }
         },
         {
-            "title": "Citation and Quotation in Early Modern Architecture",
-            "subtitle": "Lost and Found in Translation",
-            "author": "",
-            "isbn": "",
-            "mms": "9928794892806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794892806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Architecture",
+            "title": "The ecological eye",
+            "subtitle": "Assembling an ecocritical art history",
+            "author": "Andrew Patrizio",
+            "isbn": "9781526153371",
+            "mms": "9928795714506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795714506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781526153371/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781526153371-M.jpg?default=false"
+            ],
+            "area": "Visual arts",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794892806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795714506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -684,21 +577,22 @@
             }
         },
         {
-            "title": "Patrimoine industriel au prisme de nouveaux défis",
+            "title": "Methods for ecocritical art history Olga Smith, Andrew Patrizio",
             "subtitle": "",
-            "author": "Marina Gasnier",
-            "isbn": "9782848677934",
-            "mms": "9928794892606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794892606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "",
+            "isbn": "9781526180551",
+            "mms": "9928795414606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795414606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782848677934-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781526180551/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781526180551-M.jpg?default=false"
             ],
-            "area": "Architecture",
+            "area": "Visual arts",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794892606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795414606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -721,21 +615,132 @@
             }
         },
         {
-            "title": "Development of Laser Welding and Surface Treatment of Metals",
-            "subtitle": "",
-            "author": "Aleksander Lisiecki",
-            "isbn": "9783036567006",
-            "mms": "9928794888506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794888506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Art du paraître",
+            "subtitle": "Apparences de l'humain, de la Préhistoire à nos jours",
+            "author": "Hala Alarashi",
+            "isbn": "9782904110672",
+            "mms": "9928794909206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794909206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9783036567006-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9782904110672-M.jpg?default=false"
             ],
-            "area": "Manufactures",
+            "area": "Decorative arts",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794888506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794909206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Pushing paper",
+            "subtitle": "Contemporary drawing from 1970 to now",
+            "author": "Isabel Seligman",
+            "isbn": "9780500480540",
+            "mms": "9928757546706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928757546706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780500480540/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780500480540-M.jpg?default=false"
+            ],
+            "area": "Drawing. Design. Illustration",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928757546706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Quelles traces pour l'histoire de l'art et l'archéologie ?",
+            "subtitle": "Essais pour une histoire de l'art diachronique et pluridisciplinaire III",
+            "author": "Catherine Breniquet",
+            "isbn": "9782383773184",
+            "mms": "9928794906106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794906106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782383773184-M.jpg?default=false"
+            ],
+            "area": "Visual arts",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794906106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Vitamin D3",
+            "subtitle": "Today's best in contemporary drawing",
+            "author": "project editor",
+            "isbn": "9781838665715",
+            "mms": "9928757546606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928757546606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781838665715/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781838665715-M.jpg?default=false"
+            ],
+            "area": "Drawing. Design. Illustration",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928757546606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Photography in the Third Reich",
+            "subtitle": "Art, physiognomy and propaganda",
+            "author": "Christopher Webster",
+            "isbn": "9781783749171",
+            "mms": "9928794899506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794899506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9781783749171-M.jpg?default=false"
+            ],
+            "area": "Photography",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794899506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Black Orpheus",
+            "subtitle": "Jacob Lawrence and the Mbari Club",
+            "author": "Kimberli Gant",
+            "isbn": "9780300263176",
+            "mms": "9928757249006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928757249006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780300263176/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780300263176-M.jpg?default=false"
+            ],
+            "area": "Painting",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928757249006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Corpus Des Céramiques Domestiques Du Premier Moyen Âge (vie-xiie S.)",
+            "subtitle": "Dans Le Sillon Lorrain",
+            "author": "Rachel Prouteau",
+            "isbn": "9782384511266",
+            "mms": "9928794897706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794897706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782384511266-M.jpg?default=false"
+            ],
+            "area": "Chemical technology",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794897706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

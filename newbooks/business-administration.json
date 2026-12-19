@@ -1,6 +1,6 @@
 {
     "subject": "Business Administration",
-    "generated": "2026-12-18T11:16:47-05:00",
+    "generated": "2026-12-19T10:30:01-05:00",
     "count": 40,
     "items": [
         {
@@ -91,22 +91,22 @@
             }
         },
         {
-            "title": "E-business",
-            "subtitle": "Higher education and intelligence applications",
-            "author": "Robert M.X. Wu",
-            "isbn": "9781789846850",
-            "mms": "9928794907606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794907606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The Research Contributions of Donald R. Lehmann to Marketing, Volume 4",
+            "subtitle": "Customer Behavior",
+            "author": "Jeffrey R. Parker",
+            "isbn": "9783031880674",
+            "mms": "9928795715906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781789846850/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781789846850-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9783031880674/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783031880674-M.jpg?default=false"
             ],
-            "area": "Commerce",
+            "area": "Unknown",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794907606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -129,21 +129,19 @@
             }
         },
         {
-            "title": "La Mémoire de l'industrie",
-            "subtitle": "De l'usine au patrimoine",
-            "author": "Jean-Claude Daumas",
-            "isbn": "9782848678214",
-            "mms": "9928794903606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794903606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782848678214-M.jpg?default=false"
-            ],
+            "title": "Marketing Scales Handbook",
+            "subtitle": "Multi-Item Measures for Consumer Insight Research. Volume 13",
+            "author": "Gordon C. Bruner",
+            "isbn": "",
+            "mms": "9928795415806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795415806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
             "area": "Commerce",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794903606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795415806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -166,21 +164,22 @@
             }
         },
         {
-            "title": "L'émergence De Nouveaux Marchés",
-            "subtitle": "",
-            "author": "Manuela Martini",
-            "isbn": "9782111621190",
-            "mms": "9928794863906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794863906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "E-business",
+            "subtitle": "Higher education and intelligence applications",
+            "author": "Robert M.X. Wu",
+            "isbn": "9781789846850",
+            "mms": "9928794907606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794907606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782111621190-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781789846850/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781789846850-M.jpg?default=false"
             ],
             "area": "Commerce",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794863906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794907606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -200,6 +199,42 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928753748306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "La Mémoire de l'industrie",
+            "subtitle": "De l'usine au patrimoine",
+            "author": "Jean-Claude Daumas",
+            "isbn": "9782848678214",
+            "mms": "9928794903606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794903606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782848678214-M.jpg?default=false"
+            ],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794903606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "L'émergence De Nouveaux Marchés",
+            "subtitle": "",
+            "author": "Manuela Martini",
+            "isbn": "9782111621190",
+            "mms": "9928794863906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794863906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782111621190-M.jpg?default=false"
+            ],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794863906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -671,43 +706,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794122906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Faire son marché au Moyen Âge",
-            "subtitle": "Mediterranée occidentale, xiiie-xvie siècle",
-            "author": "Hilario Casado Alonso",
-            "isbn": "9788490961926",
-            "mms": "9928794066906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794066906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9788490961926/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9788490961926-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794066906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Gospodarka międzynarodowa",
-            "subtitle": "Rys teoretyczny",
-            "author": "Magdalena Rosińska-Bukowska",
-            "isbn": "9788383313290",
-            "mms": "9928794065806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794065806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9788383313290-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794065806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]
