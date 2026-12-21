@@ -1,6 +1,6 @@
 {
     "subject": "Finance",
-    "generated": "2026-12-20T10:45:31-05:00",
+    "generated": "2026-12-21T14:53:55-05:00",
     "count": 40,
     "items": [
         {
@@ -38,6 +38,22 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795886906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Más Allá Del EBITDA",
+            "subtitle": "Cómo Conectar Rentabilidad, Balance y Caja para Entender la Verdadera Salud de una Empresa",
+            "author": "Mario Jiménez",
+            "isbn": "",
+            "mms": "9928795837506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795837506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Finance",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795837506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -147,6 +163,25 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794870906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Financial Modeling with Claude in Excel",
+            "subtitle": "Practical AI Workflows for Forecasting, FP&a, Budgeting, and Investment Analysis",
+            "author": "Carlos Martínez",
+            "isbn": "9781808813054",
+            "mms": "9928794821706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794821706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781808813054/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781808813054-M.jpg?default=false"
+            ],
+            "area": "Finance",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794821706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -682,38 +717,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793569406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Le prix du travail",
-            "subtitle": "France et espaces coloniaux, xixe-xxie siècle",
-            "author": "Claude Didry",
-            "isbn": "",
-            "mms": "9928793543406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793543406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Finance",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793543406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Memória Social em Campo Maior",
-            "subtitle": "Usos e percursos da fronteira",
-            "author": "Luís Cunha",
-            "isbn": "",
-            "mms": "9928793540906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793540906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Public finance",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793540906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

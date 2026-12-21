@@ -1,6 +1,6 @@
 {
     "subject": "Geography",
-    "generated": "2026-12-20T10:45:48-05:00",
+    "generated": "2026-12-21T14:54:14-05:00",
     "count": 40,
     "items": [
         {
@@ -19,6 +19,25 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795904006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Made in Mexico",
+            "subtitle": "Tradition, Tourism, and Political Fermant in Oaxaca",
+            "author": "Chris Goertzen",
+            "isbn": "9781621035152",
+            "mms": "9928795849606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795849606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781621035152/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781621035152-M.jpg?default=false"
+            ],
+            "area": "Geography (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795849606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -675,22 +694,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794055206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Türkiye'nin turizm gelişimi ve eǧilimler",
-            "subtitle": "",
-            "author": "Mehmet Bahar",
-            "isbn": "",
-            "mms": "9928794044106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794044106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Geography (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794044106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

@@ -1,6 +1,6 @@
 {
     "subject": "Latin American & Iberian Studies",
-    "generated": "2026-12-20T10:47:09-05:00",
+    "generated": "2026-12-21T14:55:41-05:00",
     "count": 40,
     "items": [
         {
@@ -90,6 +90,60 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928780247506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The emergence of Latin American science fiction",
+            "subtitle": "",
+            "author": "Rachel Haywood Ferreira",
+            "isbn": "9781283101684",
+            "mms": "9928795854606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795854606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781283101684/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781283101684-M.jpg?default=false"
+            ],
+            "area": "Spanish literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795854606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The body as capital",
+            "subtitle": "Masculinities in contemporary Latin American fiction",
+            "author": "Vinodh Venkatesh",
+            "isbn": "9780816532216",
+            "mms": "9928795846306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795846306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780816532216/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780816532216-M.jpg?default=false"
+            ],
+            "area": "Spanish literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795846306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "El Arte de Elegir",
+            "subtitle": "Relatos Sobre Decisiones, Pérdidas y Nuevos Comienzos",
+            "author": "Antonio Bonet",
+            "isbn": "",
+            "mms": "9928795836206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795836206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Spanish literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795836206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -183,7 +237,7 @@
         {
             "title": "Concurso Uniagustiniano de cuentos cortos",
             "subtitle": "Primera versión",
-            "author": "Editorial Uniagustiniana",
+            "author": "Concurso Uniagustiniano de Cuento Corto Bogotá, Colombia) , (",
             "isbn": "9789585639553",
             "mms": "9928794685306241",
             "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794685306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
@@ -658,56 +712,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793868806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Pilón",
-            "subtitle": "Studi traduttologici, linguistici e letterari su America Latina e Caraibi",
-            "author": "Maria Cristina Secci",
-            "isbn": "",
-            "mms": "9928793863206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793863206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Spanish literature",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793863206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "La poésie amoureuse de Quevedo",
-            "subtitle": "",
-            "author": "Marie-Linda Ortega",
-            "isbn": "9782847884418",
-            "mms": "9928793810706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793810706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782847884418-M.jpg?default=false"
-            ],
-            "area": "Spanish literature",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793810706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "História do Galego-Português: Estado linguístico da Galiza e do Noroeste de Portugal desde o século XIII ao século XVI",
-            "subtitle": "",
-            "author": "Clarinda de Azevedo Maia",
-            "isbn": "",
-            "mms": "9928793575406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793575406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Romance",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793575406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

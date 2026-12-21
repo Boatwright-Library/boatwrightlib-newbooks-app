@@ -1,6 +1,6 @@
 {
     "subject": "Anthropology",
-    "generated": "2026-12-20T10:42:10-05:00",
+    "generated": "2026-12-21T14:50:27-05:00",
     "count": 40,
     "items": [
         {
@@ -92,6 +92,44 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795869306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Gender, Health, and Popular Culture",
+            "subtitle": "Historical Perspectives",
+            "author": "Cheryl Krasnick Warsh",
+            "isbn": "9781299313477",
+            "mms": "9928795854506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795854506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781299313477/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781299313477-M.jpg?default=false"
+            ],
+            "area": "Anthropology",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795854506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Climate, Culture, Change: Inuit and Western Dialogues with a Warming North",
+            "subtitle": "",
+            "author": "Timothy B. Leduc",
+            "isbn": "9786613668424",
+            "mms": "9928795852706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795852706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9786613668424/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9786613668424-M.jpg?default=false"
+            ],
+            "area": "Anthropology",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795852706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -658,41 +696,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794305006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Juneteenth Texas",
-            "subtitle": "Essays in African-American Folklore",
-            "author": "Francis Edward Abernethy",
-            "isbn": "",
-            "mms": "9928794302006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794302006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Folklore",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794302006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Antropologías visuales latinoamericanas",
-            "subtitle": "Genealogías, investigación y enseñanza",
-            "author": "Gisela Cánepa",
-            "isbn": "9789978677384",
-            "mms": "9928794288406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794288406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9789978677384/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9789978677384-M.jpg?default=false"
-            ],
-            "area": "Anthropology",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794288406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

@@ -1,6 +1,6 @@
 {
     "subject": "American Studies",
-    "generated": "2026-12-20T10:41:56-05:00",
+    "generated": "2026-12-21T14:50:17-05:00",
     "count": 40,
     "items": [
         {
@@ -73,6 +73,481 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Precious Perversions Humor, Homosexuality, and the Southern Literary Canon",
+            "subtitle": "",
+            "author": "Tison Pugh",
+            "isbn": "9780807162712",
+            "mms": "9928795856906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780807162712/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780807162712-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Everyday revolutionaries",
+            "subtitle": "Gender, violence, and disillusionment in postwar El Salvador",
+            "author": "Irina Carlota Silber",
+            "isbn": "9781283864213",
+            "mms": "9928795856606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781283864213/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781283864213-M.jpg?default=false"
+            ],
+            "area": "Latin America. Spanish America",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Memories before the state",
+            "subtitle": "Postwar Peru and the place of memory, tolerance, and social inclusion",
+            "author": "Joseph P. Feldman",
+            "isbn": "9781978809574",
+            "mms": "9928795856106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781978809574/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781978809574-M.jpg?default=false"
+            ],
+            "area": "Latin America. Spanish America",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Reshaping ethnic and racial relations in Philadelphia",
+            "subtitle": "Immigrants in a divided city",
+            "author": "Judith Goode",
+            "isbn": "9781439904770",
+            "mms": "9928795855506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795855506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781439904770/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781439904770-M.jpg?default=false"
+            ],
+            "area": "United States local history",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795855506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "A Prehistory of Western North America",
+            "subtitle": "The Impact of Uto-Aztecan Languages",
+            "author": "David Leedom Shaul",
+            "isbn": "9780826354815",
+            "mms": "9928795854706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795854706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780826354815/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780826354815-M.jpg?default=false"
+            ],
+            "area": "Hyperborean, Indian, and artificial languages",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795854706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Starboard wine",
+            "subtitle": "More notes on the language of science fiction",
+            "author": "Samuel R. Delany",
+            "isbn": "9780819572943",
+            "mms": "9928795853606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795853606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780819572943/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780819572943-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795853606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Colorado's Japanese Americans",
+            "subtitle": "From 1886 to the present",
+            "author": "Bill Hosokawa",
+            "isbn": "9780870818776",
+            "mms": "9928795853406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795853406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780870818776/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780870818776-M.jpg?default=false"
+            ],
+            "area": "United States local history",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795853406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Line in the sand",
+            "subtitle": "A history of the Western U.S.-Mexico border",
+            "author": "Rachel St. John",
+            "isbn": "9786613069566",
+            "mms": "9928795852606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795852606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9786613069566/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9786613069566-M.jpg?default=false"
+            ],
+            "area": "United States local history",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795852606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "\"I Won't Stay Indian, I'll Keep Studying\" Race, Place, and Discrimination in a Costa Rican High School",
+            "subtitle": "",
+            "author": "Karen Stocker",
+            "isbn": "9780870818783",
+            "mms": "9928795851606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795851606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780870818783/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780870818783-M.jpg?default=false"
+            ],
+            "area": "Latin America. Spanish America",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795851606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Intimacy Across Borders Race, Religion, and Migration in the U.S. Midwest",
+            "subtitle": "",
+            "author": "Jane Juffer",
+            "isbn": "9781439910528",
+            "mms": "9928795850806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795850806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781439910528/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781439910528-M.jpg?default=false"
+            ],
+            "area": "United States local history",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795850806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Hippie Homesteaders",
+            "subtitle": "Arts, Crafts, Music and Living on the Land in West Virginia",
+            "author": "Carter Taylor Seaton",
+            "isbn": "9781938228919",
+            "mms": "9928795850006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795850006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781938228919/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781938228919-M.jpg?default=false"
+            ],
+            "area": "United States local history",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795850006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Sissy!",
+            "subtitle": "The effeminate paradox in postwar US literature and culture",
+            "author": "Thomas, Harry, Jr",
+            "isbn": "9780817391485",
+            "mms": "9928795849406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795849406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780817391485/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780817391485-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795849406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The saints of progress: a history of coffee, migration, and Costa Rican national identity",
+            "subtitle": "",
+            "author": "Carmen Kordick",
+            "isbn": "9780817392093",
+            "mms": "9928795849106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795849106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780817392093/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780817392093-M.jpg?default=false"
+            ],
+            "area": "Latin America. Spanish America",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795849106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The house on Lemon Street",
+            "subtitle": "Japanese pioneers and the American dream",
+            "author": "Mark Howland Rawitsch",
+            "isbn": "9781607321668",
+            "mms": "9928795848906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795848906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781607321668/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781607321668-M.jpg?default=false"
+            ],
+            "area": "United States local history",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795848906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Beyond Repair?",
+            "subtitle": "Mayan Women's Protagonism in the Aftermath of Genocidal Harm",
+            "author": "Alison Crosby",
+            "isbn": "9780813598987",
+            "mms": "9928795848106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795848106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780813598987/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780813598987-M.jpg?default=false"
+            ],
+            "area": "Latin America. Spanish America",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795848106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Bound to respect",
+            "subtitle": "Antebellum narratives of black imprisonment, servitude, and bondage, 1816-1861",
+            "author": "Keith Michael Green",
+            "isbn": "9780817388874",
+            "mms": "9928795846906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795846906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780817388874/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780817388874-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795846906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Latino Los Angeles in Film and Fiction The Cultural Production of Social Anxiety",
+            "subtitle": "",
+            "author": "Ignacio López-Calvo",
+            "isbn": "9780816529261",
+            "mms": "9928795846606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795846606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780816529261/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780816529261-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795846606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "From slave ship to Supermax",
+            "subtitle": "Mass incarceration, prisoner abuse, and the new neo-slave novel",
+            "author": "Patrick Elliot Alexander",
+            "isbn": "9781439914168",
+            "mms": "9928795846206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795846206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781439914168/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781439914168-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795846206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The jewel-hinged jaw",
+            "subtitle": "Notes on the language of science fiction",
+            "author": "Samuel R. Delany",
+            "isbn": "9786613128331",
+            "mms": "9928795846006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795846006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9786613128331/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9786613128331-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795846006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The Divided Dominion Social Conflict and Indian Hatred in Early Virginia",
+            "subtitle": "",
+            "author": "Ethan A. Schmidt",
+            "isbn": "9781607323082",
+            "mms": "9928795845406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795845406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781607323082/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781607323082-M.jpg?default=false"
+            ],
+            "area": "United States local history",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795845406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Literary land claims",
+            "subtitle": "The \"Indian land question\" from Pontiac's war to Attawapiskat",
+            "author": "Margery Fee",
+            "isbn": "9781771120999",
+            "mms": "9928795844806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795844806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781771120999/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781771120999-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795844806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Among the Garifuna",
+            "subtitle": "Family tales and ethnography from the Caribbean coast",
+            "author": "Marilyn McKillop Wells",
+            "isbn": "9780817388249",
+            "mms": "9928795844206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795844206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780817388249/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780817388249-M.jpg?default=false"
+            ],
+            "area": "Latin America. Spanish America",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795844206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Critical Appropriations African American Women and the Construction of Transnational Identity",
+            "subtitle": "",
+            "author": "Simone C. Drake",
+            "isbn": "9780807153888",
+            "mms": "9928795842906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795842906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780807153888/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780807153888-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795842906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "City of islands",
+            "subtitle": "Caribbean intellectuals in New York",
+            "author": "Tammy L. Brown",
+            "isbn": "9781626746435",
+            "mms": "9928795842506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795842506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781626746435/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781626746435-M.jpg?default=false"
+            ],
+            "area": "United States local history",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795842506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Hot Music, Ragmentation, and the Bluing of American Literature",
+            "subtitle": "",
+            "author": "Steven C. Tracy",
+            "isbn": "9780817388133",
+            "mms": "9928795841706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795841706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780817388133/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780817388133-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795841706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -276,454 +751,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794746806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "España en el recuerdo, México en la esperanza",
-            "subtitle": "Juristas republicanos del exilio",
-            "author": "Eva Elizabeth Martínez Chávez",
-            "isbn": "9788413248349",
-            "mms": "9928794744206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794744206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9788413248349/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9788413248349-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794744206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Harlem in Disorder A Spatial History of How Racial Violence Changed in 1935",
-            "subtitle": "",
-            "author": "Stephen Robertson",
-            "isbn": "9781503630451",
-            "mms": "9928794740806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794740806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9781503630451-M.jpg?default=false"
-            ],
-            "area": "United States local history",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794740806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "El cuerpo humano y su tratamiento mortuorio",
-            "subtitle": "",
-            "author": "Elsa Malvido, Grégory Pereira, Vera Tiesler",
-            "isbn": "9782821846265",
-            "mms": "9928794730806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794730806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782821846265-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794730806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Pueblos de la Sierra Madre",
-            "subtitle": "Etnografía de la comunidad otomí",
-            "author": "Jacques Galinier",
-            "isbn": "9782821846180",
-            "mms": "9928794728906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794728906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782821846180-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794728906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Representaciones del espacio político en las tierras altas de Guatemala",
-            "subtitle": "Estudio pluridisciplinario en las cuencas del Quiché oriental y de Baja Verapaz",
-            "author": "Alain Breton",
-            "isbn": "9782821846081",
-            "mms": "9928794726106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794726106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782821846081-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794726106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Arqueología de las Lomas en la cuenca lacustre de Zacapu, Michoacán, México",
-            "subtitle": "",
-            "author": "Marie-Charlotte Arnauld",
-            "isbn": "9782821846241",
-            "mms": "9928794724906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794724906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782821846241-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794724906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Poder y desviaciones",
-            "subtitle": "Génesis de una sociedad mestiza en Mesoamérica, siglos XVI-XVII",
-            "author": "Georges Baudot, Charlotte Arnauld, Michel Bertrand",
-            "isbn": "9782821828063",
-            "mms": "9928794712106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794712106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782821828063-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794712106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "El Sol-Dios y Cristo",
-            "subtitle": "La cristianización de los indios de México vista desde la Sierra de Puebla",
-            "author": "Guy Stresser-Péan",
-            "isbn": "9782821827813",
-            "mms": "9928794712006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794712006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782821827813-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794712006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Geografía rural latinoamericana",
-            "subtitle": "Temas de investigación y perspectivas de futuro",
-            "author": "Glaucio José Marafon",
-            "isbn": "9786587949321",
-            "mms": "9928794695306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794695306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9786587949321/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9786587949321-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794695306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Aguinaldo para las señoras del Perú y otros ensayos, 1854-1869",
-            "subtitle": "",
-            "author": "Francisco Laso",
-            "isbn": "9782821826601",
-            "mms": "9928794658806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794658806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782821826601-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794658806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "San Andrés Sajcabajá",
-            "subtitle": "Peuplement, organisation sociale et encadrement d'une population dans les hautes terres du Guatemala",
-            "author": "Alain Breton",
-            "isbn": "",
-            "mms": "9928794618906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794618906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794618906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Républiques en armes",
-            "subtitle": "Les armées de Bolívar dans les guerres d'indépendance du Venezuela et de la Colombie",
-            "author": "Clément Thibaud",
-            "isbn": "9782753532311",
-            "mms": "9928794613906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794613906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782753532311-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794613906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Siempre más allá --",
-            "subtitle": "El Movimiento Sandinista en Nicaragua, 1927-1934",
-            "author": "Michelle Dospital",
-            "isbn": "9782821846197",
-            "mms": "9928794609906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794609906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782821846197-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794609906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Jerusalen y babilonia",
-            "subtitle": "Religion y politica en el ecuador 1780-1880",
-            "author": "M.-D. Demélas",
-            "isbn": "9782821845145",
-            "mms": "9928794609406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794609406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782821845145-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794609406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "L’occitan gascon en Catalogne espagnole. Le Val d’Aran",
-            "subtitle": "Du vernaculaire au formel",
-            "author": "Alain Viaut",
-            "isbn": "9782858925612",
-            "mms": "9928794570306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794570306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782858925612-M.jpg?default=false"
-            ],
-            "area": "British America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794570306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Chávez et l'Afrique",
-            "subtitle": "Dix ans de politique extérieure vénézuélienne",
-            "author": "Camille Forite",
-            "isbn": "9782915310382",
-            "mms": "9928794527706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794527706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782915310382-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794527706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "The American West and the world",
-            "subtitle": "Transnational and comparative perspectives",
-            "author": "Janne Lahti",
-            "isbn": "9781317285335",
-            "mms": "9928794506806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794506806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781317285335/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781317285335-M.jpg?default=false"
-            ],
-            "area": "United States local history",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794506806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Parentesco y Política",
-            "subtitle": "Topologías Indígenas en Patagonia",
-            "author": "Claudia Briones",
-            "isbn": "9789873667442",
-            "mms": "9928794498506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794498506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9789873667442-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794498506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Iluminismo e império no Brasil",
-            "subtitle": "O Patriota (1813-1814)",
-            "author": "Lorelai Kury",
-            "isbn": "",
-            "mms": "9928794494806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794494806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794494806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Emily Dickinson",
-            "subtitle": "Éclipses du sens",
-            "author": "Agnès Derail-Imbert",
-            "isbn": "9782728809882",
-            "mms": "9928794479906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794479906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782728809882-M.jpg?default=false"
-            ],
-            "area": "American literature",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794479906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Bucking conservatism",
-            "subtitle": "Alternative stories of Alberta from the 1960s And 1970s",
-            "author": "Leon Crane Bear",
-            "isbn": "9781771992589",
-            "mms": "9928794475006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794475006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781771992589/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781771992589-M.jpg?default=false"
-            ],
-            "area": "British America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794475006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Tunja",
-            "subtitle": "Primera modernización, aniversarios y obras públicas : 1905-1939",
-            "author": "Adriana Hidalgo Guerrero",
-            "isbn": "9781512981827",
-            "mms": "9928794461706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794461706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9781512981827-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794461706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Tunja",
-            "subtitle": "Transformación urbana a partir de la vivienda obrera, 1940-1957",
-            "author": "Adriana Hidalgo Guerrero",
-            "isbn": "9781512981889",
-            "mms": "9928794461606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794461606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9781512981889-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794461606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Winter Quarters",
-            "subtitle": "The 1846-1848 life writings of Mary Haskin Parker Richards",
-            "author": "Maurine Jensen Proctor",
-            "isbn": "",
-            "mms": "9928794442806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794442806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "United States local history",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794442806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Afromestizaje y fronteras etnicas",
-            "subtitle": "Una mirada desde el puerto de Veracruz",
-            "author": "Christian Rinaudo",
-            "isbn": "9782709925341",
-            "mms": "9928794424906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794424906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782709925341-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794424906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

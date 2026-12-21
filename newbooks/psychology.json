@@ -1,6 +1,6 @@
 {
     "subject": "Psychology",
-    "generated": "2026-12-20T10:49:00-05:00",
+    "generated": "2026-12-21T14:57:32-05:00",
     "count": 40,
     "items": [
         {
@@ -77,6 +77,22 @@
             }
         },
         {
+            "title": "Más Allá de Los 50",
+            "subtitle": "Rediseña Tu Cerebro, Reinventa Tu Trabajo y Aprovecha Los Mejores años de Tu Vida",
+            "author": "David M. Suárez",
+            "isbn": "",
+            "mms": "9928795837706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795837706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Psychology",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795837706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
             "title": "Frustration",
             "subtitle": "The study of behavior without a goal",
             "author": "Norman R. F. Maier",
@@ -92,6 +108,22 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795763506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Uma aproximação à história e estado da psicanálise em Moçambique",
+            "subtitle": "",
+            "author": "Peter Theiss",
+            "isbn": "",
+            "mms": "9928794896506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794896506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Psychology",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794896506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -654,41 +686,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794109006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Reading Faces and Bodies: Behavioral and Neural Processes Underlying the Understanding of,and Interaction with, Others",
-            "subtitle": "",
-            "author": "",
-            "isbn": "",
-            "mms": "9928794057506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794057506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Psychology",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794057506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Creative chaos",
-            "subtitle": "Learning lessons on inclusion & innovation : making the magic",
-            "author": "Drew Davidson",
-            "isbn": "9781300924463",
-            "mms": "9928794050206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794050206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781300924463/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781300924463-M.jpg?default=false"
-            ],
-            "area": "Psychology",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794050206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

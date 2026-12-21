@@ -1,6 +1,6 @@
 {
     "subject": "Classical Studies",
-    "generated": "2026-12-20T10:43:28-05:00",
+    "generated": "2026-12-21T14:51:46-05:00",
     "count": 40,
     "items": [
         {
@@ -402,6 +402,82 @@
             }
         },
         {
+            "title": "Copts in Context",
+            "subtitle": "Negotiating Identity, Tradition, and Modernity",
+            "author": "Nelly van Doorn-Harder",
+            "isbn": "9781611177855",
+            "mms": "9928795854306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795854306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781611177855/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781611177855-M.jpg?default=false"
+            ],
+            "area": "History of Africa",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795854306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Korean \"comfort women\"",
+            "subtitle": "Military brothels, brutality, and the redress movement",
+            "author": "Pyong Gap Min",
+            "isbn": "9781978815001",
+            "mms": "9928795853206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795853206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781978815001/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781978815001-M.jpg?default=false"
+            ],
+            "area": "History (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795853206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Foucault and the Indefinite Work of Freedom Real Fillion",
+            "subtitle": "",
+            "author": "Réal Robert Fillion",
+            "isbn": "9780776619989",
+            "mms": "9928795852406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795852406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780776619989/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780776619989-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795852406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The war that doesn't say its name",
+            "subtitle": "The unending conflict in the Congo",
+            "author": "Jason K. Stearns",
+            "isbn": "9780691224527",
+            "mms": "9928795847306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795847306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780691224527/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780691224527-M.jpg?default=false"
+            ],
+            "area": "History of Africa",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795847306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
             "title": "The golden house of Nero",
             "subtitle": "Some aspects of Roman architecture",
             "author": "Axel Boethius",
@@ -652,74 +728,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Antisthène",
-            "subtitle": "Le discours propre",
-            "author": "Aldo Brancacci",
-            "isbn": "9782345001706",
-            "mms": "9928794905806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794905806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782345001706-M.jpg?default=false"
-            ],
-            "area": "Philosophy (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794905806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "L'homme et le monde selon Plotin",
-            "subtitle": "",
-            "author": "Jérôme Laurent",
-            "isbn": "9782847888393",
-            "mms": "9928794881406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794881406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782847888393-M.jpg?default=false"
-            ],
-            "area": "Philosophy (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794881406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Cuarto informe sobre delitos y violencias en la provincia de Buenos Aires 2009-2021",
-            "subtitle": "",
-            "author": "Paz Cabral",
-            "isbn": "",
-            "mms": "9928794876306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794876306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Economic history and conditions",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794876306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Sur les hautes terres comme au ciel",
-            "subtitle": "Identités et territoires en Éthiopie",
-            "author": "Alain Gascon",
-            "isbn": "",
-            "mms": "9928794875406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794875406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Industries. Land use. Labor",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794875406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

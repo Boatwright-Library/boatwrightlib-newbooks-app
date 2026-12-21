@@ -1,8 +1,27 @@
 {
     "subject": "Africana Studies",
-    "generated": "2026-12-20T10:41:41-05:00",
+    "generated": "2026-12-21T14:49:58-05:00",
     "count": 40,
     "items": [
+        {
+            "title": "Voodoo queen",
+            "subtitle": "The spirited lives of Marie Laveau",
+            "author": "Martha Ward",
+            "isbn": "9781282484849",
+            "mms": "9928795841406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795841406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781282484849/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781282484849-M.jpg?default=false"
+            ],
+            "area": "Religions. Mythology. Rationalism",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795841406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
         {
             "title": "Excavations at Carthage, 1925",
             "subtitle": "A preliminary report",
@@ -19,6 +38,24 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795771306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The co-opted state",
+            "subtitle": "How politicians' control over bureaucrats' careers threatens governance",
+            "author": "Sarah Brierley",
+            "isbn": "9781009757270",
+            "mms": "9928795736406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795736406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9781009757270-M.jpg?default=false"
+            ],
+            "area": "Political institutions and public administration (Asia, Africa, Australia, Pacific Area, etc.)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795736406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -676,42 +713,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793556806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "La Côte d’Opale en guerre d’Algérie 1954-1962",
-            "subtitle": "",
-            "author": "Marc Coppin",
-            "isbn": "9782757421727",
-            "mms": "9928793537106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793537106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782757421727-M.jpg?default=false"
-            ],
-            "area": "History of Africa",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793537106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Alexandrie des Ptolémées",
-            "subtitle": "",
-            "author": "André Bernand",
-            "isbn": "9782271078414",
-            "mms": "9928793471206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793471206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782271078414-M.jpg?default=false"
-            ],
-            "area": "History of Africa",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793471206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

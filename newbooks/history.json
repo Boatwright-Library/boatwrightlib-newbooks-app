@@ -1,6 +1,6 @@
 {
     "subject": "History",
-    "generated": "2026-12-20T10:46:38-05:00",
+    "generated": "2026-12-21T14:55:05-05:00",
     "count": 40,
     "items": [
         {
@@ -610,129 +610,136 @@
             }
         },
         {
-            "title": "Studia Universitatis Babeș-Bolyai. Historia",
-            "subtitle": "",
-            "author": "",
-            "isbn": "",
-            "mms": "9928795797906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795797906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "History (General)",
+            "title": "American shtetl",
+            "subtitle": "The making of Kiryas Joel, a Hasidic village in upstate New York",
+            "author": "Nomi M. Stolzenberg",
+            "isbn": "9780691226439",
+            "mms": "9928795856806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780691226439/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780691226439-M.jpg?default=false"
+            ],
+            "area": "History of Asia",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795797906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
-            "title": "From Hate to Hallows: Reframing Black Church Arson",
-            "subtitle": "",
-            "author": "Todne Thomas",
-            "isbn": "9781478062981",
-            "mms": "9928795797606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795797606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The New Deal",
+            "subtitle": "A Global History",
+            "author": "Kiran Klaus Patel",
+            "isbn": "9781400873623",
+            "mms": "9928795856706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781478062981/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781478062981-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781400873623/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781400873623-M.jpg?default=false"
             ],
             "area": "United States",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795797606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
-            "title": "Matraqueando Saberes",
-            "subtitle": "",
-            "author": "Freddy Armando Tenorio Ordoñez",
-            "isbn": "9789587324181",
-            "mms": "9928795795006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795795006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Everyday revolutionaries",
+            "subtitle": "Gender, violence, and disillusionment in postwar El Salvador",
+            "author": "Irina Carlota Silber",
+            "isbn": "9781283864213",
+            "mms": "9928795856606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9789587324181/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9789587324181-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781283864213/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781283864213-M.jpg?default=false"
             ],
             "area": "Latin America. Spanish America",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795795006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
-            "title": "Oxford dictionary of national biography",
-            "subtitle": "",
-            "author": "general editor",
-            "isbn": "9780197932193",
-            "mms": "9928795778306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795778306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The United States and the Armenian genocide",
+            "subtitle": "History, memory, politics",
+            "author": "Julien Zarifian",
+            "isbn": "9781978837959",
+            "mms": "9928795856206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780197932193-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781978837959/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781978837959-M.jpg?default=false"
             ],
-            "area": "History of Great Britain",
+            "area": "History of Asia",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795778306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
-            "title": "Roman history and mythology",
-            "subtitle": "",
-            "author": "Henry A. Sanders",
-            "isbn": "9780472910502",
-            "mms": "9928795776006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795776006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Memories before the state",
+            "subtitle": "Postwar Peru and the place of memory, tolerance, and social inclusion",
+            "author": "Joseph P. Feldman",
+            "isbn": "9781978809574",
+            "mms": "9928795856106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472910502-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781978809574/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781978809574-M.jpg?default=false"
             ],
-            "area": "History of Italy",
+            "area": "Latin America. Spanish America",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795776006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
-            "title": "University of Michigan historical essays",
-            "subtitle": "",
-            "author": "A. E. R. Boak",
-            "isbn": "9780472912636",
-            "mms": "9928795775806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795775806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Reshaping ethnic and racial relations in Philadelphia",
+            "subtitle": "Immigrants in a divided city",
+            "author": "Judith Goode",
+            "isbn": "9781439904770",
+            "mms": "9928795855506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795855506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472912636-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781439904770/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781439904770-M.jpg?default=false"
             ],
-            "area": "History (General)",
+            "area": "United States local history",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795775806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795855506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
-            "title": "Antislavery",
-            "subtitle": "The crusade for freedom in America",
-            "author": "Dwight Lowell Dumond",
-            "isbn": "9780472911028",
-            "mms": "9928795775606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795775606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "A quiet victory for Latino rights",
+            "subtitle": "FDR and the controversy over \"whiteness\"",
+            "author": "Patrick D. Lukens",
+            "isbn": "9781299191785",
+            "mms": "9928795855206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795855206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472911028-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781299191785/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781299191785-M.jpg?default=false"
             ],
             "area": "United States",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795775606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795855206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

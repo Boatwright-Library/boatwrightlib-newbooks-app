@@ -1,6 +1,6 @@
 {
     "subject": "Education",
-    "generated": "2026-12-20T10:44:48-05:00",
+    "generated": "2026-12-21T14:53:07-05:00",
     "count": 40,
     "items": [
         {
@@ -271,6 +271,60 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795863606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Becoming Rwandan",
+            "subtitle": "Education, reconciliation, and the making of a post-genocide citizen",
+            "author": "S. Garnett Russell",
+            "isbn": "9781978802889",
+            "mms": "9928795851106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795851106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781978802889/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781978802889-M.jpg?default=false"
+            ],
+            "area": "Special aspects of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795851106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The other alliance",
+            "subtitle": "Student protest in West Germany and the United States in the global sixties",
+            "author": "Martin Klimke",
+            "isbn": "9786613168955",
+            "mms": "9928795848806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795848806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9786613168955/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9786613168955-M.jpg?default=false"
+            ],
+            "area": "History of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795848806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "El Poder de la Recomendación en el Marketing Educativo",
+            "subtitle": "Cómo Conseguir Que Las Familias Sean Tus Mejores Embajadores",
+            "author": "Miquel Rossy",
+            "isbn": "",
+            "mms": "9928795839906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795839906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Theory and practice of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795839906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -663,57 +717,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794861806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Innovaciones educativas",
-            "subtitle": "Hacia la práctica",
-            "author": "Paula Andrea Arohuanca Percca",
-            "isbn": "",
-            "mms": "9928794852006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794852006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Theory and practice of education",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794852006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Sea-changes",
-            "subtitle": "",
-            "author": "Gail Graham",
-            "isbn": "",
-            "mms": "9928794846806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794846806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Fiction and juvenile belles lettres",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794846806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Helping First-Generation College Students Succeed",
-            "subtitle": "Psychology-Backed Strategies for Campus and Classroom",
-            "author": "Neda Moinolmolki",
-            "isbn": "9781433844621",
-            "mms": "9928794845006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794845006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781433844621/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781433844621-M.jpg?default=false"
-            ],
-            "area": "Special aspects of education",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794845006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

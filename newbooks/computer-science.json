@@ -1,8 +1,56 @@
 {
     "subject": "Computer Science",
-    "generated": "2026-12-20T10:43:48-05:00",
+    "generated": "2026-12-21T14:52:06-05:00",
     "count": 40,
     "items": [
+        {
+            "title": "Much Ado about Automation",
+            "subtitle": "A Playwright Guide for Java",
+            "author": "Erik van der Kamp",
+            "isbn": "",
+            "mms": "9928795839406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795839406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795839406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Creative AI",
+            "subtitle": "Generative and Agentic AI for Design Thinking and the Creative Industries",
+            "author": "Tom Green",
+            "isbn": "",
+            "mms": "9928795834906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795834906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795834906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Balisage series on markup technologies",
+            "subtitle": "",
+            "author": "",
+            "isbn": "",
+            "mms": "9928795743406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795743406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795743406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
         {
             "title": "Scalable Interactive Visualization",
             "subtitle": "",
@@ -41,6 +89,24 @@
             }
         },
         {
+            "title": "SwiftUI masterclass",
+            "subtitle": "Sorting, filtering & pagination",
+            "author": "",
+            "isbn": "9781809879875",
+            "mms": "9928794837106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794837106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9781809879875-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794837106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
             "title": "Mastering Quantitative Finance with Python and QuantLib",
             "subtitle": "Cutting-Edge Tools for Financial Modeling and Engineering",
             "author": "Aaron De La Rosa",
@@ -54,6 +120,43 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794834806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Raspberry Pi for Beginners",
+            "subtitle": "Build Practical Projects Using Python 3, GPIOs, Sensors, Flask, and Camera Control",
+            "author": "Edouard Renard",
+            "isbn": "9781808656118",
+            "mms": "9928794834006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794834006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781808656118/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781808656118-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794834006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "JavaScript 101",
+            "subtitle": "JavaScript for absolute beginners",
+            "author": "",
+            "isbn": "9781809878939",
+            "mms": "9928794832606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794832606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9781809878939-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794832606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -73,6 +176,60 @@
             }
         },
         {
+            "title": "Advanced CSS course",
+            "subtitle": "Responsive web design & modern front-end development",
+            "author": "",
+            "isbn": "9781811046951",
+            "mms": "9928794829406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794829406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9781811046951-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794829406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Blender to Unreal Engine 5",
+            "subtitle": "Create a stylized Greek environment",
+            "author": "",
+            "isbn": "9781811042113",
+            "mms": "9928794829206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794829206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9781811042113-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794829206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Advanced SQL course",
+            "subtitle": "Joins, functions, and database programming",
+            "author": "",
+            "isbn": "9781811048214",
+            "mms": "9928794829006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794829006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9781811048214-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794829006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
             "title": "Dynamics 365 Field Service",
             "subtitle": "Design, Build, and Run Field Service on Dynamics 365 and Power Platform",
             "author": "Mark Christie",
@@ -86,6 +243,61 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794828606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Learn PostgreSQL",
+            "subtitle": "Use, Manage, and Build Secure and Scalable Databases with PostgreSQL 19",
+            "author": "Luca Ferrari",
+            "isbn": "9781806699377",
+            "mms": "9928794827406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794827406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781806699377/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781806699377-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794827406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "HTML & CSS fundamentals course",
+            "subtitle": "",
+            "author": "",
+            "isbn": "9781811040676",
+            "mms": "9928794826706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794826706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9781811040676-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794826706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Mastering SQL",
+            "subtitle": "From fundamentals to advanced data analysis",
+            "author": "",
+            "isbn": "9781811044698",
+            "mms": "9928794824106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794824106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9781811044698-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794824106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -118,6 +330,24 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794823106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Password cracking & cryptography masterclass",
+            "subtitle": "Hashcat & JTR",
+            "author": "Taifun Mamedov",
+            "isbn": "9781808826191",
+            "mms": "9928794821406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794821406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9781808826191-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794821406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -457,228 +687,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793921306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Smart Energy Networks",
-            "subtitle": "Optimization Strategies for the Design and Operation",
-            "author": "Maria Alessandra Ancona",
-            "isbn": "",
-            "mms": "9928793849006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793849006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Mathematics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793849006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Gérer et comprendre l'open source",
-            "subtitle": "Une modélisation en termes de \"régimes\"",
-            "author": "Nordine Benkeltoum",
-            "isbn": "9782356711953",
-            "mms": "9928793808806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793808806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782356711953-M.jpg?default=false"
-            ],
-            "area": "Mathematics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793808806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Governare l'intelligenza artificiale",
-            "subtitle": "Spunti per la progettazione di sistemi di intelligenza artificiale legali, etici e robusti",
-            "author": "Valentina Cavosi",
-            "isbn": "",
-            "mms": "9928793743806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793743806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Mathematics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793743806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Computer-Mediated Communication",
-            "subtitle": "",
-            "author": "Indrakshi Dey",
-            "isbn": "9781839693106",
-            "mms": "9928793715106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793715106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781839693106/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781839693106-M.jpg?default=false"
-            ],
-            "area": "Mathematics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793715106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Corpus",
-            "subtitle": "Méthodologie et applications linguistiques",
-            "author": "Mireille Bilger",
-            "isbn": "9782354124854",
-            "mms": "9928793694306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793694306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782354124854-M.jpg?default=false"
-            ],
-            "area": "Mathematics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793694306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Distributed Systems and Mobile Computing",
-            "subtitle": "",
-            "author": "Giovanni Viglietta",
-            "isbn": "",
-            "mms": "9928793687506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793687506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Mathematics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793687506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Multimedia Transfer",
-            "subtitle": "Ideen und Konzepte",
-            "author": "Wilfried Juling",
-            "isbn": "",
-            "mms": "9928793683706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793683706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Mathematics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793683706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Démocratiser la culture multimédia",
-            "subtitle": "Usages et apprentissages en milieu populaire",
-            "author": "Fabien Labarthe",
-            "isbn": "",
-            "mms": "9928793647506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793647506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Mathematics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793647506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Logic and Computation",
-            "subtitle": "",
-            "author": "Răzvan Diaconescu",
-            "isbn": "9783036573779",
-            "mms": "9928793609906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793609906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9783036573779-M.jpg?default=false"
-            ],
-            "area": "Mathematics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793609906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Blockchain",
-            "subtitle": "Applications, challenges, and solutions",
-            "author": "Ahad ZareRavasan",
-            "isbn": "9783036564746",
-            "mms": "9928793541006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793541006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9783036564746-M.jpg?default=false"
-            ],
-            "area": "Mathematics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793541006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Review Papers in Big Data, Cloud-Based Data Analysis and Learning Systems",
-            "subtitle": "",
-            "author": "Domenico Talia",
-            "isbn": "9783036580005",
-            "mms": "9928793361106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793361106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783036580005/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783036580005-M.jpg?default=false"
-            ],
-            "area": "Mathematics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793361106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Remixing persona",
-            "subtitle": "An imaginary digital media object from the Onto-Tales of the digital afterlife",
-            "author": "Mark Amerika",
-            "isbn": "",
-            "mms": "9928793293906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793293906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Mathematics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793293906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "JOSE with Java",
-            "subtitle": "Implementing Secure Signing, Encryption, and Tokens for APIs and Microservices",
-            "author": "Shahid Salim",
-            "isbn": "",
-            "mms": "9928793235206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793235206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Mathematics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793235206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

@@ -1,6 +1,6 @@
 {
     "subject": "Philosophy",
-    "generated": "2026-12-20T10:48:24-05:00",
+    "generated": "2026-12-21T14:56:57-05:00",
     "count": 40,
     "items": [
         {
@@ -221,6 +221,25 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795884506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Foucault and the Indefinite Work of Freedom Real Fillion",
+            "subtitle": "",
+            "author": "Réal Robert Fillion",
+            "isbn": "9780776619989",
+            "mms": "9928795852406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795852406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780776619989/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780776619989-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795852406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -692,22 +711,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794642706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Metodologias ativas e compromisso ético na formação em psicologia",
-            "subtitle": "",
-            "author": "Thaísa Angélica Déo da Silva Bereta",
-            "isbn": "",
-            "mms": "9928794639606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794639606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Speculative philosophy",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794639606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

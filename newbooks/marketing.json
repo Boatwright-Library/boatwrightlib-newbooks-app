@@ -1,6 +1,6 @@
 {
     "subject": "Marketing",
-    "generated": "2026-12-20T10:47:20-05:00",
+    "generated": "2026-12-21T14:55:52-05:00",
     "count": 40,
     "items": [
         {
@@ -17,6 +17,38 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928778684406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Marketing 7. 0",
+            "subtitle": "Guía para líderes y Marketers en la Nueva Era de la IA",
+            "author": "Philip Kotler",
+            "isbn": "",
+            "mms": "9928795838706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795838706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795838706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The consumer insights handbook",
+            "subtitle": "Using audience research to make smart decisions",
+            "author": "Danielle Sarver Coombs",
+            "isbn": "",
+            "mms": "9928773946006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773946006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Commerce",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773946006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -39,19 +71,22 @@
             }
         },
         {
-            "title": "The consumer insights handbook",
-            "subtitle": "Using audience research to make smart decisions",
-            "author": "Danielle Sarver Coombs",
-            "isbn": "",
-            "mms": "9928773946006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773946006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "title": "Resurrecting the street",
+            "subtitle": "Overcoming the greatest operational crisis in history",
+            "author": "Jeff Ingber",
+            "isbn": "9780985410001",
+            "mms": "9928765145406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765145406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780985410001/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780985410001-M.jpg?default=false"
+            ],
             "area": "Commerce",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773946006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765145406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -71,22 +106,21 @@
             }
         },
         {
-            "title": "Resurrecting the street",
-            "subtitle": "Overcoming the greatest operational crisis in history",
-            "author": "Jeff Ingber",
-            "isbn": "9780985410001",
-            "mms": "9928765145406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765145406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Agentic AI for digital marketing with ChatGPT Dots",
+            "subtitle": "",
+            "author": "",
+            "isbn": "9781811040973",
+            "mms": "9928794836206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794836206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780985410001/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780985410001-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9781811040973-M.jpg?default=false"
             ],
             "area": "Commerce",
             "formats": [
-                "print"
+                "electronic"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765145406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794836206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -687,44 +721,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928790658006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Umweltbewußtes Kaufverhalten von Konsumenten",
-            "subtitle": "",
-            "author": "Kerstin Christiane Monhemius",
-            "isbn": "9783631455029",
-            "mms": "9928790649706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928790649706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783631455029/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783631455029-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928790649706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Zielgruppenmarketing im Fremdenverkehr von Regionen",
-            "subtitle": "",
-            "author": "Simone Frömbling",
-            "isbn": "9783631464229",
-            "mms": "9928790645406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928790645406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783631464229/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783631464229-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928790645406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

@@ -1,8 +1,27 @@
 {
     "subject": "Biology",
-    "generated": "2026-12-20T10:42:46-05:00",
+    "generated": "2026-12-21T14:51:01-05:00",
     "count": 40,
     "items": [
+        {
+            "title": "Life in the hothouse",
+            "subtitle": "How a living planet survives climate change",
+            "author": "Melanie Lenart",
+            "isbn": "9781299191693",
+            "mms": "9928795847006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795847006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781299191693/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781299191693-M.jpg?default=false"
+            ],
+            "area": "Natural history (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795847006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
         {
             "title": "In Silico Systems Biology",
             "subtitle": "",
@@ -689,25 +708,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794275706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Genetic Variation",
-            "subtitle": "",
-            "author": "Rafael Trindade Maia",
-            "isbn": "9781838810979",
-            "mms": "9928794273906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794273906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781838810979/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781838810979-M.jpg?default=false"
-            ],
-            "area": "Biology (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794273906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

@@ -1,6 +1,6 @@
 {
     "subject": "Dance",
-    "generated": "2026-12-20T10:44:02-05:00",
+    "generated": "2026-12-21T14:52:17-05:00",
     "count": 40,
     "items": [
         {
@@ -23,19 +23,22 @@
             }
         },
         {
-            "title": "Performances polynésiennes",
-            "subtitle": "Adaptations locales d’une « formule culturelle-touristique » globale en Nouvelle-Zélande et à Tonga",
-            "author": "Aurélie Condevaux",
-            "isbn": "",
-            "mms": "9928794885406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794885406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "title": "From Quebradita to Duranguense",
+            "subtitle": "Dance in Mexican American Youth Culture",
+            "author": "Sydney Hutchinson",
+            "isbn": "9780816557875",
+            "mms": "9928795847906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795847906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780816557875/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780816557875-M.jpg?default=false"
+            ],
             "area": "Recreation. Leisure",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794885406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795847906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -58,22 +61,19 @@
             }
         },
         {
-            "title": "Vodou rich",
-            "subtitle": "Haiti, dancemakers, and dedoublaj",
-            "author": "Mario LaMothe",
-            "isbn": "9780252049170",
-            "mms": "9928794819206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794819206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780252049170/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780252049170-M.jpg?default=false"
-            ],
+            "title": "Performances polynésiennes",
+            "subtitle": "Adaptations locales d’une « formule culturelle-touristique » globale en Nouvelle-Zélande et à Tonga",
+            "author": "Aurélie Condevaux",
+            "isbn": "",
+            "mms": "9928794885406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794885406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
             "area": "Recreation. Leisure",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794819206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794885406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -96,21 +96,22 @@
             }
         },
         {
-            "title": "La danza de Tijeras y el violín de Lucanas",
-            "subtitle": "",
-            "author": "Manuel Arce Sotelo",
-            "isbn": "9782821844476",
-            "mms": "9928794116106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794116106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Vodou rich",
+            "subtitle": "Haiti, dancemakers, and dedoublaj",
+            "author": "Mario LaMothe",
+            "isbn": "9780252049170",
+            "mms": "9928794819206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794819206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782821844476-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9780252049170/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780252049170-M.jpg?default=false"
             ],
             "area": "Recreation. Leisure",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794116106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794819206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -133,21 +134,21 @@
             }
         },
         {
-            "title": "La compagnie des ballets russes",
+            "title": "La danza de Tijeras y el violín de Lucanas",
             "subtitle": "",
-            "author": "Natalia Smirnova",
-            "isbn": "9782271091055",
-            "mms": "9928794087806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794087806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "Manuel Arce Sotelo",
+            "isbn": "9782821844476",
+            "mms": "9928794116106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794116106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782271091055-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9782821844476-M.jpg?default=false"
             ],
             "area": "Recreation. Leisure",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794087806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794116106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -172,19 +173,21 @@
             }
         },
         {
-            "title": "Persistence of Dance",
-            "subtitle": "Choreography as concept and material in contemporary art",
-            "author": "Erin Brannigan",
-            "isbn": "",
-            "mms": "9928793919506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793919506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "title": "La compagnie des ballets russes",
+            "subtitle": "",
+            "author": "Natalia Smirnova",
+            "isbn": "9782271091055",
+            "mms": "9928794087806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794087806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782271091055-M.jpg?default=false"
+            ],
             "area": "Recreation. Leisure",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793919506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794087806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -207,21 +210,19 @@
             }
         },
         {
-            "title": "Knowing as moving",
-            "subtitle": "Perception, memory, and place",
-            "author": "Susan Leigh Foster",
-            "isbn": "9781478061106",
-            "mms": "9928793623606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793623606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9781478061106-M.jpg?default=false"
-            ],
+            "title": "Persistence of Dance",
+            "subtitle": "Choreography as concept and material in contemporary art",
+            "author": "Erin Brannigan",
+            "isbn": "",
+            "mms": "9928793919506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793919506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
             "area": "Recreation. Leisure",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793623606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793919506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -244,19 +245,21 @@
             }
         },
         {
-            "title": "On Reenactment: Concepts, Methodologies, Tools",
-            "subtitle": "",
-            "author": "Cecilia Alemani",
-            "isbn": "",
-            "mms": "9928793419106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793419106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "title": "Knowing as moving",
+            "subtitle": "Perception, memory, and place",
+            "author": "Susan Leigh Foster",
+            "isbn": "9781478061106",
+            "mms": "9928793623606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793623606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9781478061106-M.jpg?default=false"
+            ],
             "area": "Recreation. Leisure",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793419106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793623606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -279,21 +282,19 @@
             }
         },
         {
-            "title": "KÅ,opotliwe rozrywki",
+            "title": "On Reenactment: Concepts, Methodologies, Tools",
             "subtitle": "",
-            "author": "Marta Zielińska",
-            "isbn": "9788367637596",
-            "mms": "9928793353706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793353706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9788367637596-M.jpg?default=false"
-            ],
+            "author": "Cecilia Alemani",
+            "isbn": "",
+            "mms": "9928793419106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793419106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
             "area": "Recreation. Leisure",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793353706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793419106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -313,6 +314,24 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765045106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "KÅ,opotliwe rozrywki",
+            "subtitle": "",
+            "author": "Marta Zielińska",
+            "isbn": "9788367637596",
+            "mms": "9928793353706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793353706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9788367637596-M.jpg?default=false"
+            ],
+            "area": "Recreation. Leisure",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793353706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -493,6 +512,24 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788258006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Dialogue in Amerta Movement",
+            "subtitle": "",
+            "author": "Emma Meehan",
+            "isbn": "9781009648202",
+            "mms": "9928728576406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928728576406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9781009648202-M.jpg?default=false"
+            ],
+            "area": "Recreation. Leisure",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928728576406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -699,44 +736,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928537858506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Moving Matter: Nicht-menschliche Körper in zeitgenössischen Choreografien Martina Ruhsam",
-            "subtitle": "",
-            "author": "Martina Ruhsam",
-            "isbn": "9783839458563",
-            "mms": "9928537857606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928537857606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783839458563/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783839458563-M.jpg?default=false"
-            ],
-            "area": "Recreation. Leisure",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928537857606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Performing the Greek crisis",
-            "subtitle": "Navigating national Identity in the age of austerity",
-            "author": "Natalie Zervou",
-            "isbn": "9780472904433",
-            "mms": "9928511599906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928511599906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780472904433/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780472904433-M.jpg?default=false"
-            ],
-            "area": "Recreation. Leisure",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928511599906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

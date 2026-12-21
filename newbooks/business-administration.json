@@ -1,6 +1,6 @@
 {
     "subject": "Business Administration",
-    "generated": "2026-12-20T10:42:59-05:00",
+    "generated": "2026-12-21T14:51:15-05:00",
     "count": 40,
     "items": [
         {
@@ -91,22 +91,19 @@
             }
         },
         {
-            "title": "The Research Contributions of Donald R. Lehmann to Marketing, Volume 4",
-            "subtitle": "Customer Behavior",
-            "author": "Jeffrey R. Parker",
-            "isbn": "9783031880674",
-            "mms": "9928795715906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783031880674/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783031880674-M.jpg?default=false"
-            ],
-            "area": "Unknown",
+            "title": "Marketing 7. 0",
+            "subtitle": "Guía para líderes y Marketers en la Nueva Era de la IA",
+            "author": "Philip Kotler",
+            "isbn": "",
+            "mms": "9928795838706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795838706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Commerce",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795838706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -129,19 +126,22 @@
             }
         },
         {
-            "title": "Marketing Scales Handbook",
-            "subtitle": "Multi-Item Measures for Consumer Insight Research. Volume 13",
-            "author": "Gordon C. Bruner",
-            "isbn": "",
-            "mms": "9928795415806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795415806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Commerce",
+            "title": "The Research Contributions of Donald R. Lehmann to Marketing, Volume 4",
+            "subtitle": "Customer Behavior",
+            "author": "Jeffrey R. Parker",
+            "isbn": "9783031880674",
+            "mms": "9928795715906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783031880674/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783031880674-M.jpg?default=false"
+            ],
+            "area": "Unknown",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795415806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -164,22 +164,19 @@
             }
         },
         {
-            "title": "E-business",
-            "subtitle": "Higher education and intelligence applications",
-            "author": "Robert M.X. Wu",
-            "isbn": "9781789846850",
-            "mms": "9928794907606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794907606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781789846850/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781789846850-M.jpg?default=false"
-            ],
+            "title": "Marketing Scales Handbook",
+            "subtitle": "Multi-Item Measures for Consumer Insight Research. Volume 13",
+            "author": "Gordon C. Bruner",
+            "isbn": "",
+            "mms": "9928795415806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795415806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
             "area": "Commerce",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794907606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795415806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -199,6 +196,25 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928753748306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "E-business",
+            "subtitle": "Higher education and intelligence applications",
+            "author": "Robert M.X. Wu",
+            "isbn": "9781789846850",
+            "mms": "9928794907606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794907606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781789846850/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781789846850-M.jpg?default=false"
+            ],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794907606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -235,6 +251,42 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794863906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "ChatGPT for Excel",
+            "subtitle": "Formulas, data analysis, and automation",
+            "author": "",
+            "isbn": "9781811043455",
+            "mms": "9928794838006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794838006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9781811043455-M.jpg?default=false"
+            ],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794838006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Agentic AI for digital marketing with ChatGPT Dots",
+            "subtitle": "",
+            "author": "",
+            "isbn": "9781811040973",
+            "mms": "9928794836206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794836206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9781811040973-M.jpg?default=false"
+            ],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794836206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -654,58 +706,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794140006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Integracja handlowa krajów o różnych poziomach rozwoju gospodarczego",
-            "subtitle": "Przypadek Meksyku w Północnoamerykańskim Porozumieniu o Wolnym Handlu",
-            "author": "Justyna Wieloch",
-            "isbn": "9788381422345",
-            "mms": "9928794133306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794133306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9788381422345-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794133306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "International Trade Regulation",
-            "subtitle": "Evolving dynamics and shifting foundations",
-            "author": "Zhiqiong June Wang",
-            "isbn": "",
-            "mms": "9928794123706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794123706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794123706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Técnicas didácticas aplicadas a la formación del contador público",
-            "subtitle": "",
-            "author": "Diego Alejandro Ramírez Tapias",
-            "isbn": "9789588943879",
-            "mms": "9928794122906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794122906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9789588943879-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794122906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

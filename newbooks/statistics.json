@@ -1,8 +1,26 @@
 {
     "subject": "Statistics",
-    "generated": "2026-12-20T10:50:16-05:00",
+    "generated": "2026-12-21T14:58:46-05:00",
     "count": 40,
     "items": [
+        {
+            "title": "Modern statistical methods and theory",
+            "subtitle": "An introduction to nonparametric and high-dimensional statistics",
+            "author": "Richard J. Samworth",
+            "isbn": "9781009160421",
+            "mms": "9928795736106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795736106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9781009160421-M.jpg?default=false"
+            ],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795736106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
         {
             "title": "Time series analysis",
             "subtitle": "New insights",
@@ -683,25 +701,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928791955806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Nonlinear Systems and Matrix Analysis - Recent Advances in Theory and Applications",
-            "subtitle": "",
-            "author": "Peter Chen",
-            "isbn": "9781837694488",
-            "mms": "9928791948106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928791948106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781837694488/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781837694488-M.jpg?default=false"
-            ],
-            "area": "Mathematics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928791948106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

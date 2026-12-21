@@ -1,6 +1,6 @@
 {
     "subject": "Sociology",
-    "generated": "2026-12-20T10:50:01-05:00",
+    "generated": "2026-12-21T14:58:29-05:00",
     "count": 40,
     "items": [
         {
@@ -61,21 +61,22 @@
             }
         },
         {
-            "title": "Study of sociology",
+            "title": "Cultural genocide",
             "subtitle": "",
-            "author": "Herbert Spencer",
-            "isbn": "9780472911400",
-            "mms": "9928795776506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795776506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "Lawrence Davidson",
+            "isbn": "9781280493416",
+            "mms": "9928795855306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795855306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472911400-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781280493416/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781280493416-M.jpg?default=false"
             ],
             "area": "Sociology",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795776506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795855306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -98,21 +99,22 @@
             }
         },
         {
-            "title": "World technology and human destiny",
-            "subtitle": "",
-            "author": "Raymond Aron",
-            "isbn": "9780472910755",
-            "mms": "9928795772906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795772906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Race, Place, and Reform in Mexican Los Angeles",
+            "subtitle": "A Transnational Perspective, 1890-1940",
+            "author": "Stephanie Lewthwaite",
+            "isbn": "9780816549276",
+            "mms": "9928795854006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795854006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472910755-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9780816549276/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780816549276-M.jpg?default=false"
             ],
             "area": "Sociology",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795772906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795854006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -135,19 +137,22 @@
             }
         },
         {
-            "title": "Multikulturalizem in migracije",
-            "subtitle": "",
-            "author": "Marina Lukšič-Hacin",
-            "isbn": "",
-            "mms": "9928794911706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "title": "Subversive action",
+            "subtitle": "Extralegal practices for social justice",
+            "author": "Nilan Yu",
+            "isbn": "9781771120869",
+            "mms": "9928795841306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795841306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781771120869/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781771120869-M.jpg?default=false"
+            ],
             "area": "Sociology",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795841306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -167,6 +172,58 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773023906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Study of sociology",
+            "subtitle": "",
+            "author": "Herbert Spencer",
+            "isbn": "9780472911400",
+            "mms": "9928795776506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795776506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472911400-M.jpg?default=false"
+            ],
+            "area": "Sociology",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795776506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "World technology and human destiny",
+            "subtitle": "",
+            "author": "Raymond Aron",
+            "isbn": "9780472910755",
+            "mms": "9928795772906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795772906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910755-M.jpg?default=false"
+            ],
+            "area": "Sociology",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795772906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Multikulturalizem in migracije",
+            "subtitle": "",
+            "author": "Marina Lukšič-Hacin",
+            "isbn": "",
+            "mms": "9928794911706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Sociology",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -655,58 +712,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794439706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Matériaux pour une sociologie de l’individu",
-            "subtitle": "Perspectives et débats",
-            "author": "Anne Barrère",
-            "isbn": "9782757422557",
-            "mms": "9928794425606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794425606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782757422557-M.jpg?default=false"
-            ],
-            "area": "Sociology",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794425606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Lo spazio sociale europeo",
-            "subtitle": "Atti del convegno internazionale di studi Fiesole (Firenze), 10-11 ottobre 2003",
-            "author": "Laura Leonardi",
-            "isbn": "",
-            "mms": "9928794415806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794415806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Sociology",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794415806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Être Un Chercheur Reconnu?",
-            "subtitle": "Jugement des pairs, regard des publics, estime des proches",
-            "author": "Marion Lemoine-Schonne",
-            "isbn": "9782753583528",
-            "mms": "9928794405206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794405206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782753583528-M.jpg?default=false"
-            ],
-            "area": "Sociology",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794405206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

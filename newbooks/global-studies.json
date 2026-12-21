@@ -1,6 +1,6 @@
 {
     "subject": "Global Studies",
-    "generated": "2026-12-20T10:46:08-05:00",
+    "generated": "2026-12-21T14:54:32-05:00",
     "count": 40,
     "items": [
         {
@@ -78,6 +78,101 @@
             }
         },
         {
+            "title": "Chinese Asianism, 1894-1945",
+            "subtitle": "",
+            "author": "Craig A. Smith",
+            "isbn": "9781684176342",
+            "mms": "9928795856406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781684176342/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781684176342-M.jpg?default=false"
+            ],
+            "area": "Political institutions and public administration (Asia, Africa, Australia, Pacific Area, etc.)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Voting as a Rite",
+            "subtitle": "A History of Elections in Modern China",
+            "author": "Joshua Hill",
+            "isbn": "9781684175932",
+            "mms": "9928795855906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795855906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781684175932/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781684175932-M.jpg?default=false"
+            ],
+            "area": "Political institutions and public administration (Asia, Africa, Australia, Pacific Area, etc.)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795855906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Lost histories",
+            "subtitle": "Recovering the lives of Japan's colonial peoples",
+            "author": "Kirsten L. Ziomek",
+            "isbn": "9781684175963",
+            "mms": "9928795847706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795847706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781684175963/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781684175963-M.jpg?default=false"
+            ],
+            "area": "Colonies and colonization. Emigration and immigration. International migration",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795847706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "American empire",
+            "subtitle": "A global history",
+            "author": "A. G. Hopkins",
+            "isbn": "9781400888351",
+            "mms": "9928795842406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795842406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781400888351/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781400888351-M.jpg?default=false"
+            ],
+            "area": "Colonies and colonization. Emigration and immigration. International migration",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795842406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The borders of inequality",
+            "subtitle": "Where wealth and poverty collide",
+            "author": "Íñigo Moré Martínez",
+            "isbn": "9781299191679",
+            "mms": "9928795842106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795842106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781299191679/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781299191679-M.jpg?default=false"
+            ],
+            "area": "Colonies and colonization. Emigration and immigration. International migration",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795842106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
             "title": "Study kit on Michigan local government",
             "subtitle": "",
             "author": "University of Michigan. Bureau of Government",
@@ -93,6 +188,40 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795774506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Transnational representations of the region, 1840-1940",
+            "subtitle": "",
+            "author": "edited by: Giulia Bruna",
+            "isbn": "",
+            "mms": "9928795744106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795744106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Political institutions and public administration (Europe)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795744106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The co-opted state",
+            "subtitle": "How politicians' control over bureaucrats' careers threatens governance",
+            "author": "Sarah Brierley",
+            "isbn": "9781009757270",
+            "mms": "9928795736406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795736406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9781009757270-M.jpg?default=false"
+            ],
+            "area": "Political institutions and public administration (Asia, Africa, Australia, Pacific Area, etc.)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795736406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -573,130 +702,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794539006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Spol in migracija",
-            "subtitle": "Izkušnje žensk kot akterk migracij",
-            "author": "Sanja Cukut",
-            "isbn": "9789610503231",
-            "mms": "9928794533406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794533406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9789610503231-M.jpg?default=false"
-            ],
-            "area": "Colonies and colonization. Emigration and immigration. International migration",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794533406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Tecnogobierno",
-            "subtitle": "Propuestas y experiencias de inclusión digital desde América latina",
-            "author": "Lila Luchessi",
-            "isbn": "9789874960665",
-            "mms": "9928794530306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794530306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9789874960665/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9789874960665-M.jpg?default=false"
-            ],
-            "area": "Political institutions and public administration",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794530306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Représenter la nature ?",
-            "subtitle": "ONG et biodiversité",
-            "author": "Catherine Aubertin",
-            "isbn": "9782709918039",
-            "mms": "9928794527206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794527206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782709918039-M.jpg?default=false"
-            ],
-            "area": "International relations",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794527206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Mobilising social justice in South Africa",
-            "subtitle": "Perspectives from researchers and practitioners",
-            "author": "Jeff Handmaker",
-            "isbn": "",
-            "mms": "9928794519006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794519006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Political institutions and public administration (Asia, Africa, Australia, Pacific Area, etc.)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794519006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Diplomatie et mobilités",
-            "subtitle": "Négocier l’« étranger » dans l’Europe moderne (XVIe-XVIIIe siècle)",
-            "author": "Virginie Martin",
-            "isbn": "9782728316007",
-            "mms": "9928794518106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794518106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782728316007-M.jpg?default=false"
-            ],
-            "area": "International relations",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794518106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Les élections européennes de juin 1984",
-            "subtitle": "Une élection européenne ou dix élections nationales",
-            "author": "Marc Auchet",
-            "isbn": "",
-            "mms": "9928794516306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794516306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Political institutions and public administration (Europe)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794516306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Thinking Like a Route",
-            "subtitle": "Counter-Geographies of Informal Migration in the Balkans",
-            "author": "Claudio Minca",
-            "isbn": "9781035384310",
-            "mms": "9928794503506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794503506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781035384310/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781035384310-M.jpg?default=false"
-            ],
-            "area": "Colonies and colonization. Emigration and immigration. International migration",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794503506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]
