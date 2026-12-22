@@ -1,6 +1,6 @@
 {
     "subject": "Biology",
-    "generated": "2026-12-21T14:51:01-05:00",
+    "generated": "2026-12-22T12:35:18-05:00",
     "count": 40,
     "items": [
         {
@@ -57,6 +57,25 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795776106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Darwin and the queer origins of life",
+            "subtitle": "A history of sex and science",
+            "author": "Ross Brooks",
+            "isbn": "9780300304602",
+            "mms": "9928795726306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795726306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780300304602/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780300304602-M.jpg?default=false"
+            ],
+            "area": "Natural history (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795726306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -689,25 +708,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794300206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Dilemas do pós-modernismo na cultura de massa",
-            "subtitle": "",
-            "author": "Lilian Victorino",
-            "isbn": "9786557144992",
-            "mms": "9928794275706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794275706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9786557144992/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9786557144992-M.jpg?default=false"
-            ],
-            "area": "Natural history (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794275706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

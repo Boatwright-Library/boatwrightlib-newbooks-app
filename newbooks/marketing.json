@@ -1,6 +1,6 @@
 {
     "subject": "Marketing",
-    "generated": "2026-12-21T14:55:52-05:00",
+    "generated": "2026-12-22T12:40:36-05:00",
     "count": 40,
     "items": [
         {
@@ -52,22 +52,22 @@
             }
         },
         {
-            "title": "The Research Contributions of Donald R. Lehmann to Marketing, Volume 4",
-            "subtitle": "Customer Behavior",
-            "author": "Jeffrey R. Parker",
-            "isbn": "9783031880674",
-            "mms": "9928795715906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The AI Marketing Canvas, Second Edition",
+            "subtitle": "A Five-Step AI Plan for Marketers",
+            "author": "Rajkumar Venkatesan",
+            "isbn": "9781503645851",
+            "mms": "9928795830506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795830506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783031880674/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783031880674-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781503645851/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781503645851-M.jpg?default=false"
             ],
-            "area": "Unknown",
+            "area": "Commerce",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795830506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -90,19 +90,127 @@
             }
         },
         {
-            "title": "Marketing Scales Handbook",
-            "subtitle": "Multi-Item Measures for Consumer Insight Research. Volume 13",
-            "author": "Gordon C. Bruner",
+            "title": "Sustainable Marketing, Branding, and Reputation Management",
+            "subtitle": "Strategies for a Greener Future",
+            "author": "Reason Masengu",
             "isbn": "",
-            "mms": "9928795415806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795415806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "mms": "9928795830206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795830206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [],
             "area": "Commerce",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795415806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795830206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Adoption and implementation of AI in customer relationship management",
+            "subtitle": "",
+            "author": "Surabhi Singh",
+            "isbn": "9781799879619",
+            "mms": "9928795829406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795829406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781799879619/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781799879619-M.jpg?default=false"
+            ],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795829406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Green Marketing",
+            "subtitle": "",
+            "author": "Ibrahim Osman",
+            "isbn": "",
+            "mms": "9928795828506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795828506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795828506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Contemporary Approaches of digital marketing and the role of machine intelligence",
+            "subtitle": "",
+            "author": "Afzal Sayed Munna",
+            "isbn": "9781668477380",
+            "mms": "9928795824606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795824606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781668477380/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781668477380-M.jpg?default=false"
+            ],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795824606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Smart and sustainable interactive marketing",
+            "subtitle": "",
+            "author": "Hamid Reza Irani",
+            "isbn": "",
+            "mms": "9928795822906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795822906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795822906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Theorising Modern Marketing in a Socially Digital Global Community",
+            "subtitle": "",
+            "author": "Elaine Ritch",
+            "isbn": "9781837114344",
+            "mms": "9928795821906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795821906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781837114344/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781837114344-M.jpg?default=false"
+            ],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795821906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The Research Contributions of Donald R. Lehmann to Marketing, Volume 4",
+            "subtitle": "Customer Behavior",
+            "author": "Jeffrey R. Parker",
+            "isbn": "9783031880674",
+            "mms": "9928795715906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783031880674/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783031880674-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -610,117 +718,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928790727106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Konsumentenzufriedenheit und Beschwerden",
-            "subtitle": "",
-            "author": "Manfred Bruhn",
-            "isbn": "9783820457124",
-            "mms": "9928790717206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928790717206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783820457124/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783820457124-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928790717206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Globales Produktmanagement",
-            "subtitle": "",
-            "author": "Hans-Ulrich Schröder",
-            "isbn": "9783631499092",
-            "mms": "9928790709606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928790709606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783631499092/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783631499092-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928790709606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Wertorientierte Steuerung dezentraler Entscheidungstraeger im Produktlebenszyklus",
-            "subtitle": "",
-            "author": "Jochen Hönninger",
-            "isbn": "",
-            "mms": "9928790678406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928790678406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928790678406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Segmentierung von Kundendienstleistungen auf investiven Maerkten",
-            "subtitle": "",
-            "author": "Kai Bauche",
-            "isbn": "9783631468081",
-            "mms": "9928790665306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928790665306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783631468081/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783631468081-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928790665306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Oekologieorientierte Produktinnovationen",
-            "subtitle": "",
-            "author": "",
-            "isbn": "9783631430712",
-            "mms": "9928790659806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928790659806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783631430712/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783631430712-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928790659806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Planung und Implementierung standardisierter vs. differenzierter Sortimentsstrategien in Filialbetrieben des Einzelhandels",
-            "subtitle": "",
-            "author": "Peter Lensker",
-            "isbn": "9783631303733",
-            "mms": "9928790658006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928790658006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783631303733/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783631303733-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928790658006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

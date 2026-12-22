@@ -1,6 +1,6 @@
 {
     "subject": "Education",
-    "generated": "2026-12-21T14:53:07-05:00",
+    "generated": "2026-12-22T12:37:38-05:00",
     "count": 40,
     "items": [
         {
@@ -328,6 +328,63 @@
             }
         },
         {
+            "title": "Summers Off?",
+            "subtitle": "A History of U. S. Teachers' Other Three Months",
+            "author": "Christine A. Ogren",
+            "isbn": "9781978831780",
+            "mms": "9928795826006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795826006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781978831780/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781978831780-M.jpg?default=false"
+            ],
+            "area": "Theory and practice of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795826006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Considerations on education for economic, social, and environmental sustainability",
+            "subtitle": "",
+            "author": "Gamze Sart",
+            "isbn": "9781668483572",
+            "mms": "9928795823606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795823606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781668483572/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781668483572-M.jpg?default=false"
+            ],
+            "area": "Special aspects of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795823606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Hustles for Humanists",
+            "subtitle": "Build a Business with Purpose",
+            "author": "Erica Machulak",
+            "isbn": "9781978840843",
+            "mms": "9928795822306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795822306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781978840843/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781978840843-M.jpg?default=false"
+            ],
+            "area": "Theory and practice of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795822306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
             "title": "Cendekia",
             "subtitle": "Jurnal Kependidikan dan Kemasyarakatan",
             "author": "",
@@ -434,17 +491,16 @@
             }
         },
         {
-            "title": "Classroom Mindscapes",
-            "subtitle": "An Introduction to Neurodiversity for Educators",
+            "title": "Classroom mindscapes",
+            "subtitle": "An introduction to neurodiversity for educators",
             "author": "Sarah E. Silverman",
-            "isbn": "9780806197371",
+            "isbn": "9780806197364",
             "mms": "9928795715706241",
             "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780806197371/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780806197371-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780806197364-M.jpg?default=false"
             ],
-            "area": "Theory and practice of education",
+            "area": "Special aspects of education",
             "formats": [
                 "electronic"
             ],
@@ -664,59 +720,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794867006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Mobile learning",
-            "subtitle": "Transforming the delivery of education and training",
-            "author": "Mohamed Ally",
-            "isbn": "9786612819681",
-            "mms": "9928794864606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794864606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9786612819681/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9786612819681-M.jpg?default=false"
-            ],
-            "area": "Theory and practice of education",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794864606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Deserción universitaria",
-            "subtitle": "",
-            "author": "autores",
-            "isbn": "",
-            "mms": "9928794862106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794862106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Special aspects of education",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794862106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Formatives Assessment",
-            "subtitle": "Perspektiven für Unterricht und Lehrerinnen- und Lehrerbildung",
-            "author": "Alois Buholzer",
-            "isbn": "9783830997498",
-            "mms": "9928794861806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794861806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9783830997498-M.jpg?default=false"
-            ],
-            "area": "Theory and practice of education",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794861806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

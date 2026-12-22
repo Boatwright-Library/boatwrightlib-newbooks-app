@@ -1,6 +1,6 @@
 {
     "subject": "Military Science",
-    "generated": "2026-12-21T14:56:27-05:00",
+    "generated": "2026-12-22T12:41:12-05:00",
     "count": 40,
     "items": [
         {
@@ -326,6 +326,25 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793298006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "European strategy in the era of hybrid warfare",
+            "subtitle": "EU and NATO security at the intersection of energy, resources and technology",
+            "author": "Maurizio Geri",
+            "isbn": "9781003787396",
+            "mms": "9928793270306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793270306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781003787396/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781003787396-M.jpg?default=false"
+            ],
+            "area": "Military science (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793270306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -688,25 +707,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928791476006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "NATO rules of engagement",
-            "subtitle": "On ROE, self-defence and the use of force during armed conflict",
-            "author": "Camilla Guldahl Cooper",
-            "isbn": "9789004401686",
-            "mms": "9928791461206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928791461206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9789004401686/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9789004401686-M.jpg?default=false"
-            ],
-            "area": "Armies: Organization, distribution, military situation",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928791461206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

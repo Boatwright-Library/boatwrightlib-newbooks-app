@@ -1,6 +1,6 @@
 {
     "subject": "Classical Studies",
-    "generated": "2026-12-21T14:51:46-05:00",
+    "generated": "2026-12-22T12:36:10-05:00",
     "count": 40,
     "items": [
         {
@@ -23,21 +23,22 @@
             }
         },
         {
-            "title": "The clouds",
-            "subtitle": "The complete Greek comedy",
-            "author": "Aristophanes",
-            "isbn": "9780472910809",
-            "mms": "9928795903806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795903806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The complicit lens",
+            "subtitle": "US media coverage of Israel's genocide in Gaza",
+            "author": "Robin Andersen",
+            "isbn": "9781682196779",
+            "mms": "9928796116306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472910809-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781682196779/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781682196779-M.jpg?default=false"
             ],
-            "area": "Greek literature",
+            "area": "History of Asia",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795903806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -57,6 +58,81 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773409806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Habitat by Design",
+            "subtitle": "Birds, People, and Place",
+            "author": "Vicky Richardson",
+            "isbn": "9783966809832",
+            "mms": "9928796116206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783966809832/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783966809832-M.jpg?default=false"
+            ],
+            "area": "Architecture",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Complicit",
+            "subtitle": "Britain's role in the destruction of Gaza",
+            "author": "Peter Osborne",
+            "isbn": "9781682194522",
+            "mms": "9928796115006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796115006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781682194522/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781682194522-M.jpg?default=false"
+            ],
+            "area": "History of Asia",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796115006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Gaza's gravediggers",
+            "subtitle": "An inquiry into corruption in high places",
+            "author": "Norman G. Finkelstein",
+            "isbn": "9781682196588",
+            "mms": "9928796114506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781682196588/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781682196588-M.jpg?default=false"
+            ],
+            "area": "History of Asia",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The clouds",
+            "subtitle": "The complete Greek comedy",
+            "author": "Aristophanes",
+            "isbn": "9780472910809",
+            "mms": "9928795903806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795903806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910809-M.jpg?default=false"
+            ],
+            "area": "Greek literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795903806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -655,79 +731,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795759706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Convict Politics",
-            "subtitle": "From Utopia to Serfdom in Early China (221 BCE - 23 CE)",
-            "author": "Liang Cai",
-            "isbn": "9781009027328",
-            "mms": "9928795715606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781009027328/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781009027328-M.jpg?default=false"
-            ],
-            "area": "History of Asia",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "In a land of aid",
-            "subtitle": "Essays on the Palestinian condition",
-            "author": "Sa'ed Atshan",
-            "isbn": "9781503648975",
-            "mms": "9928795416406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795416406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781503648975/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781503648975-M.jpg?default=false"
-            ],
-            "area": "History of Asia",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795416406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Une collecte d'images",
-            "subtitle": "Walter Benjamin à la bibliothèque nationale",
-            "author": "Steffen Haug",
-            "isbn": "9783035805604",
-            "mms": "9928794911606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783035805604/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783035805604-M.jpg?default=false"
-            ],
-            "area": "Philosophy (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Dobri muslimani, moderni državljani",
-            "subtitle": "Islamski preporod med Huiji na severozahodu Kitajske = Good Muslims, modern citizens : Hui Islamic revival in Northwest China",
-            "author": "Maja Veselič",
-            "isbn": "",
-            "mms": "9928794911406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "History of Asia",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794911406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

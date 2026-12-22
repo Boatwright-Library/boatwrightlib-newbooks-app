@@ -1,6 +1,6 @@
 {
     "subject": "Religion",
-    "generated": "2026-12-21T14:58:05-05:00",
+    "generated": "2026-12-22T12:43:15-05:00",
     "count": 40,
     "items": [
         {
@@ -267,6 +267,25 @@
             }
         },
         {
+            "title": "Christian philosophy of religion",
+            "subtitle": "Essays in honor of Stephen T. Davis",
+            "author": "C.P. Ruloff",
+            "isbn": "9780268212735",
+            "mms": "9928795817306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795817306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780268212735/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780268212735-M.jpg?default=false"
+            ],
+            "area": "Christianity",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795817306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
             "title": "Jugendliche und Die Bibel",
             "subtitle": "Eine Empirische Analyse Von Subjektiven Bedeutungszuschreibungen und Zugängen",
             "author": "Marie-Theres Ultsch",
@@ -464,8 +483,59 @@
             }
         },
         {
-            "title": "Ecopiety Green Media and the Dilemma of Environmental Virtue",
+            "title": "Prophets for today",
+            "subtitle": "Do we need them, how to find them",
+            "author": "David W. T. Brattston",
+            "isbn": "",
+            "mms": "9928795729506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795729506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Religions. Mythology. Rationalism",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795729506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Biblical theological investigations into the immutability of God in the New Testament",
             "subtitle": "",
+            "author": "Francois P. Viljoen",
+            "isbn": "",
+            "mms": "9928795729406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795729406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "The Bible",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795729406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Beyond affirming",
+            "subtitle": "Ministry in LGBTQIA-inclusive churches",
+            "author": "Cody J. Sanders",
+            "isbn": "9781646984763",
+            "mms": "9928795729106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795729106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781646984763/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781646984763-M.jpg?default=false"
+            ],
+            "area": "Practical Theology",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795729106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Ecopiety",
+            "subtitle": "Green media and the dilemma of environmental virtue",
             "author": "Sarah McFarland Taylor",
             "isbn": "9781479844883",
             "mms": "9928795416206241",
@@ -650,72 +720,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794849806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Bible and Ecology",
-            "subtitle": "Rediscovering the community of creation",
-            "author": "Richard Bauckham",
-            "isbn": "",
-            "mms": "9928794809806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794809806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "The Bible",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794809806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Religion as a philosophical matter",
-            "subtitle": "Concerns about truth, name, and habitation",
-            "author": "Lars Albinus",
-            "isbn": "",
-            "mms": "9928794803306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794803306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Religions. Mythology. Rationalism",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794803306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "St Peter of Osor (Island of Cres) and Benedictine monasticism in the Adriatic area",
-            "subtitle": "",
-            "author": "Sébastien Bully",
-            "isbn": "9782728318056",
-            "mms": "9928794787106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794787106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782728318056-M.jpg?default=false"
-            ],
-            "area": "Christian Denominations",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794787106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Appel du texte",
-            "subtitle": "Sociologie du savoir bibliste",
-            "author": "Pierre Lassave",
-            "isbn": "",
-            "mms": "9928794766006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794766006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "The Bible",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794766006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

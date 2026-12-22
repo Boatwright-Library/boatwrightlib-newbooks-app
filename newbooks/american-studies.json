@@ -1,8 +1,122 @@
 {
     "subject": "American Studies",
-    "generated": "2026-12-21T14:50:17-05:00",
+    "generated": "2026-12-22T12:34:31-05:00",
     "count": 40,
     "items": [
+        {
+            "title": "A breeze called the Fremantle doctor",
+            "subtitle": "Poem/tales",
+            "author": "Sonia Gernes",
+            "isbn": "9780268212773",
+            "mms": "9928796116506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780268212773/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780268212773-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The myth of red Texas",
+            "subtitle": "Cowboys, populism, and class war in the radical south",
+            "author": "David Griscom",
+            "isbn": "9781682196465",
+            "mms": "9928796115906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796115906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781682196465/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781682196465-M.jpg?default=false"
+            ],
+            "area": "United States local history",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796115906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Meet Mayor Mamdani",
+            "subtitle": "The spectacular victory of a democratic socialist in New York City",
+            "author": "Theodore Hamm",
+            "isbn": "9781682195444",
+            "mms": "9928796114106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781682195444/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781682195444-M.jpg?default=false"
+            ],
+            "area": "United States local history",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Puerto Real",
+            "subtitle": "The archaeology of a sixteenth-century Spanish town in Hispaniola",
+            "author": "Kathleen Deagan",
+            "isbn": "9780813074535",
+            "mms": "9928796113906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780813074535/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780813074535-M.jpg?default=false"
+            ],
+            "area": "Latin America. Spanish America",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "John S. McClintock and Deadwood",
+            "subtitle": "The making and the myths of a wild west town",
+            "author": "Laura J. Beard",
+            "isbn": "9781496249036",
+            "mms": "9928796112806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781496249036/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781496249036-M.jpg?default=false"
+            ],
+            "area": "United States local history",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Beyond mountains",
+            "subtitle": "Maroons and rebellions in the borderlands of northern Mexico, 1600-1840",
+            "author": "Max Flomen",
+            "isbn": "9781496249654",
+            "mms": "9928796112006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781496249654/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781496249654-M.jpg?default=false"
+            ],
+            "area": "Latin America. Spanish America",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
         {
             "title": "The southern frontier, 1670-1732",
             "subtitle": "",
@@ -551,6 +665,63 @@
             }
         },
         {
+            "title": "Handbook of research on transforming government, nonprofits, and healthcare in a post-pandemic era",
+            "subtitle": "",
+            "author": "Joanne Howard",
+            "isbn": "9781668423172",
+            "mms": "9928795826106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795826106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781668423172/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781668423172-M.jpg?default=false"
+            ],
+            "area": "Political institutions and public administration (United States)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795826106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Hispano Nation",
+            "subtitle": "The Rise and Decline of Spanish Identity in New Mexico",
+            "author": "Phillip B. Gonzales",
+            "isbn": "9780826369741",
+            "mms": "9928795818206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795818206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780826369741/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780826369741-M.jpg?default=false"
+            ],
+            "area": "United States local history",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795818206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Hitler & my mother-in-law",
+            "subtitle": "A memoir",
+            "author": "Terese Svoboda",
+            "isbn": "9781682196526",
+            "mms": "9928795817206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795817206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781682196526/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781682196526-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795817206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
             "title": "Matraqueando Saberes",
             "subtitle": "",
             "author": "Freddy Armando Tenorio Ordoñez",
@@ -585,172 +756,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795775406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Primitive man in Michigan",
-            "subtitle": "",
-            "author": "W. B. Hinsdale",
-            "isbn": "9780472910151",
-            "mms": "9928795767006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795767006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472910151-M.jpg?default=false"
-            ],
-            "area": "United States local history",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795767006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Canada",
-            "subtitle": "A modern history",
-            "author": "John Bartlet Brebner",
-            "isbn": "9780472911844",
-            "mms": "9928795761406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795761406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472911844-M.jpg?default=false"
-            ],
-            "area": "British America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795761406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Can these bones live",
-            "subtitle": "",
-            "author": "Edward Dahlberg",
-            "isbn": "9780472911936",
-            "mms": "9928795759206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795759206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472911936-M.jpg?default=false"
-            ],
-            "area": "American literature",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795759206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Sestina for a far-off summer",
-            "subtitle": "Poems 1957-1962",
-            "author": "Richmond Lattimore",
-            "isbn": "9780472910731",
-            "mms": "9928795758906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795758906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472910731-M.jpg?default=false"
-            ],
-            "area": "American literature",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795758906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Parables, fantasies, fragments",
-            "subtitle": "",
-            "author": "Nathaniel Hawthorne",
-            "isbn": "9781598538618",
-            "mms": "9928795757606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795757606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781598538618/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781598538618-M.jpg?default=false"
-            ],
-            "area": "American literature",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795757606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Política externa como ação afirmativa projeto e ação do governo Lula na África (2003-2006)",
-            "subtitle": "",
-            "author": "Irene Vida Gala",
-            "isbn": "9786589992301",
-            "mms": "9928794875706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794875706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9786589992301/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9786589992301-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794875706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Contemporary immigrant writing and Black America",
-            "subtitle": "",
-            "author": "Emad Mirmotahari",
-            "isbn": "9781685971007",
-            "mms": "9928794819806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794819806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781685971007/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781685971007-M.jpg?default=false"
-            ],
-            "area": "American literature",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794819806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Un tacito conversare",
-            "subtitle": "Natura, etica e poesia in Mary Oliver, Denise Levertov e Louise Glück",
-            "author": "Camilla Binasco",
-            "isbn": "9788855267212",
-            "mms": "9928794759506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794759506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9788855267212-M.jpg?default=false"
-            ],
-            "area": "American literature",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794759506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "As experiências de República no município de Franca (1880-1906)",
-            "subtitle": "",
-            "author": "Anderson Luis Camelucci",
-            "isbn": "9786557145166",
-            "mms": "9928794746806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794746806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9786557145166/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9786557145166-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794746806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

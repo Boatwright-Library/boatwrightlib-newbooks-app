@@ -1,6 +1,6 @@
 {
     "subject": "Business Administration",
-    "generated": "2026-12-21T14:51:15-05:00",
+    "generated": "2026-12-22T12:35:34-05:00",
     "count": 40,
     "items": [
         {
@@ -126,22 +126,22 @@
             }
         },
         {
-            "title": "The Research Contributions of Donald R. Lehmann to Marketing, Volume 4",
-            "subtitle": "Customer Behavior",
-            "author": "Jeffrey R. Parker",
-            "isbn": "9783031880674",
-            "mms": "9928795715906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The AI Marketing Canvas, Second Edition",
+            "subtitle": "A Five-Step AI Plan for Marketers",
+            "author": "Rajkumar Venkatesan",
+            "isbn": "9781503645851",
+            "mms": "9928795830506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795830506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783031880674/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783031880674-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781503645851/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781503645851-M.jpg?default=false"
             ],
-            "area": "Unknown",
+            "area": "Commerce",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795830506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -164,19 +164,19 @@
             }
         },
         {
-            "title": "Marketing Scales Handbook",
-            "subtitle": "Multi-Item Measures for Consumer Insight Research. Volume 13",
-            "author": "Gordon C. Bruner",
+            "title": "Sustainable Marketing, Branding, and Reputation Management",
+            "subtitle": "Strategies for a Greener Future",
+            "author": "Reason Masengu",
             "isbn": "",
-            "mms": "9928795415806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795415806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "mms": "9928795830206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795830206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [],
             "area": "Commerce",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795415806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795830206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -196,6 +196,228 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928753748306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Adoption and implementation of AI in customer relationship management",
+            "subtitle": "",
+            "author": "Surabhi Singh",
+            "isbn": "9781799879619",
+            "mms": "9928795829406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795829406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781799879619/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781799879619-M.jpg?default=false"
+            ],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795829406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Green Marketing",
+            "subtitle": "",
+            "author": "Ibrahim Osman",
+            "isbn": "",
+            "mms": "9928795828506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795828506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795828506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Freemium",
+            "subtitle": "How Zoom, HubSpot, Atlassian, and Other Top Companies Use Product-Led Growth ... for Low-Cost Customer Acquisition and Expansion",
+            "author": "Dave Boyce",
+            "isbn": "9781503643055",
+            "mms": "9928795827506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795827506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781503643055/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781503643055-M.jpg?default=false"
+            ],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795827506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "US-China trade",
+            "subtitle": "Perspectives and impact on the global economy",
+            "author": "John C. Amon",
+            "isbn": "9781536199857",
+            "mms": "9928795827206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795827206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781536199857/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781536199857-M.jpg?default=false"
+            ],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795827206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Contemporary Approaches of digital marketing and the role of machine intelligence",
+            "subtitle": "",
+            "author": "Afzal Sayed Munna",
+            "isbn": "9781668477380",
+            "mms": "9928795824606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795824606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781668477380/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781668477380-M.jpg?default=false"
+            ],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795824606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Ethics, Business and Capitalism",
+            "subtitle": "Thailand and Indonesia in an Asian Perspective",
+            "author": "Janet Hunter",
+            "isbn": "9789813252752",
+            "mms": "9928795824506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795824506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9789813252752/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9789813252752-M.jpg?default=false"
+            ],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795824506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "COVID-19 impact on the cryptocurrency market and the digital economy",
+            "subtitle": "",
+            "author": "Nadia Mansour",
+            "isbn": "9781799891208",
+            "mms": "9928795823206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795823206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781799891208/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781799891208-M.jpg?default=false"
+            ],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795823206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Intentional HR",
+            "subtitle": "A revolution in strategic thinking",
+            "author": "Mallory Herrin",
+            "isbn": "9781637309995",
+            "mms": "9928795823006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795823006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781637309995/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781637309995-M.jpg?default=false"
+            ],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795823006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Smart and sustainable interactive marketing",
+            "subtitle": "",
+            "author": "Hamid Reza Irani",
+            "isbn": "",
+            "mms": "9928795822906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795822906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795822906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Commercial Intimacy",
+            "subtitle": "Affinity and the Marketplace",
+            "author": "Richard Popp",
+            "isbn": "9781512827514",
+            "mms": "9928795822706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795822706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781512827514/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781512827514-M.jpg?default=false"
+            ],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795822706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Theorising Modern Marketing in a Socially Digital Global Community",
+            "subtitle": "",
+            "author": "Elaine Ritch",
+            "isbn": "9781837114344",
+            "mms": "9928795821906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795821906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781837114344/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781837114344-M.jpg?default=false"
+            ],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795821906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The Research Contributions of Donald R. Lehmann to Marketing, Volume 4",
+            "subtitle": "Customer Behavior",
+            "author": "Jeffrey R. Parker",
+            "isbn": "9783031880674",
+            "mms": "9928795715906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783031880674/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783031880674-M.jpg?default=false"
+            ],
+            "area": "Unknown",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -498,214 +720,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794612306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Estrategias de publicidad social",
-            "subtitle": "Coyunturas sociales como oportunidad de mejoramiento de valor responsable",
-            "author": "John Fredy Cano Gutiérrez",
-            "isbn": "9789588943480",
-            "mms": "9928794516806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794516806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9789588943480-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794516806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Il commercio greco arcaico",
-            "subtitle": "Prexis ed emporie",
-            "author": "Alfonso Mele",
-            "isbn": "9782918887195",
-            "mms": "9928794465106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794465106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782918887195-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794465106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Le temps des foires",
-            "subtitle": "Foires et marchés dans le Midi toulousain de la fin de l'Ancien Régime à 1914",
-            "author": "Jack Thomas",
-            "isbn": "9782810708789",
-            "mms": "9928794438806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794438806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782810708789-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794438806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Informationen durch Performance Measurement",
-            "subtitle": "Die Leistungsvergleiche nach Art. 91d GG",
-            "author": "Margrit Seckelmann",
-            "isbn": "",
-            "mms": "9928794422006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794422006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794422006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Les Allemands à Venise 1380-1520",
-            "subtitle": "",
-            "author": "Philippe Braunstein",
-            "isbn": "9782728311262",
-            "mms": "9928794401306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794401306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782728311262-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794401306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "L'Arabie marchande",
-            "subtitle": "État et commerce sous les sultans Rasūlides du Yémen, 626-858/1229-1454",
-            "author": "Eric Vallet",
-            "isbn": "9782859448714",
-            "mms": "9928794371206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794371206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782859448714-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794371206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Le consommateur au coeur de l'innovation",
-            "subtitle": "",
-            "author": "Jean Caelen",
-            "isbn": "9782271077967",
-            "mms": "9928794324506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794324506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782271077967-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794324506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Objets sous contrainte",
-            "subtitle": "Circulation des richesses et valeurs des choses au Moyen Âge",
-            "author": "Laurent Feller",
-            "isbn": "",
-            "mms": "9928794300506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794300506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794300506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "O Marketing nas Bibliotecas Pu´blicas Portuguesas",
-            "subtitle": "",
-            "author": "Maria Leonor Cardoso Sérgio Pinto",
-            "isbn": "",
-            "mms": "9928794299606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794299606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794299606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Publicités à la carte",
-            "subtitle": "Pour un choix stratégique des médias publicitaires",
-            "author": "Jacques Dorion",
-            "isbn": "9782760630840",
-            "mms": "9928794299506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794299506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782760630840-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794299506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Programas formales de capacitación y ventas anuales en las empresas peruanas: evidencia de la World Bank Enterprise Survey 2023",
-            "subtitle": "",
-            "author": "Pedro Alejandro Vásquez Maldonado",
-            "isbn": "",
-            "mms": "9928794172606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794172606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794172606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Responsabilidad ética como base para la generación y reporte de información no financiera",
-            "subtitle": "",
-            "author": "Luz Andrea Bedoya Parra",
-            "isbn": "9786287765207",
-            "mms": "9928794140006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794140006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9786287765207-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794140006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

@@ -1,8 +1,255 @@
 {
     "subject": "Political Science",
-    "generated": "2026-12-21T14:57:21-05:00",
+    "generated": "2026-12-22T12:42:25-05:00",
     "count": 40,
     "items": [
+        {
+            "title": "The complicit lens",
+            "subtitle": "US media coverage of Israel's genocide in Gaza",
+            "author": "Robin Andersen",
+            "isbn": "9781682196779",
+            "mms": "9928796116306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781682196779/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781682196779-M.jpg?default=false"
+            ],
+            "area": "History of Asia",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Bukovina",
+            "subtitle": "The life and death of an East European borderland",
+            "author": "Cristina Florea",
+            "isbn": "9780691276816",
+            "mms": "9928796116106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780691276816/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780691276816-M.jpg?default=false"
+            ],
+            "area": "History of Ukraine",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "From the flag to the cross",
+            "subtitle": "Fascism american style",
+            "author": "written by Chris Hedges",
+            "isbn": "9781682196748",
+            "mms": "9928796115706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796115706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781682196748/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781682196748-M.jpg?default=false"
+            ],
+            "area": "United States",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796115706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Complicit",
+            "subtitle": "Britain's role in the destruction of Gaza",
+            "author": "Peter Osborne",
+            "isbn": "9781682194522",
+            "mms": "9928796115006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796115006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781682194522/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781682194522-M.jpg?default=false"
+            ],
+            "area": "History of Asia",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796115006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Ritual and power in Northern Israel",
+            "subtitle": "The late Bronze and Iron Ages",
+            "author": "Erin Hall",
+            "isbn": "9783963272912",
+            "mms": "9928796114706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783963272912/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783963272912-M.jpg?default=false"
+            ],
+            "area": "History of Asia",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Gaza's gravediggers",
+            "subtitle": "An inquiry into corruption in high places",
+            "author": "Norman G. Finkelstein",
+            "isbn": "9781682196588",
+            "mms": "9928796114506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781682196588/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781682196588-M.jpg?default=false"
+            ],
+            "area": "History of Asia",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Meet Mayor Mamdani",
+            "subtitle": "The spectacular victory of a democratic socialist in New York City",
+            "author": "Theodore Hamm",
+            "isbn": "9781682195444",
+            "mms": "9928796114106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781682195444/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781682195444-M.jpg?default=false"
+            ],
+            "area": "United States local history",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Puerto Real",
+            "subtitle": "The archaeology of a sixteenth-century Spanish town in Hispaniola",
+            "author": "Kathleen Deagan",
+            "isbn": "9780813074535",
+            "mms": "9928796113906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780813074535/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780813074535-M.jpg?default=false"
+            ],
+            "area": "Latin America. Spanish America",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "War in Ukraine",
+            "subtitle": "Making sense of a senseless conflict",
+            "author": "Medea Benjamin",
+            "isbn": "9781682196151",
+            "mms": "9928796113806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781682196151/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781682196151-M.jpg?default=false"
+            ],
+            "area": "History of Ukraine",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The long war on Iran",
+            "subtitle": "New events, old questions",
+            "author": "Behrooz Ghamari",
+            "isbn": "9781682196724",
+            "mms": "9928796113606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781682196724/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781682196724-M.jpg?default=false"
+            ],
+            "area": "United States",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Against Black nationalism",
+            "subtitle": "Garvey, Randolph, and the class alternative",
+            "author": "Paul Prescod",
+            "isbn": "9781682194713",
+            "mms": "9928796113506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781682194713/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781682194713-M.jpg?default=false"
+            ],
+            "area": "United States",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The broken China dream",
+            "subtitle": "How reform revived totalitarianism",
+            "author": "Minxin Pei",
+            "isbn": "9780691223346",
+            "mms": "9928796112406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780691223346/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780691223346-M.jpg?default=false"
+            ],
+            "area": "History of Asia",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Beyond mountains",
+            "subtitle": "Maroons and rebellions in the borderlands of northern Mexico, 1600-1840",
+            "author": "Max Flomen",
+            "isbn": "9781496249654",
+            "mms": "9928796112006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781496249654/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781496249654-M.jpg?default=false"
+            ],
+            "area": "Latin America. Spanish America",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
         {
             "title": "The Spanish cockpit",
             "subtitle": "An eye-witness account of the political and social conflicts of the Spanish Civil War",
@@ -497,250 +744,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795855006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "The Fruits of Integration",
-            "subtitle": "Black Middle-Class Ideology and Culture, 1960-1990",
-            "author": "Charles T. Banner-Haley",
-            "isbn": "9781283031196",
-            "mms": "9928795854806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795854806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781283031196/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781283031196-M.jpg?default=false"
-            ],
-            "area": "United States",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795854806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Copts in Context",
-            "subtitle": "Negotiating Identity, Tradition, and Modernity",
-            "author": "Nelly van Doorn-Harder",
-            "isbn": "9781611177855",
-            "mms": "9928795854306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795854306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781611177855/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781611177855-M.jpg?default=false"
-            ],
-            "area": "History of Africa",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795854306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Dreamworlds of race",
-            "subtitle": "Empire and the utopian destiny of Anglo-America",
-            "author": "Duncan Bell",
-            "isbn": "9780691208671",
-            "mms": "9928795853906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795853906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780691208671/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780691208671-M.jpg?default=false"
-            ],
-            "area": "United States",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795853906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Korean \"comfort women\"",
-            "subtitle": "Military brothels, brutality, and the redress movement",
-            "author": "Pyong Gap Min",
-            "isbn": "9781978815001",
-            "mms": "9928795853206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795853206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781978815001/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781978815001-M.jpg?default=false"
-            ],
-            "area": "History (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795853206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Modi's India",
-            "subtitle": "Hindu nationalism and the rise of ethnic democracy",
-            "author": "Christophe Jaffrelot",
-            "isbn": "9780691223094",
-            "mms": "9928795852106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795852106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780691223094/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780691223094-M.jpg?default=false"
-            ],
-            "area": "History of Asia",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795852106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "One quarter of the nation",
-            "subtitle": "Immigration and the transformation of America",
-            "author": "Nancy Foner",
-            "isbn": "9780691206554",
-            "mms": "9928795851706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795851706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780691206554/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780691206554-M.jpg?default=false"
-            ],
-            "area": "United States",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795851706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "\"I Won't Stay Indian, I'll Keep Studying\" Race, Place, and Discrimination in a Costa Rican High School",
-            "subtitle": "",
-            "author": "Karen Stocker",
-            "isbn": "9780870818783",
-            "mms": "9928795851606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795851606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780870818783/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780870818783-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795851606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Old South, New South, or down South?",
-            "subtitle": "Florida and the modern civil rights movement",
-            "author": "Irvin D.S. Winsboro",
-            "isbn": "9781935978008",
-            "mms": "9928795851506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795851506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781935978008/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781935978008-M.jpg?default=false"
-            ],
-            "area": "United States",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795851506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Hippie Homesteaders",
-            "subtitle": "Arts, Crafts, Music and Living on the Land in West Virginia",
-            "author": "Carter Taylor Seaton",
-            "isbn": "9781938228919",
-            "mms": "9928795850006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795850006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781938228919/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781938228919-M.jpg?default=false"
-            ],
-            "area": "United States local history",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795850006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "My culture, my color, my self",
-            "subtitle": "Heritage, resilience, and community in the lives of young adults",
-            "author": "Toby S. Jenkins",
-            "isbn": "9781439908310",
-            "mms": "9928795849906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795849906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781439908310/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781439908310-M.jpg?default=false"
-            ],
-            "area": "United States",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795849906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Our sacred maíz is our mother",
-            "subtitle": "Indigeneity and belonging in the Americas",
-            "author": "Roberto Cintli Rodríguez",
-            "isbn": "9780816598649",
-            "mms": "9928795849706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795849706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780816598649/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780816598649-M.jpg?default=false"
-            ],
-            "area": "America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795849706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "The saints of progress: a history of coffee, migration, and Costa Rican national identity",
-            "subtitle": "",
-            "author": "Carmen Kordick",
-            "isbn": "9780817392093",
-            "mms": "9928795849106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795849106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780817392093/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780817392093-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795849106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Engendering households in the prehistoric Southwest",
-            "subtitle": "",
-            "author": "Barbara J. Roth",
-            "isbn": "",
-            "mms": "9928795848606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795848606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795848606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

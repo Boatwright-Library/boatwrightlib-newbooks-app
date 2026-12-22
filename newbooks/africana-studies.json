@@ -1,6 +1,6 @@
 {
     "subject": "Africana Studies",
-    "generated": "2026-12-21T14:49:58-05:00",
+    "generated": "2026-12-22T12:34:13-05:00",
     "count": 40,
     "items": [
         {
@@ -20,6 +20,25 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795841406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "My mother's mother's mother",
+            "subtitle": "South African women's writing from 17th-century Dutch to contemporary Afrikaans",
+            "author": "Pieta van Beek",
+            "isbn": "9789400606227",
+            "mms": "9928795816706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795816706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9789400606227/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9789400606227-M.jpg?default=false"
+            ],
+            "area": "Afrikaans literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795816706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -694,25 +713,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793572506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Water conflicts and cooperation",
-            "subtitle": "A media handbook",
-            "author": "Rasha Dewedar",
-            "isbn": "9781789247954",
-            "mms": "9928793556806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793556806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781789247954/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781789247954-M.jpg?default=false"
-            ],
-            "area": "History of Africa",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793556806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

@@ -1,6 +1,6 @@
 {
     "subject": "Linguistics",
-    "generated": "2026-12-21T14:55:48-05:00",
+    "generated": "2026-12-22T12:40:32-05:00",
     "count": 40,
     "items": [
         {
@@ -60,6 +60,25 @@
             }
         },
         {
+            "title": "Specworld",
+            "subtitle": "Folds, faults, and fractures in embedded creator industries",
+            "author": "John Thornton Caldwell",
+            "isbn": "9780520388994",
+            "mms": "9928795826506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795826506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780520388994/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780520388994-M.jpg?default=false"
+            ],
+            "area": "Philology. Linguistics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795826506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
             "title": "Phonology and morphology of Royal Achaemenid Elamite",
             "subtitle": "",
             "author": "Herbert H. Paper",
@@ -75,6 +94,44 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795758806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Semantic tectonics",
+            "subtitle": "Writing studies, intersubjectivity, and the end of solipsism",
+            "author": "Dylan B. Dryer",
+            "isbn": "9781646429530",
+            "mms": "9928795758006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795758006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781646429530/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781646429530-M.jpg?default=false"
+            ],
+            "area": "Philology. Linguistics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795758006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Nuremberg: The Translator's Tale",
+            "subtitle": "The Story of Howard Triest, German-Jewish Interpreter of the Nazi War Criminals",
+            "author": "Helen Fry",
+            "isbn": "9780300306064",
+            "mms": "9928795728506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795728506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780300306064/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780300306064-M.jpg?default=false"
+            ],
+            "area": "Philology. Linguistics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795728506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -179,8 +236,8 @@
             }
         },
         {
-            "title": "You Can Say You to Me",
-            "subtitle": "Address in German",
+            "title": "\"You can say you to me\": Address in German",
+            "subtitle": "",
             "author": "Heinz L. Kretzenbacher",
             "isbn": "9789027243188",
             "mms": "9928794791106241",
@@ -645,57 +702,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794450206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Multilingualism across the lifespan",
-            "subtitle": "",
-            "author": "Unn Røyneland",
-            "isbn": "",
-            "mms": "9928794449406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794449406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Philology. Linguistics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794449406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Les galaxies de la rhétorique Villanueva, Darío",
-            "subtitle": "",
-            "author": "Darío Villanueva",
-            "isbn": "9788490962848",
-            "mms": "9928794442606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794442606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9788490962848/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9788490962848-M.jpg?default=false"
-            ],
-            "area": "Philology. Linguistics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794442606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Strumenti e strategie della comunicazione scritta in Europa fra Medioevo ed età moderna",
-            "subtitle": "",
-            "author": "a cura di Manuela Doni Garfagnini",
-            "isbn": "",
-            "mms": "9928794442006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794442006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Philology. Linguistics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794442006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

@@ -1,6 +1,6 @@
 {
     "subject": "Finance",
-    "generated": "2026-12-21T14:53:55-05:00",
+    "generated": "2026-12-22T12:38:32-05:00",
     "count": 40,
     "items": [
         {
@@ -54,6 +54,222 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795837506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Xero",
+            "subtitle": "A comprehensive guide for accountants and bookkeepers",
+            "author": "Amanda Aguillard",
+            "isbn": "9781119759218",
+            "mms": "9928795831106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795831106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781119759218/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781119759218-M.jpg?default=false"
+            ],
+            "area": "Finance",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795831106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Central Banking and Monetary Policy in the G20",
+            "subtitle": "",
+            "author": "İrfan Kalaycı",
+            "isbn": "",
+            "mms": "9928795831006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795831006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Finance",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795831006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Encyclopedia of chart patterns",
+            "subtitle": "",
+            "author": "Thomas N. Bulkowski",
+            "isbn": "9781119739692",
+            "mms": "9928795830906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795830906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781119739692/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781119739692-M.jpg?default=false"
+            ],
+            "area": "Finance",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795830906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The U. S. Dollar's Future As the Global Reserve Currency",
+            "subtitle": "",
+            "author": "Paul S. Perry",
+            "isbn": "",
+            "mms": "9928795828406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795828406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Finance",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795828406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Computational Modelling Approaches to FinTech Innovation",
+            "subtitle": "",
+            "author": "Sonal Trivedi",
+            "isbn": "",
+            "mms": "9928795828206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795828206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Finance",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795828206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Blockchain Applications in Cryptocurrency for Technological Evolution",
+            "subtitle": "",
+            "author": "Atour Taghipour",
+            "isbn": "9781668462492",
+            "mms": "9928795828006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795828006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781668462492/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781668462492-M.jpg?default=false"
+            ],
+            "area": "Finance",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795828006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Monetary Policy and the Paradox of Transparency",
+            "subtitle": "Striking the Right Balance",
+            "author": "Emna Trabelsi",
+            "isbn": "9781837114221",
+            "mms": "9928795827606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795827606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781837114221/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781837114221-M.jpg?default=false"
+            ],
+            "area": "Finance",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795827606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The Dharma of Sustainable Finance",
+            "subtitle": "Reclaiming Ancient Wisdom for Modern Sustainable Finance",
+            "author": "Syeda Tayyaba Ijaz",
+            "isbn": "9781837114139",
+            "mms": "9928795827106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795827106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781837114139/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781837114139-M.jpg?default=false"
+            ],
+            "area": "Finance",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795827106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Mainstreaming cryptocurrency and the future of digital finance",
+            "subtitle": "",
+            "author": "Hamed Taherdoost",
+            "isbn": "9781668483701",
+            "mms": "9928795825606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795825606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781668483701/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781668483701-M.jpg?default=false"
+            ],
+            "area": "Finance",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795825606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Zero Carbon Finance",
+            "subtitle": "",
+            "author": "Sanjay Taneja",
+            "isbn": "",
+            "mms": "9928795825506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795825506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Finance",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795825506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Investing amid low expected returns",
+            "subtitle": "Making the most when markets offer the least",
+            "author": "Antti Ilmanen",
+            "isbn": "9781119860204",
+            "mms": "9928795824306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795824306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781119860204/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781119860204-M.jpg?default=false"
+            ],
+            "area": "Finance",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795824306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Getting Started in Alternative Investments",
+            "subtitle": "",
+            "author": "Matthew Dearth",
+            "isbn": "9781119860297",
+            "mms": "9928795823406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795823406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781119860297/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781119860297-M.jpg?default=false"
+            ],
+            "area": "Finance",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795823406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -503,220 +719,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794280706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Le contrôle des dépenses engagées",
-            "subtitle": "Évolutions d'une fonction",
-            "author": "Sébastien Kott",
-            "isbn": "9782821828377",
-            "mms": "9928794187606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794187606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782821828377-M.jpg?default=false"
-            ],
-            "area": "Public finance",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794187606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "L'intermédiation en question",
-            "subtitle": "",
-            "author": "Christine Zumello",
-            "isbn": "9782878549102",
-            "mms": "9928794159806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794159806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782878549102-M.jpg?default=false"
-            ],
-            "area": "Public finance",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794159806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Investment Strategies in Emerging New Trends in Finance",
-            "subtitle": "",
-            "author": "Reza Gharoie Ahangar",
-            "isbn": "9781839629662",
-            "mms": "9928794031306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794031306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781839629662/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781839629662-M.jpg?default=false"
-            ],
-            "area": "Finance",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794031306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Revolución y Fiscalidad Municipal",
-            "subtitle": "La Hacienda de la Villa de Madrid en el Reinado de Fernando VII",
-            "author": "Manuel Martínez Neira",
-            "isbn": "9788411226721",
-            "mms": "9928793972606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793972606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9788411226721/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9788411226721-M.jpg?default=false"
-            ],
-            "area": "Public finance",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793972606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Les ministres des finances de la révolution française au second empire",
-            "subtitle": "Dictionnaire biographique 1790-1814",
-            "author": "Guy Antonetti",
-            "isbn": "9782821828254",
-            "mms": "9928793930606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793930606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782821828254-M.jpg?default=false"
-            ],
-            "area": "Public finance",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793930606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Fraudes, frontières et territoires (XIIIe-XXIe siècle)",
-            "subtitle": "",
-            "author": "Fabrice Bin",
-            "isbn": "9782111620872",
-            "mms": "9928793919106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793919106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782111620872-M.jpg?default=false"
-            ],
-            "area": "Public finance",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793919106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "L'État, les finances et l'économie. histoire d'une conversion 1932-1952. Vol. II",
-            "subtitle": "",
-            "author": "Michel Margairaz",
-            "isbn": "9782821828490",
-            "mms": "9928793915106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793915106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782821828490-M.jpg?default=false"
-            ],
-            "area": "Finance",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793915106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Wybrane źródła finansowania mikro -, małych i średnich przedsiębiorstw w Polsce",
-            "subtitle": "",
-            "author": "Joanna Fila",
-            "isbn": "9788383310183",
-            "mms": "9928793867206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793867206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9788383310183-M.jpg?default=false"
-            ],
-            "area": "Finance",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793867206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Les crises de la dette publique",
-            "subtitle": "XVIIIe-XXIe siècle",
-            "author": "Gérard Béaur",
-            "isbn": "9782111294684",
-            "mms": "9928793790606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793790606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782111294684-M.jpg?default=false"
-            ],
-            "area": "Public finance",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793790606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Guarantee System for Youth Policies",
-            "subtitle": "\"One Step Ahead\" Towards employment and autonomy",
-            "author": "Paolo Federighi",
-            "isbn": "",
-            "mms": "9928793663106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793663106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Finance",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793663106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Gender Budgeting",
-            "subtitle": "Ein emanzipatorisches, finanzpolitisches und demokratiepolitisches Instrument",
-            "author": "Katharina Mader",
-            "isbn": "",
-            "mms": "9928793640906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793640906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Public finance",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793640906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "La France et L'Egypte de 1882 à 1914: Intérêts économiques et Implications Politiques",
-            "subtitle": "",
-            "author": "Samir Saul",
-            "isbn": "9782821828629",
-            "mms": "9928793569406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793569406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782821828629-M.jpg?default=false"
-            ],
-            "area": "Finance",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793569406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

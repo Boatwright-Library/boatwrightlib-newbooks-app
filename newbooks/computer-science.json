@@ -1,6 +1,6 @@
 {
     "subject": "Computer Science",
-    "generated": "2026-12-21T14:52:06-05:00",
+    "generated": "2026-12-22T12:36:29-05:00",
     "count": 40,
     "items": [
         {
@@ -20,6 +20,22 @@
             }
         },
         {
+            "title": "Establishing Architecture Principles",
+            "subtitle": "Guiding System Development in the Age of AI",
+            "author": "Vijay Joshi",
+            "isbn": "",
+            "mms": "9928795836906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795836906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795836906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
             "title": "Creative AI",
             "subtitle": "Generative and Agentic AI for Design Thinking and the Creative Industries",
             "author": "Tom Green",
@@ -33,6 +49,22 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795834906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Control Decay in the Digital Enterprise",
+            "subtitle": "Why Organizations Pass Audits and Still Fail to Manage Risk",
+            "author": "Ravi Sharma",
+            "isbn": "",
+            "mms": "9928795834806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795834806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795834806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -653,40 +685,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793940406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "New Trends in Fuzzy Set Theory and Related Items",
-            "subtitle": "",
-            "author": "Esteban Indurain",
-            "isbn": "9783038971245",
-            "mms": "9928793926306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793926306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9783038971245-M.jpg?default=false"
-            ],
-            "area": "Mathematics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793926306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Defense against the Black Arts",
-            "subtitle": "How Hackers Do What They Do and How to Protect against It",
-            "author": "Jesse Varsalone",
-            "isbn": "",
-            "mms": "9928793921306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793921306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Mathematics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793921306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

@@ -1,25 +1,63 @@
 {
     "subject": "English",
-    "generated": "2026-12-21T14:53:24-05:00",
+    "generated": "2026-12-22T12:37:55-05:00",
     "count": 40,
     "items": [
         {
-            "title": "Bog witch",
+            "title": "Archduke",
             "subtitle": "",
-            "author": "Bryony Kimmings",
-            "isbn": "9781839045301",
-            "mms": "9928793273406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793273406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "Rajiv Joseph",
+            "isbn": "9780822246152",
+            "mms": "9928795906806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795906806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781839045301/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781839045301-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9780822246152/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780822246152-M.jpg?default=false"
             ],
-            "area": "English literature",
+            "area": "American literature",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793273406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795906806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "A breeze called the Fremantle doctor",
+            "subtitle": "Poem/tales",
+            "author": "Sonia Gernes",
+            "isbn": "9780268212773",
+            "mms": "9928796116506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780268212773/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780268212773-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Following the footsteps of Laura Ingalls Wilder",
+            "subtitle": "An editor's reflections",
+            "author": "Nancy Tystad Koupal",
+            "isbn": "9781941813713",
+            "mms": "9928795905806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795905806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781941813713/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781941813713-M.jpg?default=false"
+            ],
+            "area": "American literature",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795905806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -41,22 +79,19 @@
             }
         },
         {
-            "title": "Chasing champions",
-            "subtitle": "The Sam Langford story",
-            "author": "Jacob Sampson",
-            "isbn": "9780369105615",
-            "mms": "9928793273306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793273306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780369105615/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780369105615-M.jpg?default=false"
-            ],
-            "area": "English literature",
+            "title": "Honey in the tape deck",
+            "subtitle": "New and uncollected poems",
+            "author": "Sampson Starkweather",
+            "isbn": "",
+            "mms": "9928795905606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795905606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "American literature",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793273306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795905606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -78,19 +113,22 @@
             }
         },
         {
-            "title": "DOE",
+            "title": "Leap & grow feathers",
             "subtitle": "",
-            "author": "Conor Hultman",
-            "isbn": "",
-            "mms": "9928793273106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793273106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "author": "Yona Harvey",
+            "isbn": "9781961897960",
+            "mms": "9928795905506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795905506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781961897960/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781961897960-M.jpg?default=false"
+            ],
             "area": "American literature",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793273106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795905506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -112,19 +150,22 @@
             }
         },
         {
-            "title": "From the pocket of Agent Dickinson",
+            "title": "The marvels",
             "subtitle": "",
-            "author": "Zack Darsee",
-            "isbn": "",
-            "mms": "9928793272806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "author": "David Orr",
+            "isbn": "9781961897885",
+            "mms": "9928795905406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795905406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781961897885/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781961897885-M.jpg?default=false"
+            ],
             "area": "American literature",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795905406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -146,22 +187,22 @@
             }
         },
         {
-            "title": "Grave in the sway",
+            "title": "Phantom hue",
             "subtitle": "",
-            "author": "David Mutschlecner",
-            "isbn": "9781737430766",
-            "mms": "9928793272706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "Schyler Butler",
+            "isbn": "9781960327222",
+            "mms": "9928795905306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795905306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781737430766/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781737430766-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781960327222/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781960327222-M.jpg?default=false"
             ],
             "area": "American literature",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795905306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -183,22 +224,22 @@
             }
         },
         {
-            "title": "Lilacs",
-            "subtitle": "For coming to one's senses",
-            "author": "Diana Hamilton",
-            "isbn": "9781928650478",
-            "mms": "9928793272606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Return signal",
+            "subtitle": "",
+            "author": "TR Brady",
+            "isbn": "9781964499765",
+            "mms": "9928795905206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795905206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781928650478/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781928650478-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781964499765/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781964499765-M.jpg?default=false"
             ],
             "area": "American literature",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795905206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -220,19 +261,22 @@
             }
         },
         {
-            "title": "My destination",
+            "title": "Say, said",
             "subtitle": "",
-            "author": "Daisy Fried",
-            "isbn": "",
-            "mms": "9928793272406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "author": "Fred Dale",
+            "isbn": "9781949065404",
+            "mms": "9928795905006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795905006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781949065404/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781949065404-M.jpg?default=false"
+            ],
             "area": "American literature",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795905006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -254,19 +298,22 @@
             }
         },
         {
-            "title": "Quothing \"the raven\"",
-            "subtitle": "The first responses to america's most famous poem",
-            "author": "Paul Lewis",
-            "isbn": "",
-            "mms": "9928793272206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "title": "Unbalancing act",
+            "subtitle": "",
+            "author": "M. M. Kelly",
+            "isbn": "9781961897922",
+            "mms": "9928795904806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795904806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781961897922/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781961897922-M.jpg?default=false"
+            ],
             "area": "American literature",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795904806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -288,19 +335,19 @@
             }
         },
         {
-            "title": "AFTER LIFE",
-            "subtitle": "Selected poems",
-            "author": "PATRICIA CARLIN",
+            "title": "Unconscious shipwreck",
+            "subtitle": "Poetry",
+            "author": "Jared Hayes",
             "isbn": "",
-            "mms": "9928792409606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792409606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "mms": "9928795904706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795904706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [],
             "area": "American literature",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792409606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795904706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -322,25 +369,23 @@
             }
         },
         {
-            "title": "Brillo",
+            "title": "Work lunch",
             "subtitle": "",
-            "author": "Paul E. Cunningham",
-            "isbn": "9781956921540",
-            "mms": "9928792409406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792409406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9781956921540-M.jpg?default=false"
-            ],
+            "author": "Bains, Lee, III",
+            "isbn": "",
+            "mms": "9928795904506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795904506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
             "area": "American literature",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792409406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795904506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
-            "title": "Bearing witness to global traumas in recent Canadian fiction",
+            "title": "Bearing Witness to Global Traumas in Canadian Fiction Brenda Beckman-Long",
             "subtitle": "",
             "author": "Brenda Beckman-Long",
             "isbn": "9781772128857",
@@ -359,19 +404,22 @@
             }
         },
         {
-            "title": "Cataclysm moves me I regret to say",
-            "subtitle": "Poems",
-            "author": "Stephanie Yue Duhem",
-            "isbn": "",
-            "mms": "9928792409306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792409306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "American literature",
+            "title": "Bog witch",
+            "subtitle": "",
+            "author": "Bryony Kimmings",
+            "isbn": "9781839045301",
+            "mms": "9928793273406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793273406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781839045301/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781839045301-M.jpg?default=false"
+            ],
+            "area": "English literature",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792409306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793273406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -394,19 +442,22 @@
             }
         },
         {
-            "title": "Hackles",
-            "subtitle": "Poems",
-            "author": "Makayla Danielle Gay",
-            "isbn": "",
-            "mms": "9928792409206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792409206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "American literature",
+            "title": "Chasing champions",
+            "subtitle": "The Sam Langford story",
+            "author": "Jacob Sampson",
+            "isbn": "9780369105615",
+            "mms": "9928793273306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793273306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780369105615/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780369105615-M.jpg?default=false"
+            ],
+            "area": "English literature",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792409206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793273306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -429,22 +480,19 @@
             }
         },
         {
-            "title": "After party",
+            "title": "DOE",
             "subtitle": "",
-            "author": "Morna Young",
-            "isbn": "9781350675735",
-            "mms": "9928789518906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781350675735/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781350675735-M.jpg?default=false"
-            ],
-            "area": "English literature",
+            "author": "Conor Hultman",
+            "isbn": "",
+            "mms": "9928793273106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793273106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "American literature",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793273106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -467,22 +515,19 @@
             }
         },
         {
-            "title": "As far as we know",
+            "title": "From the pocket of Agent Dickinson",
             "subtitle": "",
-            "author": "Sam Ward",
-            "isbn": "9781350670044",
-            "mms": "9928789518806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781350670044/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781350670044-M.jpg?default=false"
-            ],
-            "area": "English literature",
+            "author": "Zack Darsee",
+            "isbn": "",
+            "mms": "9928793272806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "American literature",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -505,22 +550,22 @@
             }
         },
         {
-            "title": "The Methuen Drama anthology of Native American plays",
-            "subtitle": "Indigenous spaces",
-            "author": "Courtney Elkin Mohler",
-            "isbn": "9781350514546",
-            "mms": "9928789518706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Grave in the sway",
+            "subtitle": "",
+            "author": "David Mutschlecner",
+            "isbn": "9781737430766",
+            "mms": "9928793272706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781350514546/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781350514546-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781737430766/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781737430766-M.jpg?default=false"
             ],
             "area": "American literature",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -543,22 +588,22 @@
             }
         },
         {
-            "title": "Reparations",
-            "subtitle": "",
-            "author": "Maryam Garad",
-            "isbn": "9781350668379",
-            "mms": "9928789518606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Lilacs",
+            "subtitle": "For coming to one's senses",
+            "author": "Diana Hamilton",
+            "isbn": "9781928650478",
+            "mms": "9928793272606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781350668379/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781350668379-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781928650478/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781928650478-M.jpg?default=false"
             ],
-            "area": "English literature",
+            "area": "American literature",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -581,22 +626,19 @@
             }
         },
         {
-            "title": "A slow fire",
+            "title": "My destination",
             "subtitle": "",
-            "author": "Simon Stephens",
-            "isbn": "9781350671966",
-            "mms": "9928789518506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781350671966/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781350671966-M.jpg?default=false"
-            ],
-            "area": "English literature",
+            "author": "Daisy Fried",
+            "isbn": "",
+            "mms": "9928793272406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "American literature",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -619,22 +661,19 @@
             }
         },
         {
-            "title": "Air ball",
-            "subtitle": "",
-            "author": "Molly Ledbetter",
-            "isbn": "9781733408271",
-            "mms": "9928789518406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781733408271/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781733408271-M.jpg?default=false"
-            ],
+            "title": "Quothing \"the raven\"",
+            "subtitle": "The first responses to america's most famous poem",
+            "author": "Paul Lewis",
+            "isbn": "",
+            "mms": "9928793272206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
             "area": "American literature",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928793272206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -657,19 +696,19 @@
             }
         },
         {
-            "title": "The book of embers",
-            "subtitle": "",
-            "author": "Kelly Puig",
+            "title": "AFTER LIFE",
+            "subtitle": "Selected poems",
+            "author": "PATRICIA CARLIN",
             "isbn": "",
-            "mms": "9928789518306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "mms": "9928792409606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792409606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [],
             "area": "American literature",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928792409606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -689,44 +728,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795846606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Call the necromancer",
-            "subtitle": "",
-            "author": "Leia Penina Wilson",
-            "isbn": "9780900575280",
-            "mms": "9928789518206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780900575280/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780900575280-M.jpg?default=false"
-            ],
-            "area": "American literature",
-            "formats": [
-                "print"
-            ],
-            "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789518206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "From slave ship to Supermax",
-            "subtitle": "Mass incarceration, prisoner abuse, and the new neo-slave novel",
-            "author": "Patrick Elliot Alexander",
-            "isbn": "9781439914168",
-            "mms": "9928795846206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795846206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781439914168/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781439914168-M.jpg?default=false"
-            ],
-            "area": "American literature",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795846206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

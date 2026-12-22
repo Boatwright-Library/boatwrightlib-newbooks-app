@@ -1,6 +1,6 @@
 {
     "subject": "Mathematics",
-    "generated": "2026-12-21T14:56:11-05:00",
+    "generated": "2026-12-22T12:40:55-05:00",
     "count": 40,
     "items": [
         {
@@ -239,6 +239,22 @@
             }
         },
         {
+            "title": "Establishing Architecture Principles",
+            "subtitle": "Guiding System Development in the Age of AI",
+            "author": "Vijay Joshi",
+            "isbn": "",
+            "mms": "9928795836906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795836906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795836906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
             "title": "Creative AI",
             "subtitle": "Generative and Agentic AI for Design Thinking and the Creative Industries",
             "author": "Tom Green",
@@ -252,6 +268,22 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795834906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Control Decay in the Digital Enterprise",
+            "subtitle": "Why Organizations Pass Audits and Still Fail to Manage Risk",
+            "author": "Ravi Sharma",
+            "isbn": "",
+            "mms": "9928795834806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795834806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795834806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -678,40 +710,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794826706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Mastering SQL",
-            "subtitle": "From fundamentals to advanced data analysis",
-            "author": "",
-            "isbn": "9781811044698",
-            "mms": "9928794824106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794824106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9781811044698-M.jpg?default=false"
-            ],
-            "area": "Mathematics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794824106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Scholars and Innovators in Modern Programming",
-            "subtitle": "Conversations about Software Engineering",
-            "author": "Alex David Groce",
-            "isbn": "",
-            "mms": "9928794823206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794823206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Mathematics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794823206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]
