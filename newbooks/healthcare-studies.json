@@ -1,6 +1,6 @@
 {
     "subject": "Healthcare Studies",
-    "generated": "2026-12-22T12:39:28-05:00",
+    "generated": "2026-12-23T12:21:18-05:00",
     "count": 40,
     "items": [
         {
@@ -17,6 +17,22 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765145006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Academia neuroscience and brain research",
+            "subtitle": "",
+            "author": "",
+            "isbn": "",
+            "mms": "9928796416006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796416006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Internal medicine",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796416006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -727,25 +743,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795786106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "G Protein-Coupled Receptors in Drug Discovery",
-            "subtitle": "Methods and Protocols",
-            "author": "Marta Filizola",
-            "isbn": "9781493929146",
-            "mms": "9928795785606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795785606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781493929146/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781493929146-M.jpg?default=false"
-            ],
-            "area": "Unknown",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795785606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

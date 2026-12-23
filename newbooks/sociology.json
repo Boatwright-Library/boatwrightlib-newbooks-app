@@ -1,6 +1,6 @@
 {
     "subject": "Sociology",
-    "generated": "2026-12-22T12:43:46-05:00",
+    "generated": "2026-12-23T12:24:56-05:00",
     "count": 40,
     "items": [
         {
@@ -227,6 +227,25 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795772906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Seven social movements that changed America",
+            "subtitle": "",
+            "author": "Linda Gordon",
+            "isbn": "9781631493720",
+            "mms": "9928795715306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781631493720/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781631493720-M.jpg?default=false"
+            ],
+            "area": "Sociology",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795715306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -694,25 +713,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794454406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Imagining Unequals, Imagining Equals",
-            "subtitle": "Concepts of Equality in History and Law",
-            "author": "Ulrike Davy",
-            "isbn": "9783839458877",
-            "mms": "9928794452206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794452206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783839458877/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783839458877-M.jpg?default=false"
-            ],
-            "area": "Sociology",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794452206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]
