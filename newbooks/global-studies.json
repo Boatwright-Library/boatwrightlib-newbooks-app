@@ -1,8 +1,27 @@
 {
     "subject": "Global Studies",
-    "generated": "2026-12-23T12:21:01-05:00",
+    "generated": "2026-12-24T12:21:42-05:00",
     "count": 40,
     "items": [
+        {
+            "title": "Making democracy count",
+            "subtitle": "How mathematics improves voting, electoral maps, and representation",
+            "author": "Ismar Volić",
+            "isbn": "9780691248813",
+            "mms": "9928788730206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788730206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780691248813/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780691248813-M.jpg?default=false"
+            ],
+            "area": "Political institutions and public administration",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788730206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
         {
             "title": "Sitting on a Suitcase Psychoanalytic Stories",
             "subtitle": "",
@@ -194,7 +213,7 @@
         {
             "title": "Handbook of research on transforming government, nonprofits, and healthcare in a post-pandemic era",
             "subtitle": "",
-            "author": "Joanne Howard",
+            "author": "Joanne E. Howard",
             "isbn": "9781668423172",
             "mms": "9928795826106241",
             "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795826106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
@@ -690,22 +709,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794602506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "República, pan y trabajo",
-            "subtitle": "Movilización política, protestas sociales y resistencias cotidianas en el Alentejo: el distrito de Évora entre 1908 y 1918",
-            "author": "Jesús Ángel Redondo Cardeñoso",
-            "isbn": "",
-            "mms": "9928794600506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794600506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Political institutions and public administration (Europe)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794600506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

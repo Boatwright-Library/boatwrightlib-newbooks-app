@@ -1,6 +1,6 @@
 {
     "subject": "Economics",
-    "generated": "2026-12-23T12:19:16-05:00",
+    "generated": "2026-12-24T12:19:43-05:00",
     "count": 40,
     "items": [
         {
@@ -42,22 +42,22 @@
             }
         },
         {
-            "title": "The common good economy",
-            "subtitle": "How to make capitalism work for us all",
-            "author": "Mariana Mazzucato",
-            "isbn": "9781541609341",
-            "mms": "9928779848806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928779848806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Decision analysis for management judgment",
+            "subtitle": "",
+            "author": "Paul Goodwin",
+            "isbn": "9781394362554",
+            "mms": "9928788629706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788629706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781541609341/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781541609341-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781394362554/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781394362554-M.jpg?default=false"
             ],
-            "area": "Economic theory. Demography",
+            "area": "Industries. Land use. Labor",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928779848806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788629706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -80,19 +80,22 @@
             }
         },
         {
-            "title": "Blue ocean strategy",
-            "subtitle": "How to create uncontested market space and make the competition irrelevant",
-            "author": "W. Chan Kim",
-            "isbn": "",
-            "mms": "9928778684406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928778684406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Commerce",
+            "title": "The common good economy",
+            "subtitle": "How to make capitalism work for us all",
+            "author": "Mariana Mazzucato",
+            "isbn": "9781541609341",
+            "mms": "9928779848806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928779848806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781541609341/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781541609341-M.jpg?default=false"
+            ],
+            "area": "Economic theory. Demography",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928778684406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928779848806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -115,22 +118,19 @@
             }
         },
         {
-            "title": "America's public lands",
-            "subtitle": "From Yellowstone to Smokey Bear and beyond",
-            "author": "Randall K. Wilson",
-            "isbn": "9781538126387",
-            "mms": "9928775646806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928775646806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781538126387/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781538126387-M.jpg?default=false"
-            ],
-            "area": "Industries. Land use. Labor",
+            "title": "Blue ocean strategy",
+            "subtitle": "How to create uncontested market space and make the competition irrelevant",
+            "author": "W. Chan Kim",
+            "isbn": "",
+            "mms": "9928778684406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928778684406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Commerce",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928775646806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928778684406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -152,22 +152,22 @@
             }
         },
         {
-            "title": "Poor economics",
-            "subtitle": "A radical rethinking of the way to fight global poverty",
-            "author": "Abhijit V. Banerjee",
-            "isbn": "9781541706187",
-            "mms": "9928775646506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928775646506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "America's public lands",
+            "subtitle": "From Yellowstone to Smokey Bear and beyond",
+            "author": "Randall K. Wilson",
+            "isbn": "9781538126387",
+            "mms": "9928775646806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928775646806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781541706187/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781541706187-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781538126387/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781538126387-M.jpg?default=false"
             ],
-            "area": "Economic history and conditions",
+            "area": "Industries. Land use. Labor",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928775646506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928775646806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -190,22 +190,22 @@
             }
         },
         {
-            "title": "Totalitarian money?",
-            "subtitle": "The case against central bank digital currencies",
-            "author": "Kevin Dowd",
-            "isbn": "9781009758444",
-            "mms": "9928775646206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928775646206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Poor economics",
+            "subtitle": "A radical rethinking of the way to fight global poverty",
+            "author": "Abhijit V. Banerjee",
+            "isbn": "9781541706187",
+            "mms": "9928775646506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928775646506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781009758444/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781009758444-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781541706187/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781541706187-M.jpg?default=false"
             ],
-            "area": "Finance",
+            "area": "Economic history and conditions",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928775646206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928775646506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -227,19 +227,22 @@
             }
         },
         {
-            "title": "The consumer insights handbook",
-            "subtitle": "Using audience research to make smart decisions",
-            "author": "Danielle Sarver Coombs",
-            "isbn": "",
-            "mms": "9928773946006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773946006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Commerce",
+            "title": "Totalitarian money?",
+            "subtitle": "The case against central bank digital currencies",
+            "author": "Kevin Dowd",
+            "isbn": "9781009758444",
+            "mms": "9928775646206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928775646206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781009758444/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781009758444-M.jpg?default=false"
+            ],
+            "area": "Finance",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773946006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928775646206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -258,6 +261,40 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The consumer insights handbook",
+            "subtitle": "Using audience research to make smart decisions",
+            "author": "Danielle Sarver Coombs",
+            "isbn": "",
+            "mms": "9928773946006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773946006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Commerce",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773946006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Merchant class of medieval London",
+            "subtitle": "1300-1500",
+            "author": "Sylvia L. Thrupp",
+            "isbn": "9780472910960",
+            "mms": "9928795901506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795901506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910960-M.jpg?default=false"
+            ],
+            "area": "Commerce",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795901506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -282,21 +319,21 @@
             }
         },
         {
-            "title": "Merchant class of medieval London",
-            "subtitle": "1300-1500",
-            "author": "Sylvia L. Thrupp",
-            "isbn": "9780472910960",
-            "mms": "9928795901506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795901506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The effect of the products of combustion on the shrinkage of metal in the brass industry",
+            "subtitle": "",
+            "author": "Clair Upthegrove",
+            "isbn": "9780472913404",
+            "mms": "9928795896306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795896306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472910960-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472913404-M.jpg?default=false"
             ],
-            "area": "Commerce",
+            "area": "Industries. Land use. Labor",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795901506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795896306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -319,21 +356,21 @@
             }
         },
         {
-            "title": "The effect of the products of combustion on the shrinkage of metal in the brass industry",
-            "subtitle": "",
-            "author": "Clair Upthegrove",
-            "isbn": "9780472913404",
-            "mms": "9928795896306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795896306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "A history of business",
+            "subtitle": "From Babylon to the monopolists",
+            "author": "Miriam Beard",
+            "isbn": "9780472913534",
+            "mms": "9928795893506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795893506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472913404-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472913534-M.jpg?default=false"
             ],
             "area": "Industries. Land use. Labor",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795896306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795893506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -356,21 +393,21 @@
             }
         },
         {
-            "title": "A history of business",
-            "subtitle": "From Babylon to the monopolists",
+            "title": "History of business",
+            "subtitle": "From the monopolists to the organization man",
             "author": "Miriam Beard",
-            "isbn": "9780472913534",
-            "mms": "9928795893506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795893506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "isbn": "9780472913695",
+            "mms": "9928795891906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472913534-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472913695-M.jpg?default=false"
             ],
             "area": "Industries. Land use. Labor",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795893506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -393,21 +430,21 @@
             }
         },
         {
-            "title": "History of business",
-            "subtitle": "From the monopolists to the organization man",
-            "author": "Miriam Beard",
-            "isbn": "9780472913695",
-            "mms": "9928795891906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Management, labor and technological change",
+            "subtitle": "",
+            "author": "John W. Riegel",
+            "isbn": "9780472911196",
+            "mms": "9928795891106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472913695-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472911196-M.jpg?default=false"
             ],
             "area": "Industries. Land use. Labor",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -430,21 +467,21 @@
             }
         },
         {
-            "title": "Management, labor and technological change",
+            "title": "Egypt and the Roman Empire",
             "subtitle": "",
-            "author": "John W. Riegel",
-            "isbn": "9780472911196",
-            "mms": "9928795891106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "Allan Chester Johnson",
+            "isbn": "9780472911301",
+            "mms": "9928795887406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795887406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472911196-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472911301-M.jpg?default=false"
             ],
-            "area": "Industries. Land use. Labor",
+            "area": "Economic history and conditions",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795887406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -464,21 +501,21 @@
             }
         },
         {
-            "title": "Egypt and the Roman Empire",
-            "subtitle": "",
-            "author": "Allan Chester Johnson",
-            "isbn": "9780472911301",
-            "mms": "9928795887406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795887406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Common stock values and yields",
+            "subtitle": "A study of common stocks as long-term investments with particular emphasis on investment yields",
+            "author": "Wilford J. Eiteman",
+            "isbn": "9780472914081",
+            "mms": "9928795886906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795886906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472911301-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472914081-M.jpg?default=false"
             ],
-            "area": "Economic history and conditions",
+            "area": "Finance",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795887406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795886906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -501,21 +538,21 @@
             }
         },
         {
-            "title": "Common stock values and yields",
-            "subtitle": "A study of common stocks as long-term investments with particular emphasis on investment yields",
-            "author": "Wilford J. Eiteman",
-            "isbn": "9780472914081",
-            "mms": "9928795886906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795886906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "近代中國的商會網絡及社會功能",
+            "subtitle": "",
+            "author": "李培德編",
+            "isbn": "9789888053162",
+            "mms": "9928795882306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795882306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472914081-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9789888053162-M.jpg?default=false"
             ],
-            "area": "Finance",
+            "area": "Commerce",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795886906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795882306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -535,24 +572,6 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928753748306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "近代中國的商會網絡及社會功能",
-            "subtitle": "",
-            "author": "李培德編",
-            "isbn": "9789888053162",
-            "mms": "9928795882306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795882306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9789888053162-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795882306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -723,25 +742,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795843206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Undermining Race Ethnic Identities in Arizona Copper Camps, 1880–1920",
-            "subtitle": "",
-            "author": "Phylis Cancilla Martinelli",
-            "isbn": "9780816533039",
-            "mms": "9928795842606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795842606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780816533039/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780816533039-M.jpg?default=false"
-            ],
-            "area": "Industries. Land use. Labor",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795842606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

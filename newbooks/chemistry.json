@@ -1,8 +1,24 @@
 {
     "subject": "Chemistry",
-    "generated": "2026-12-23T12:18:10-05:00",
+    "generated": "2026-12-24T12:18:32-05:00",
     "count": 40,
     "items": [
+        {
+            "title": "Soundtracks of Climate Change",
+            "subtitle": "",
+            "author": "Alexis Bennett",
+            "isbn": "",
+            "mms": "9928796406606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796406606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Physics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796406606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
         {
             "title": "Heat transfer",
             "subtitle": "A symposium held at the University of Michigan during the summer of 1952",
@@ -694,25 +710,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794292606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Electromagnetic Field Radiation in Matter",
-            "subtitle": "",
-            "author": "Walter Gustavo Fano",
-            "isbn": "9781789845198",
-            "mms": "9928794264006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794264006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781789845198/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781789845198-M.jpg?default=false"
-            ],
-            "area": "Physics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794264006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

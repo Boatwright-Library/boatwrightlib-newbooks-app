@@ -1,6 +1,6 @@
 {
     "subject": "Classical Studies",
-    "generated": "2026-12-23T12:18:25-05:00",
+    "generated": "2026-12-24T12:18:49-05:00",
     "count": 40,
     "items": [
         {
@@ -23,22 +23,51 @@
             }
         },
         {
-            "title": "The complicit lens",
-            "subtitle": "US media coverage of Israel's genocide in Gaza",
-            "author": "Robin Andersen",
-            "isbn": "9781682196779",
-            "mms": "9928796116306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781682196779/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781682196779-M.jpg?default=false"
-            ],
-            "area": "History of Asia",
+            "title": "Orations. 5-16",
+            "subtitle": "",
+            "author": "Aelius Aristides",
+            "isbn": "",
+            "mms": "9928796616206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796616206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Greek literature",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796616206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Requiem for Gaza",
+            "subtitle": "",
+            "author": "Chris Hedges",
+            "isbn": "",
+            "mms": "9928788628906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788628906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "History of Asia",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788628906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Accius",
+            "subtitle": "Turpilius. Minor comic poets",
+            "author": "Gesine Manuwald",
+            "isbn": "",
+            "mms": "9928796616106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796616106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Roman literature",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796616106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -58,6 +87,25 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773409806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The complicit lens",
+            "subtitle": "US media coverage of Israel's genocide in Gaza",
+            "author": "Robin Andersen",
+            "isbn": "9781682196779",
+            "mms": "9928796116306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781682196779/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781682196779-M.jpg?default=false"
+            ],
+            "area": "History of Asia",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -677,60 +725,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795770706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Greek themes in modern musical settings",
-            "subtitle": "",
-            "author": "Albert A. Stanley",
-            "isbn": "9780472910182",
-            "mms": "9928795766106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795766106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472910182-M.jpg?default=false"
-            ],
-            "area": "Literature on music",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795766106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Athenian lekythoi",
-            "subtitle": "With outline drawing in matt color on a white ground",
-            "author": "Arthur Fairbanks",
-            "isbn": "9780472910526",
-            "mms": "9928795762806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795762806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472910526-M.jpg?default=false"
-            ],
-            "area": "Decorative arts",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795762806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "A study in Latin abstract substantives",
-            "subtitle": "",
-            "author": "Stewart A. Manson",
-            "isbn": "9780472910687",
-            "mms": "9928795759706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795759706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472910687-M.jpg?default=false"
-            ],
-            "area": "Latin philology and language",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795759706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

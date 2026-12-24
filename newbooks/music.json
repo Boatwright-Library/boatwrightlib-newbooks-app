@@ -1,6 +1,6 @@
 {
     "subject": "Music",
-    "generated": "2026-12-23T12:23:04-05:00",
+    "generated": "2026-12-24T12:24:10-05:00",
     "count": 40,
     "items": [
         {
@@ -23,21 +23,19 @@
             }
         },
         {
-            "title": "Heinrich Isaac's Choralis Constantinus. Book III",
-            "subtitle": "",
-            "author": "Heinrich Isaac",
-            "isbn": "9780472912704",
-            "mms": "9928795898206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795898206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472912704-M.jpg?default=false"
-            ],
+            "title": "Song Lyrics and Literary History",
+            "subtitle": "The Afterlives of Vårvindar Friska",
+            "author": "Gunilla Hermansson",
+            "isbn": "",
+            "mms": "9928796405806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796405806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
             "area": "Literature on music",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795898206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796405806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -59,21 +57,21 @@
             }
         },
         {
-            "title": "Quintet for piano and strings",
+            "title": "Heinrich Isaac's Choralis Constantinus. Book III",
             "subtitle": "",
-            "author": "Finney, Ross Lee, composer",
-            "isbn": "9780472911165",
-            "mms": "9928795892306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "Heinrich Isaac",
+            "isbn": "9780472912704",
+            "mms": "9928795898206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795898206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472911165-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472912704-M.jpg?default=false"
             ],
-            "area": "Music",
+            "area": "Literature on music",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795898206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -96,21 +94,21 @@
             }
         },
         {
-            "title": "Sixth string quartet in E",
+            "title": "Quintet for piano and strings",
             "subtitle": "",
             "author": "Finney, Ross Lee, composer",
-            "isbn": "9780472911172",
-            "mms": "9928795891706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "isbn": "9780472911165",
+            "mms": "9928795892306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472911172-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472911165-M.jpg?default=false"
             ],
             "area": "Music",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -133,21 +131,21 @@
             }
         },
         {
-            "title": "Catalogue of the Stearns Collection of musical instruments",
+            "title": "Sixth string quartet in E",
             "subtitle": "",
-            "author": "Stearns Collection of Musical Instruments",
-            "isbn": "9780472910663",
-            "mms": "9928795884606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795884606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "Finney, Ross Lee, composer",
+            "isbn": "9780472911172",
+            "mms": "9928795891706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472910663-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472911172-M.jpg?default=false"
             ],
-            "area": "Literature on music",
+            "area": "Music",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795884606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795891706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -170,22 +168,21 @@
             }
         },
         {
-            "title": "Digitale Editionen im Spannungsfeld des Medienwechsels",
-            "subtitle": "Analysen und Lösungsstrategien aus Sicht der Informatik",
-            "author": "Andreas Oberhoff",
-            "isbn": "9783839459058",
-            "mms": "9928795876306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795876306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Catalogue of the Stearns Collection of musical instruments",
+            "subtitle": "",
+            "author": "Stearns Collection of Musical Instruments",
+            "isbn": "9780472910663",
+            "mms": "9928795884606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795884606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783839459058/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783839459058-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472910663-M.jpg?default=false"
             ],
-            "area": "Unknown",
+            "area": "Literature on music",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795876306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795884606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -208,22 +205,22 @@
             }
         },
         {
-            "title": "Indigenous pop",
-            "subtitle": "Native American music from jazz to hip hop",
-            "author": "Jeff Berglund",
-            "isbn": "9780816533732",
-            "mms": "9928795856006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Digitale Editionen im Spannungsfeld des Medienwechsels",
+            "subtitle": "Analysen und Lösungsstrategien aus Sicht der Informatik",
+            "author": "Andreas Oberhoff",
+            "isbn": "9783839459058",
+            "mms": "9928795876306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795876306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780816533732/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780816533732-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9783839459058/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783839459058-M.jpg?default=false"
             ],
-            "area": "Literature on music",
+            "area": "Unknown",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795876306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -246,22 +243,22 @@
             }
         },
         {
-            "title": "Trends in music information seeking, behavior, and retrieval for creativity",
-            "subtitle": "",
-            "author": "Petros Kostagiolas",
-            "isbn": "9781522502715",
-            "mms": "9928795826806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795826806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Indigenous pop",
+            "subtitle": "Native American music from jazz to hip hop",
+            "author": "Jeff Berglund",
+            "isbn": "9780816533732",
+            "mms": "9928795856006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781522502715/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781522502715-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9780816533732/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780816533732-M.jpg?default=false"
             ],
             "area": "Literature on music",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795826806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -284,6 +281,25 @@
             }
         },
         {
+            "title": "Trends in music information seeking, behavior, and retrieval for creativity",
+            "subtitle": "",
+            "author": "Petros Kostagiolas",
+            "isbn": "9781522502715",
+            "mms": "9928795826806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795826806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781522502715/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781522502715-M.jpg?default=false"
+            ],
+            "area": "Literature on music",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795826806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
             "title": "Breaking into song",
             "subtitle": "Television musicals from Glee to Crazy ex-girlfriend",
             "author": "Erin Giannini",
@@ -300,24 +316,6 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773946506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Greek themes in modern musical settings",
-            "subtitle": "",
-            "author": "Albert A. Stanley",
-            "isbn": "9780472910182",
-            "mms": "9928795766106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795766106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472910182-M.jpg?default=false"
-            ],
-            "area": "Literature on music",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795766106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -340,19 +338,21 @@
             }
         },
         {
-            "title": "Ritualizing sound thoughts towards a psychotherapeutical materialism Jordan Lacey",
+            "title": "Greek themes in modern musical settings",
             "subtitle": "",
-            "author": "Jordan Lacey",
-            "isbn": "",
-            "mms": "9928795727206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795727206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "author": "Albert A. Stanley",
+            "isbn": "9780472910182",
+            "mms": "9928795766106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795766106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910182-M.jpg?default=false"
+            ],
             "area": "Literature on music",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795727206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795766106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -375,19 +375,19 @@
             }
         },
         {
-            "title": "Vers de nouvelles figures du salariat",
-            "subtitle": "Entre trajectoires individuelles et contextes sociétaux",
-            "author": "Paul Bouffartigue",
+            "title": "Ritualizing sound thoughts towards a psychotherapeutical materialism Jordan Lacey",
+            "subtitle": "",
+            "author": "Jordan Lacey",
             "isbn": "",
-            "mms": "9928794885306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794885306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "mms": "9928795727206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795727206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [],
-            "area": "Unknown",
+            "area": "Literature on music",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794885306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795727206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -410,22 +410,19 @@
             }
         },
         {
-            "title": "Lachgemeinschaften?",
-            "subtitle": "Komik und Behinderung Im Schnittpunkt Von Aesthetik und Soziologie",
-            "author": "Susanne Hartwig",
-            "isbn": "9783631883006",
-            "mms": "9928794872506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794872506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783631883006/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783631883006-M.jpg?default=false"
-            ],
+            "title": "Vers de nouvelles figures du salariat",
+            "subtitle": "Entre trajectoires individuelles et contextes sociétaux",
+            "author": "Paul Bouffartigue",
+            "isbn": "",
+            "mms": "9928794885306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794885306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
             "area": "Unknown",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794872506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794885306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -448,21 +445,22 @@
             }
         },
         {
-            "title": "Verstehende Bildungsforschung",
-            "subtitle": "",
-            "author": "",
-            "isbn": "9783779976332",
-            "mms": "9928794863406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794863406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Lachgemeinschaften?",
+            "subtitle": "Komik und Behinderung Im Schnittpunkt Von Aesthetik und Soziologie",
+            "author": "Susanne Hartwig",
+            "isbn": "9783631883006",
+            "mms": "9928794872506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794872506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9783779976332-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9783631883006/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783631883006-M.jpg?default=false"
             ],
             "area": "Unknown",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794863406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794872506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -485,19 +483,21 @@
             }
         },
         {
-            "title": "Glasba z obeh strani",
-            "subtitle": "Gramofonske plošče Matije Arka in Hoyer tria",
-            "author": "Drago Kunej",
-            "isbn": "",
-            "mms": "9928794807706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794807706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Literature on music",
+            "title": "Verstehende Bildungsforschung",
+            "subtitle": "",
+            "author": "",
+            "isbn": "9783779976332",
+            "mms": "9928794863406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794863406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9783779976332-M.jpg?default=false"
+            ],
+            "area": "Unknown",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794807706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794863406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -520,19 +520,19 @@
             }
         },
         {
-            "title": "Music from both sides",
-            "subtitle": "Gramophone records made by Matija Arko and the Hoyer Trio",
+            "title": "Glasba z obeh strani",
+            "subtitle": "Gramofonske plošče Matije Arka in Hoyer tria",
             "author": "Drago Kunej",
             "isbn": "",
-            "mms": "9928794806806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794806806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "mms": "9928794807706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794807706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [],
             "area": "Literature on music",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794806806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794807706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -555,19 +555,19 @@
             }
         },
         {
-            "title": "Viewing America's Energy Future in Three Dimensions",
-            "subtitle": "",
-            "author": "L. Louis Hegedus",
+            "title": "Music from both sides",
+            "subtitle": "Gramophone records made by Matija Arko and the Hoyer Trio",
+            "author": "Drago Kunej",
             "isbn": "",
-            "mms": "9928794782406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794782406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "mms": "9928794806806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794806806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [],
-            "area": "Unknown",
+            "area": "Literature on music",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794782406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794806806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -590,21 +590,19 @@
             }
         },
         {
-            "title": "Théologie et Lumières",
-            "subtitle": "Les théologiens « éclairés » autour de Friedrich Nicolai",
-            "author": "Roger Kirscher",
-            "isbn": "9782757422120",
-            "mms": "9928794774006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794774006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782757422120-M.jpg?default=false"
-            ],
+            "title": "Viewing America's Energy Future in Three Dimensions",
+            "subtitle": "",
+            "author": "L. Louis Hegedus",
+            "isbn": "",
+            "mms": "9928794782406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794782406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
             "area": "Unknown",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794774006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794782406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -627,21 +625,21 @@
             }
         },
         {
-            "title": "Les Visages d’Orphée",
-            "subtitle": "",
-            "author": "Annick Béague",
-            "isbn": "9782757421888",
-            "mms": "9928794765606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794765606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Théologie et Lumières",
+            "subtitle": "Les théologiens « éclairés » autour de Friedrich Nicolai",
+            "author": "Roger Kirscher",
+            "isbn": "9782757422120",
+            "mms": "9928794774006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794774006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782757421888-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9782757422120-M.jpg?default=false"
             ],
             "area": "Unknown",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794765606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794774006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -664,22 +662,21 @@
             }
         },
         {
-            "title": "Musikalische Geometrie",
-            "subtitle": "Die Bildlichen Modelle und Arbeitsmittel Im Klavierwerk Hermann Meiers",
-            "author": "Michelle Ziegler",
-            "isbn": "9783034344548",
-            "mms": "9928794764606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794764606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Les Visages d’Orphée",
+            "subtitle": "",
+            "author": "Annick Béague",
+            "isbn": "9782757421888",
+            "mms": "9928794765606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794765606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783034344548/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783034344548-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9782757421888-M.jpg?default=false"
             ],
-            "area": "Literature on music",
+            "area": "Unknown",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794764606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794765606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -702,22 +699,22 @@
             }
         },
         {
-            "title": "Em busca do som",
-            "subtitle": "A música de Karlheinz Stockhausen nos anos 1950",
-            "author": "Gustavo Oliveira Alfaix Assis",
-            "isbn": "9786557145258",
-            "mms": "9928794746206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794746206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Musikalische Geometrie",
+            "subtitle": "Die Bildlichen Modelle und Arbeitsmittel Im Klavierwerk Hermann Meiers",
+            "author": "Michelle Ziegler",
+            "isbn": "9783034344548",
+            "mms": "9928794764606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794764606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9786557145258/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9786557145258-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9783034344548/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783034344548-M.jpg?default=false"
             ],
             "area": "Literature on music",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794746206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794764606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {

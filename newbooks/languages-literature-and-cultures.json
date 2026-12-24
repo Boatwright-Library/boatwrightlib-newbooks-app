@@ -1,6 +1,6 @@
 {
     "subject": "Languages, Literature, and Cultures",
-    "generated": "2026-12-23T12:21:55-05:00",
+    "generated": "2026-12-24T12:22:51-05:00",
     "count": 40,
     "items": [
         {
@@ -23,6 +23,41 @@
             }
         },
         {
+            "title": "Notes on postcards",
+            "subtitle": "A memoir of pregnancy, wanderlust, and loss",
+            "author": "Jennifer Croft",
+            "isbn": "9781646221042",
+            "mms": "9928796616006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796616006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781646221042/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781646221042-M.jpg?default=false"
+            ],
+            "area": "Philology. Linguistics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796616006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Beat it, Rufus",
+            "subtitle": "",
+            "author": "Noah Van Sciver",
+            "isbn": "",
+            "mms": "9928788730606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788730606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Literature (General)",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788730606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
             "title": "Arab media renewal journal",
             "subtitle": "",
             "author": "",
@@ -39,19 +74,22 @@
             }
         },
         {
-            "title": "A confederacy of dunces",
-            "subtitle": "A graphic novel adaptation",
-            "author": "artist Monteysadapter",
-            "isbn": "",
-            "mms": "9928788630006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788630006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "title": "Beware her fury",
+            "subtitle": "",
+            "author": "Malle, Mirion, artist",
+            "isbn": "9781770468702",
+            "mms": "9928788730506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788730506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781770468702/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781770468702-M.jpg?default=false"
+            ],
             "area": "Literature (General)",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788630006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788730506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -73,22 +111,22 @@
             }
         },
         {
-            "title": "Martyr loser king",
+            "title": "Charity and Sylvia",
             "subtitle": "",
-            "author": "Saul Williams",
-            "isbn": "9781626721999",
-            "mms": "9928788629506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788629506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "Walden, Tillie, artist",
+            "isbn": "9781770468382",
+            "mms": "9928788730406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788730406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781626721999/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781626721999-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781770468382/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781770468382-M.jpg?default=false"
             ],
             "area": "Literature (General)",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788629506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788730406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -111,22 +149,19 @@
             }
         },
         {
-            "title": "The nightingales",
-            "subtitle": "",
-            "author": "Emil Wilson",
-            "isbn": "9781668217771",
-            "mms": "9928788629406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788629406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781668217771/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781668217771-M.jpg?default=false"
-            ],
+            "title": "A confederacy of dunces",
+            "subtitle": "A graphic novel adaptation",
+            "author": "artist Monteysadapter",
+            "isbn": "",
+            "mms": "9928788630006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788630006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
             "area": "Literature (General)",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788629406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788630006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -148,22 +183,22 @@
             }
         },
         {
-            "title": "Paul joins the scouts",
+            "title": "Five gears in reverse",
             "subtitle": "",
-            "author": "Rabagliati, Michel, artist",
-            "isbn": "9781894994699",
-            "mms": "9928788629206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788629206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "Ed Brubaker",
+            "isbn": "9781534333208",
+            "mms": "9928788629606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788629606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781894994699/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781894994699-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781534333208/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781534333208-M.jpg?default=false"
             ],
             "area": "Literature (General)",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788629206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788629606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -186,22 +221,22 @@
             }
         },
         {
-            "title": "Paul up North",
+            "title": "Martyr loser king",
             "subtitle": "",
-            "author": "Michel Rabagliati",
-            "isbn": "9781772620016",
-            "mms": "9928788629106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788629106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "Saul Williams",
+            "isbn": "9781626721999",
+            "mms": "9928788629506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788629506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781772620016/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781772620016-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781626721999/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781626721999-M.jpg?default=false"
             ],
             "area": "Literature (General)",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788629106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788629506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -224,22 +259,22 @@
             }
         },
         {
-            "title": "Decolonial topophilia",
-            "subtitle": "Nature, place, and history in Puerto Rican poetry",
-            "author": "Víctor Figueroa",
-            "isbn": "9781684486083",
-            "mms": "9928787726406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928787726406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The nightingales",
+            "subtitle": "",
+            "author": "Emil Wilson",
+            "isbn": "9781668217771",
+            "mms": "9928788629406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788629406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781684486083/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781684486083-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781668217771/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781668217771-M.jpg?default=false"
             ],
-            "area": "Spanish literature",
+            "area": "Literature (General)",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928787726406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788629406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -262,6 +297,145 @@
             }
         },
         {
+            "title": "Paul joins the scouts",
+            "subtitle": "",
+            "author": "Rabagliati, Michel, artist",
+            "isbn": "9781894994699",
+            "mms": "9928788629206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788629206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781894994699/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781894994699-M.jpg?default=false"
+            ],
+            "area": "Literature (General)",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788629206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Kaleidoskop der jungen DaF-/DaZ-Forschung",
+            "subtitle": "Dokumentation zur zweiten Nachwuchstagung des Fachverbandes Deutsch als Fremdsprache",
+            "author": "Kristina Peuschel",
+            "isbn": "",
+            "mms": "9928794877006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794877006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Philology. Linguistics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794877006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Paul up North",
+            "subtitle": "",
+            "author": "Michel Rabagliati",
+            "isbn": "9781772620016",
+            "mms": "9928788629106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788629106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781772620016/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781772620016-M.jpg?default=false"
+            ],
+            "area": "Literature (General)",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788629106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "CALL",
+            "subtitle": "Nauka języków wspomagana komputerowo",
+            "author": "Marek Molenda",
+            "isbn": "9788383313115",
+            "mms": "9928794867606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794867606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9788383313115-M.jpg?default=false"
+            ],
+            "area": "Philology. Linguistics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794867606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Wandering cat's cage",
+            "subtitle": "",
+            "author": "Akane Torikai",
+            "isbn": "",
+            "mms": "9928788628706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788628706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Literature (General)",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788628706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Représentation Dans La Recherche En Langues Et Cultures Étrangères",
+            "subtitle": "Regarder autrement, regarder ailleurs",
+            "author": "Chrystelle Fortineau-Brémond",
+            "isbn": "",
+            "mms": "9928794847506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794847506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Philology. Linguistics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794847506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Decolonial topophilia",
+            "subtitle": "Nature, place, and history in Puerto Rican poetry",
+            "author": "Víctor Figueroa",
+            "isbn": "9781684486083",
+            "mms": "9928787726406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928787726406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781684486083/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781684486083-M.jpg?default=false"
+            ],
+            "area": "Spanish literature",
+            "formats": [
+                "print"
+            ],
+            "links": {
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928787726406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Ethnolinguistique - Anthropologie linguistique",
+            "subtitle": "Histoires et études de cas",
+            "author": "Cécile Leguy",
+            "isbn": "",
+            "mms": "9928794815406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794815406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Philology. Linguistics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794815406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
             "title": "Mississippi",
             "subtitle": "A Yiddish play about the Scottsboro affair",
             "author": "Leib Malach",
@@ -281,19 +455,19 @@
             }
         },
         {
-            "title": "Kaleidoskop der jungen DaF-/DaZ-Forschung",
-            "subtitle": "Dokumentation zur zweiten Nachwuchstagung des Fachverbandes Deutsch als Fremdsprache",
-            "author": "Kristina Peuschel",
+            "title": "Strategic Communication in Context",
+            "subtitle": "Theoretical Debates and Applied Research",
+            "author": "Sara Balonas",
             "isbn": "",
-            "mms": "9928794877006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794877006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "mms": "9928794798306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794798306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794877006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794798306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -316,21 +490,22 @@
             }
         },
         {
-            "title": "CALL",
-            "subtitle": "Nauka języków wspomagana komputerowo",
-            "author": "Marek Molenda",
-            "isbn": "9788383313115",
-            "mms": "9928794867606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794867606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "\"You can say you to me\": Address in German",
+            "subtitle": "",
+            "author": "Heinz L. Kretzenbacher",
+            "isbn": "9789027243188",
+            "mms": "9928794791106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794791106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9788383313115-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9789027243188/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9789027243188-M.jpg?default=false"
             ],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794867606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794791106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -350,19 +525,21 @@
             }
         },
         {
-            "title": "Représentation Dans La Recherche En Langues Et Cultures Étrangères",
-            "subtitle": "Regarder autrement, regarder ailleurs",
-            "author": "Chrystelle Fortineau-Brémond",
-            "isbn": "",
-            "mms": "9928794847506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794847506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "title": "Parcours de traduction",
+            "subtitle": "Étude expérimentale du processus de compréhension",
+            "author": "Jeanne Dancette",
+            "isbn": "9782757426296",
+            "mms": "9928794780406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794780406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9782757426296-M.jpg?default=false"
+            ],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794847506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794780406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -385,19 +562,21 @@
             }
         },
         {
-            "title": "Ethnolinguistique - Anthropologie linguistique",
-            "subtitle": "Histoires et études de cas",
-            "author": "Cécile Leguy",
-            "isbn": "",
-            "mms": "9928794815406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794815406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "title": "Sprachliche Aufmerksamkeitslenkung",
+            "subtitle": "Historische Syntax und Pragmatik romanischer Zeigeaktkonstruktionen",
+            "author": "Felix Tacke",
+            "isbn": "9783465145790",
+            "mms": "9928794765006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794765006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9783465145790-M.jpg?default=false"
+            ],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794815406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794765006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -417,19 +596,19 @@
             }
         },
         {
-            "title": "Strategic Communication in Context",
-            "subtitle": "Theoretical Debates and Applied Research",
-            "author": "Sara Balonas",
+            "title": "O conjunto lexicográfico Prosodia (1634-1750), de Bento Pereira, S. J",
+            "subtitle": "",
+            "author": "Helena Freire Cameron",
             "isbn": "",
-            "mms": "9928794798306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794798306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "mms": "9928794755806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794755806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794798306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794755806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -452,22 +631,19 @@
             }
         },
         {
-            "title": "\"You can say you to me\": Address in German",
+            "title": "Mensch-Technik-Interaktion in medikalisierten Alltagen",
             "subtitle": "",
-            "author": "Heinz L. Kretzenbacher",
-            "isbn": "9789027243188",
-            "mms": "9928794791106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794791106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9789027243188/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9789027243188-M.jpg?default=false"
-            ],
+            "author": "Sabine Wh̲lke",
+            "isbn": "",
+            "mms": "9928794753406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794753406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794791106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794753406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -490,21 +666,19 @@
             }
         },
         {
-            "title": "Parcours de traduction",
-            "subtitle": "Étude expérimentale du processus de compréhension",
-            "author": "Jeanne Dancette",
-            "isbn": "9782757426296",
-            "mms": "9928794780406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794780406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782757426296-M.jpg?default=false"
-            ],
+            "title": "Psychomécanique guillaumienne et psychologie instituée",
+            "subtitle": "",
+            "author": "Jacques Wittwer",
+            "isbn": "",
+            "mms": "9928794735906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794735906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794780406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794735906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -527,148 +701,6 @@
             }
         },
         {
-            "title": "Sprachliche Aufmerksamkeitslenkung",
-            "subtitle": "Historische Syntax und Pragmatik romanischer Zeigeaktkonstruktionen",
-            "author": "Felix Tacke",
-            "isbn": "9783465145790",
-            "mms": "9928794765006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794765006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9783465145790-M.jpg?default=false"
-            ],
-            "area": "Philology. Linguistics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794765006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Desert Island, broken planet",
-            "subtitle": "Risk and sustainability in contemporary Robinsonade fiction",
-            "author": "Ruprecht L. Tauchmann",
-            "isbn": "9783825397302",
-            "mms": "9928776548306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928776548306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783825397302/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783825397302-M.jpg?default=false"
-            ],
-            "area": "Literature (General)",
-            "formats": [
-                "print"
-            ],
-            "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928776548306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "O conjunto lexicográfico Prosodia (1634-1750), de Bento Pereira, S. J",
-            "subtitle": "",
-            "author": "Helena Freire Cameron",
-            "isbn": "",
-            "mms": "9928794755806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794755806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Philology. Linguistics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794755806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "The Oxford handbook of adaptation studies",
-            "subtitle": "",
-            "author": "Thomas Leitch",
-            "isbn": "9780197509562",
-            "mms": "9928775645906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928775645906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780197509562/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780197509562-M.jpg?default=false"
-            ],
-            "area": "Literature (General)",
-            "formats": [
-                "print"
-            ],
-            "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928775645906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Mensch-Technik-Interaktion in medikalisierten Alltagen",
-            "subtitle": "",
-            "author": "Sabine Wh̲lke",
-            "isbn": "",
-            "mms": "9928794753406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794753406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Philology. Linguistics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794753406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Believable impossibilities",
-            "subtitle": "Race, testimony, and the horror film",
-            "author": "Christopher Bracken",
-            "isbn": "9780226850689",
-            "mms": "9928773946306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773946306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780226850689/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780226850689-M.jpg?default=false"
-            ],
-            "area": "Literature (General)",
-            "formats": [
-                "print"
-            ],
-            "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773946306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Psychomécanique guillaumienne et psychologie instituée",
-            "subtitle": "",
-            "author": "Jacques Wittwer",
-            "isbn": "",
-            "mms": "9928794735906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794735906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Philology. Linguistics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794735906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "British and French television drama",
-            "subtitle": "Innovation and change in the 1950s and 1960s",
-            "author": "Joy Leman",
-            "isbn": "9781835952733",
-            "mms": "9928773946106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773946106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781835952733/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781835952733-M.jpg?default=false"
-            ],
-            "area": "Literature (General)",
-            "formats": [
-                "print"
-            ],
-            "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773946106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
             "title": "Caroline grammairienne en herbe",
             "subtitle": "Ou comment les enfants inventent leur langue maternelle",
             "author": "Henri Adamcezwski",
@@ -684,41 +716,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794724106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Speaking in tongues",
-            "subtitle": "",
-            "author": "J. M. Coetzee",
-            "isbn": "9781324096450",
-            "mms": "9928773945706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773945706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781324096450/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781324096450-M.jpg?default=false"
-            ],
-            "area": "Philology. Linguistics",
-            "formats": [
-                "print"
-            ],
-            "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773945706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Literarisches Lernen mit Emil und die Detektive in einfacher Sprache. 1",
-            "subtitle": "Eine empirische Studie zur literarästhetischen Rezeption in der Sekundarstufe",
-            "author": "Lara Diederichs",
-            "isbn": "",
-            "mms": "9928794720906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794720906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Philology. Linguistics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794720906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

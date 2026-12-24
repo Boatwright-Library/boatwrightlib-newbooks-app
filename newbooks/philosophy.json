@@ -1,6 +1,6 @@
 {
     "subject": "Philosophy",
-    "generated": "2026-12-23T12:23:20-05:00",
+    "generated": "2026-12-24T12:24:26-05:00",
     "count": 40,
     "items": [
         {
@@ -23,21 +23,19 @@
             }
         },
         {
-            "title": "Body of wisdom",
-            "subtitle": "The embodied dimensions of life",
-            "author": "Shōgo Tanaka",
-            "isbn": "9781009666541",
-            "mms": "9928795911106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795911106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9781009666541-M.jpg?default=false"
-            ],
+            "title": "Adam ălemī",
+            "subtitle": "",
+            "author": "",
+            "isbn": "",
+            "mms": "9928796411306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796411306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
             "area": "Philosophy (General)",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795911106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796411306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -60,21 +58,21 @@
             }
         },
         {
-            "title": "Hobbes",
-            "subtitle": "",
-            "author": "Leslie Stephen",
-            "isbn": "9780472910830",
-            "mms": "9928795902706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Body of wisdom",
+            "subtitle": "The embodied dimensions of life",
+            "author": "Shōgo Tanaka",
+            "isbn": "9781009666541",
+            "mms": "9928795911106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795911106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472910830-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9781009666541-M.jpg?default=false"
             ],
             "area": "Philosophy (General)",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795911106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -97,21 +95,21 @@
             }
         },
         {
-            "title": "Praise of folly",
+            "title": "Hobbes",
             "subtitle": "",
-            "author": "Erasmus, Desiderius, -1536",
-            "isbn": "9780472913619",
-            "mms": "9928795902206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "Leslie Stephen",
+            "isbn": "9780472910830",
+            "mms": "9928795902706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472913619-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472910830-M.jpg?default=false"
             ],
             "area": "Philosophy (General)",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -131,6 +129,24 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma992249673606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Praise of folly",
+            "subtitle": "",
+            "author": "Erasmus, Desiderius, -1536",
+            "isbn": "9780472913619",
+            "mms": "9928795902206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472913619-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -695,22 +711,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794643006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Scham und Würde",
-            "subtitle": "",
-            "author": "Florian Häubi",
-            "isbn": "",
-            "mms": "9928794642706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794642706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Speculative philosophy",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794642706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

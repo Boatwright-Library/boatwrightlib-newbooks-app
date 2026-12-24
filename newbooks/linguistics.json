@@ -1,6 +1,6 @@
 {
     "subject": "Linguistics",
-    "generated": "2026-12-23T12:22:15-05:00",
+    "generated": "2026-12-24T12:23:12-05:00",
     "count": 40,
     "items": [
         {
@@ -23,19 +23,22 @@
             }
         },
         {
-            "title": "Arab media renewal journal",
-            "subtitle": "",
-            "author": "",
-            "isbn": "",
-            "mms": "9928796415806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796415806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "title": "Notes on postcards",
+            "subtitle": "A memoir of pregnancy, wanderlust, and loss",
+            "author": "Jennifer Croft",
+            "isbn": "9781646221042",
+            "mms": "9928796616006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796616006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781646221042/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781646221042-M.jpg?default=false"
+            ],
             "area": "Philology. Linguistics",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796415806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796616006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -55,6 +58,22 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773945706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Arab media renewal journal",
+            "subtitle": "",
+            "author": "",
+            "isbn": "",
+            "mms": "9928796415806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796415806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Philology. Linguistics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796415806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -683,25 +702,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794493106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Grammar of Loss",
-            "subtitle": "A Study in Liminal Linguistics",
-            "author": "Anne Storch",
-            "isbn": "9781041172376",
-            "mms": "9928794492506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794492506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781041172376/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781041172376-M.jpg?default=false"
-            ],
-            "area": "Philology. Linguistics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794492506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

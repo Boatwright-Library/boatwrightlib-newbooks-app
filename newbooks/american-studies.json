@@ -1,6 +1,6 @@
 {
     "subject": "American Studies",
-    "generated": "2026-12-23T12:16:55-05:00",
+    "generated": "2026-12-24T12:17:03-05:00",
     "count": 40,
     "items": [
         {
@@ -179,6 +179,7 @@
             "mms": "9928795885706241",
             "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780472911271/MC.GIF&client=urich",
                 "https://covers.openlibrary.org/b/isbn/9780472911271-M.jpg?default=false"
             ],
             "area": "United States local history",
@@ -667,7 +668,7 @@
         {
             "title": "Handbook of research on transforming government, nonprofits, and healthcare in a post-pandemic era",
             "subtitle": "",
-            "author": "Joanne Howard",
+            "author": "Joanne E. Howard",
             "isbn": "9781668423172",
             "mms": "9928795826106241",
             "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795826106241&context=L&vid=01URICH_INST:OneSearch&lang=en",

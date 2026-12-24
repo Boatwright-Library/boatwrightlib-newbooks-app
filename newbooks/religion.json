@@ -1,6 +1,6 @@
 {
     "subject": "Religion",
-    "generated": "2026-12-23T12:24:27-05:00",
+    "generated": "2026-12-24T12:25:39-05:00",
     "count": 40,
     "items": [
         {
@@ -23,21 +23,21 @@
             }
         },
         {
-            "title": "Heloise and Abelard",
-            "subtitle": "",
-            "author": "Etienne Gilson",
-            "isbn": "9780472914067",
-            "mms": "9928795903906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795903906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Islamic traditions in greater Khurasan",
+            "subtitle": "Ismailis and Sufis",
+            "author": "Dagikhudo Dagiev",
+            "isbn": "9781350635456",
+            "mms": "9928796406006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796406006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472914067-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9781350635456-M.jpg?default=false"
             ],
-            "area": "Christian Denominations",
+            "area": "Islam. Bahai Faith. Theosophy, etc.",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795903906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796406006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -60,21 +60,21 @@
             }
         },
         {
-            "title": "The Russian revolution",
+            "title": "Heloise and Abelard",
             "subtitle": "",
-            "author": "Nikolaĭ Berdi︠a︡ev",
-            "isbn": "9780472913398",
-            "mms": "9928795896806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795896806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "Etienne Gilson",
+            "isbn": "9780472914067",
+            "mms": "9928795903906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795903906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472913398-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472914067-M.jpg?default=false"
             ],
-            "area": "Christianity",
+            "area": "Christian Denominations",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795896806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795903906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -97,21 +97,21 @@
             }
         },
         {
-            "title": "Papyrus codex of the Shepherd of Hermas",
-            "subtitle": "(Similitudes 2-9) with a fragment of the Mandates",
-            "author": "2nd century",
-            "isbn": "9780472913954",
-            "mms": "9928795892606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The Russian revolution",
+            "subtitle": "",
+            "author": "Nikolaĭ Berdi︠a︡ev",
+            "isbn": "9780472913398",
+            "mms": "9928795896806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795896806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472913954-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472913398-M.jpg?default=false"
             ],
-            "area": "The Bible",
+            "area": "Christianity",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795896806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -134,22 +134,21 @@
             }
         },
         {
-            "title": "The Second Coming of Paisley",
-            "subtitle": "Militant Fundamentalism and Ulster Politics",
-            "author": "Richard L. Jordan",
-            "isbn": "9780815652090",
-            "mms": "9928795850306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795850306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Papyrus codex of the Shepherd of Hermas",
+            "subtitle": "(Similitudes 2-9) with a fragment of the Mandates",
+            "author": "2nd century",
+            "isbn": "9780472913954",
+            "mms": "9928795892606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780815652090/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780815652090-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472913954-M.jpg?default=false"
             ],
-            "area": "Christian Denominations",
+            "area": "The Bible",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795850306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -172,22 +171,22 @@
             }
         },
         {
-            "title": "The Korean Buddhist Empire",
-            "subtitle": "A Transnational History (1910-1945)",
-            "author": "Hwansoo Ilmee Kim",
-            "isbn": "9781684175925",
-            "mms": "9928795848506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795848506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The Second Coming of Paisley",
+            "subtitle": "Militant Fundamentalism and Ulster Politics",
+            "author": "Richard L. Jordan",
+            "isbn": "9780815652090",
+            "mms": "9928795850306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795850306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781684175925/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781684175925-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9780815652090/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780815652090-M.jpg?default=false"
             ],
-            "area": "Buddhism",
+            "area": "Christian Denominations",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795848506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795850306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -210,22 +209,22 @@
             }
         },
         {
-            "title": "Central Asia",
-            "subtitle": "A new history from the imperial conquests to the present",
-            "author": "Adeeb Khalid",
-            "isbn": "9780691235196",
-            "mms": "9928795846506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795846506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The Korean Buddhist Empire",
+            "subtitle": "A Transnational History (1910-1945)",
+            "author": "Hwansoo Ilmee Kim",
+            "isbn": "9781684175925",
+            "mms": "9928795848506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795848506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780691235196/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780691235196-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781684175925/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781684175925-M.jpg?default=false"
             ],
-            "area": "Islam. Bahai Faith. Theosophy, etc.",
+            "area": "Buddhism",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795846506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795848506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -245,6 +244,25 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma994105273606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Central Asia",
+            "subtitle": "A new history from the imperial conquests to the present",
+            "author": "Adeeb Khalid",
+            "isbn": "9780691235196",
+            "mms": "9928795846506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795846506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780691235196/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780691235196-M.jpg?default=false"
+            ],
+            "area": "Islam. Bahai Faith. Theosophy, etc.",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795846506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -704,22 +722,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794860806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Zwischen Liebesideal und Realismus",
-            "subtitle": "Theologische Anthropologie als soziale Ressource bei Reinhold Niebuhr",
-            "author": "Tina Bellmann",
-            "isbn": "",
-            "mms": "9928794849806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794849806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Religions. Mythology. Rationalism",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794849806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]
