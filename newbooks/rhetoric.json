@@ -1,7 +1,7 @@
 {
     "subject": "Rhetoric",
-    "generated": "2026-12-24T12:25:56-05:00",
-    "count": 9,
+    "generated": "2026-12-25T12:22:39-05:00",
+    "count": 8,
     "items": [
         {
             "title": "Body and blood",
@@ -96,25 +96,6 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928780148706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Communicating across careers",
-            "subtitle": "Writing transfer and the experiences that shape a professional life",
-            "author": "Jessica McCaughey",
-            "isbn": "9781003650997",
-            "mms": "9928789228306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789228306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781003650997/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781003650997-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789228306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {

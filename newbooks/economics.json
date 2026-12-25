@@ -1,6 +1,6 @@
 {
     "subject": "Economics",
-    "generated": "2026-12-24T12:19:43-05:00",
+    "generated": "2026-12-25T12:17:04-05:00",
     "count": 40,
     "items": [
         {
@@ -310,12 +310,10 @@
             ],
             "area": "Industries. Land use. Labor",
             "formats": [
-                "print",
-                "electronic"
+                "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773945906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789216506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773945906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {

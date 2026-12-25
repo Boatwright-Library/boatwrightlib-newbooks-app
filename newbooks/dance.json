@@ -1,6 +1,6 @@
 {
     "subject": "Dance",
-    "generated": "2026-12-24T12:19:22-05:00",
+    "generated": "2026-12-25T12:16:48-05:00",
     "count": 40,
     "items": [
         {
@@ -164,12 +164,10 @@
             ],
             "area": "Recreation. Leisure",
             "formats": [
-                "print",
-                "electronic"
+                "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773645006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789212306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773645006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -457,82 +455,6 @@
             }
         },
         {
-            "title": "Dancing with Stanislavsky",
-            "subtitle": "A concise acting technique for dancers",
-            "author": "Deborah Novak",
-            "isbn": "9781003734338",
-            "mms": "9928789211106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789211106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781003734338/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781003734338-M.jpg?default=false"
-            ],
-            "area": "Recreation. Leisure",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928789211106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Reimagining dance on screen",
-            "subtitle": "A practical guide to dance-filmmaking",
-            "author": "Mitchell Rose",
-            "isbn": "9781003624318",
-            "mms": "9928788957106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788957106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781003624318/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781003624318-M.jpg?default=false"
-            ],
-            "area": "Recreation. Leisure",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788957106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Bodily imagination in butoh dance",
-            "subtitle": "Towards an anthropology with art for creativity and healing",
-            "author": "Paola Esposito",
-            "isbn": "9781003299523",
-            "mms": "9928788260306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788260306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781003299523/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781003299523-M.jpg?default=false"
-            ],
-            "area": "Recreation. Leisure",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788260306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Teaching What You Want to Learn",
-            "subtitle": "A Guidebook for Emerging and Established Dance and Movement Teachers",
-            "author": "Bill Evans",
-            "isbn": "9781003678502",
-            "mms": "9928788258006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788258006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781003678502/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781003678502-M.jpg?default=false"
-            ],
-            "area": "Recreation. Leisure",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928788258006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
             "title": "Dialogue in Amerta Movement",
             "subtitle": "",
             "author": "Emma Meehan",
@@ -735,6 +657,82 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928543743306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Dancing Youth Hip Hop and Gender in Late Socialist Vietnam Sandra Kurfürst",
+            "subtitle": "",
+            "author": "Sandra Kurfürst",
+            "isbn": "9783839456347",
+            "mms": "9928537858506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928537858506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783839456347/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783839456347-M.jpg?default=false"
+            ],
+            "area": "Recreation. Leisure",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928537858506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Moving Matter: Nicht-menschliche Körper in zeitgenössischen Choreografien Martina Ruhsam",
+            "subtitle": "",
+            "author": "Martina Ruhsam",
+            "isbn": "9783839458563",
+            "mms": "9928537857606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928537857606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783839458563/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783839458563-M.jpg?default=false"
+            ],
+            "area": "Recreation. Leisure",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928537857606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Performing the Greek crisis",
+            "subtitle": "Navigating national Identity in the age of austerity",
+            "author": "Natalie Zervou",
+            "isbn": "9780472904433",
+            "mms": "9928511599906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928511599906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780472904433/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780472904433-M.jpg?default=false"
+            ],
+            "area": "Recreation. Leisure",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928511599906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Kinethic California",
+            "subtitle": "Dancing funk & disco era kinships",
+            "author": "Naomi Macalalad Bragin",
+            "isbn": "9780472903825",
+            "mms": "9928508608606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928508608606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780472903825/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780472903825-M.jpg?default=false"
+            ],
+            "area": "Recreation. Leisure",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928508608606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]
