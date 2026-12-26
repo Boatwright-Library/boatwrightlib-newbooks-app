@@ -1,6 +1,6 @@
 {
     "subject": "Economics",
-    "generated": "2026-12-25T12:17:04-05:00",
+    "generated": "2026-12-26T11:27:02-05:00",
     "count": 40,
     "items": [
         {
@@ -409,22 +409,22 @@
             }
         },
         {
-            "title": "Don't be evil",
-            "subtitle": "Bad bosses, fake promises, and my escape from big tech",
-            "author": "Claire Stapleton",
-            "isbn": "9780063465145",
-            "mms": "9928766950806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928766950806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Resurrecting the street",
+            "subtitle": "Overcoming the greatest operational crisis in history",
+            "author": "Jeff Ingber",
+            "isbn": "9780985410001",
+            "mms": "9928765145406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765145406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780063465145/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780063465145-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9780985410001/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780985410001-M.jpg?default=false"
             ],
-            "area": "Economic history and conditions",
+            "area": "Commerce",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928766950806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765145406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -446,22 +446,22 @@
             }
         },
         {
-            "title": "Resurrecting the street",
-            "subtitle": "Overcoming the greatest operational crisis in history",
-            "author": "Jeff Ingber",
-            "isbn": "9780985410001",
-            "mms": "9928765145406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765145406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "How to win a trade war",
+            "subtitle": "An optimistic guide to an anxious global economy",
+            "author": "Soumaya Keynes",
+            "isbn": "9781668221310",
+            "mms": "9928753748306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928753748306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780985410001/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780985410001-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781668221310/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781668221310-M.jpg?default=false"
             ],
             "area": "Commerce",
             "formats": [
                 "print"
             ],
             "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765145406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928753748306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -483,22 +483,6 @@
             }
         },
         {
-            "title": "HBR guide to generative AI for teams",
-            "subtitle": "",
-            "author": "Gabriele Rosani",
-            "isbn": "",
-            "mms": "9928757550806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928757550806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Industries. Land use. Labor",
-            "formats": [
-                "print"
-            ],
-            "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928757550806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
             "title": "Common stock values and yields",
             "subtitle": "A study of common stocks as long-term investments with particular emphasis on investment yields",
             "author": "Wilford J. Eiteman",
@@ -517,25 +501,6 @@
             }
         },
         {
-            "title": "The house that family money built",
-            "subtitle": "How inequality governs debt and wealth management",
-            "author": "Allison Anna Tait",
-            "isbn": "9780520425248",
-            "mms": "9928757549506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928757549506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780520425248/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780520425248-M.jpg?default=false"
-            ],
-            "area": "Industries. Land use. Labor",
-            "formats": [
-                "print"
-            ],
-            "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928757549506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
             "title": "近代中國的商會網絡及社會功能",
             "subtitle": "",
             "author": "李培德編",
@@ -551,25 +516,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795882306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "How to win a trade war",
-            "subtitle": "An optimistic guide to an anxious global economy",
-            "author": "Soumaya Keynes",
-            "isbn": "9781668221310",
-            "mms": "9928753748306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928753748306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781668221310/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781668221310-M.jpg?default=false"
-            ],
-            "area": "Commerce",
-            "formats": [
-                "print"
-            ],
-            "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928753748306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -740,6 +686,63 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795843206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Undermining Race Ethnic Identities in Arizona Copper Camps, 1880–1920",
+            "subtitle": "",
+            "author": "Phylis Cancilla Martinelli",
+            "isbn": "9780816533039",
+            "mms": "9928795842606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795842606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780816533039/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780816533039-M.jpg?default=false"
+            ],
+            "area": "Industries. Land use. Labor",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795842606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Forging global Fordism",
+            "subtitle": "Nazi Germany, Soviet Russia, and the contest over the industrial order",
+            "author": "Stefan J. Link",
+            "isbn": "9780691207988",
+            "mms": "9928795841906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795841906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780691207988/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780691207988-M.jpg?default=false"
+            ],
+            "area": "Industries. Land use. Labor",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795841906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The tolls of uncertainty",
+            "subtitle": "How privilege and the guilt gap shape unemployment in America",
+            "author": "Sarah Damaske",
+            "isbn": "9780691219318",
+            "mms": "9928795841206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795841206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780691219318/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780691219318-M.jpg?default=false"
+            ],
+            "area": "Industries. Land use. Labor",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795841206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

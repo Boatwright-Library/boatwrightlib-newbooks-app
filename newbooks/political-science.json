@@ -1,8 +1,24 @@
 {
     "subject": "Political Science",
-    "generated": "2026-12-25T12:21:38-05:00",
+    "generated": "2026-12-26T11:31:11-05:00",
     "count": 40,
     "items": [
+        {
+            "title": "Faṣlnāmah-i ravābiṭ-i khārijī",
+            "subtitle": "",
+            "author": "",
+            "isbn": "",
+            "mms": "9928796403806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796403806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "History of Asia",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796403806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
         {
             "title": "The complicit lens",
             "subtitle": "US media coverage of Israel's genocide in Gaza",
@@ -726,24 +742,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795855206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "George Washington Written Upon the Land",
-            "subtitle": "Nature, Memory, Myth, and Landscape",
-            "author": "Philip Levy",
-            "isbn": "9781940425917",
-            "mms": "9928795855006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795855006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9781940425917-M.jpg?default=false"
-            ],
-            "area": "United States",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795855006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]
