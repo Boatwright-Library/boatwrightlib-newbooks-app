@@ -1,6 +1,6 @@
 {
     "subject": "History",
-    "generated": "2026-12-27T12:02:54-05:00",
+    "generated": "2026-12-28T15:54:20-05:00",
     "count": 40,
     "items": [
         {
@@ -23,19 +23,21 @@
             }
         },
         {
-            "title": "Faṣlnāmah-i ravābiṭ-i khārijī",
-            "subtitle": "",
-            "author": "",
-            "isbn": "",
-            "mms": "9928796403806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796403806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "History of Asia",
+            "title": "Reckoning with kinlessness",
+            "subtitle": "Indigenous futurity, kincentric ecologies, and settler anticolonialism",
+            "author": "Andrew F. Smith",
+            "isbn": "9780197852224",
+            "mms": "9928796603806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796603806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780197852224-M.jpg?default=false"
+            ],
+            "area": "America",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796403806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796603806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -58,22 +60,19 @@
             }
         },
         {
-            "title": "The complicit lens",
-            "subtitle": "US media coverage of Israel's genocide in Gaza",
-            "author": "Robin Andersen",
-            "isbn": "9781682196779",
-            "mms": "9928796116306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781682196779/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781682196779-M.jpg?default=false"
-            ],
+            "title": "Faṣlnāmah-i ravābiṭ-i khārijī",
+            "subtitle": "",
+            "author": "",
+            "isbn": "",
+            "mms": "9928796403806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796403806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
             "area": "History of Asia",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796403806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -93,22 +92,22 @@
             }
         },
         {
-            "title": "Bukovina",
-            "subtitle": "The life and death of an East European borderland",
-            "author": "Cristina Florea",
-            "isbn": "9780691276816",
-            "mms": "9928796116106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The complicit lens",
+            "subtitle": "US media coverage of Israel's genocide in Gaza",
+            "author": "Robin Andersen",
+            "isbn": "9781682196779",
+            "mms": "9928796116306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780691276816/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780691276816-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781682196779/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781682196779-M.jpg?default=false"
             ],
-            "area": "History of Ukraine",
+            "area": "History of Asia",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -131,22 +130,22 @@
             }
         },
         {
-            "title": "From the flag to the cross",
-            "subtitle": "Fascism american style",
-            "author": "written by Chris Hedges",
-            "isbn": "9781682196748",
-            "mms": "9928796115706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796115706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Bukovina",
+            "subtitle": "The life and death of an East European borderland",
+            "author": "Cristina Florea",
+            "isbn": "9780691276816",
+            "mms": "9928796116106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781682196748/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781682196748-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9780691276816/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780691276816-M.jpg?default=false"
             ],
-            "area": "United States",
+            "area": "History of Ukraine",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796115706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -169,22 +168,22 @@
             }
         },
         {
-            "title": "Complicit",
-            "subtitle": "Britain's role in the destruction of Gaza",
-            "author": "Peter Osborne",
-            "isbn": "9781682194522",
-            "mms": "9928796115006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796115006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "From the flag to the cross",
+            "subtitle": "Fascism american style",
+            "author": "written by Chris Hedges",
+            "isbn": "9781682196748",
+            "mms": "9928796115706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796115706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781682194522/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781682194522-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781682196748/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781682196748-M.jpg?default=false"
             ],
-            "area": "History of Asia",
+            "area": "United States",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796115006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796115706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -207,22 +206,22 @@
             }
         },
         {
-            "title": "Ritual and power in Northern Israel",
-            "subtitle": "The late Bronze and Iron Ages",
-            "author": "Erin Hall",
-            "isbn": "9783963272912",
-            "mms": "9928796114706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Complicit",
+            "subtitle": "Britain's role in the destruction of Gaza",
+            "author": "Peter Osborne",
+            "isbn": "9781682194522",
+            "mms": "9928796115006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796115006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783963272912/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783963272912-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781682194522/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781682194522-M.jpg?default=false"
             ],
             "area": "History of Asia",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796115006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -244,22 +243,22 @@
             }
         },
         {
-            "title": "Gaza's gravediggers",
-            "subtitle": "An inquiry into corruption in high places",
-            "author": "Norman G. Finkelstein",
-            "isbn": "9781682196588",
-            "mms": "9928796114506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Ritual and power in Northern Israel",
+            "subtitle": "The late Bronze and Iron Ages",
+            "author": "Erin Hall",
+            "isbn": "9783963272912",
+            "mms": "9928796114706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781682196588/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781682196588-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9783963272912/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783963272912-M.jpg?default=false"
             ],
             "area": "History of Asia",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -282,22 +281,22 @@
             }
         },
         {
-            "title": "Meet Mayor Mamdani",
-            "subtitle": "The spectacular victory of a democratic socialist in New York City",
-            "author": "Theodore Hamm",
-            "isbn": "9781682195444",
-            "mms": "9928796114106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Gaza's gravediggers",
+            "subtitle": "An inquiry into corruption in high places",
+            "author": "Norman G. Finkelstein",
+            "isbn": "9781682196588",
+            "mms": "9928796114506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781682195444/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781682195444-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781682196588/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781682196588-M.jpg?default=false"
             ],
-            "area": "United States local history",
+            "area": "History of Asia",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -320,22 +319,22 @@
             }
         },
         {
-            "title": "Puerto Real",
-            "subtitle": "The archaeology of a sixteenth-century Spanish town in Hispaniola",
-            "author": "Kathleen Deagan",
-            "isbn": "9780813074535",
-            "mms": "9928796113906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Meet Mayor Mamdani",
+            "subtitle": "The spectacular victory of a democratic socialist in New York City",
+            "author": "Theodore Hamm",
+            "isbn": "9781682195444",
+            "mms": "9928796114106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780813074535/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780813074535-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781682195444/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781682195444-M.jpg?default=false"
             ],
-            "area": "Latin America. Spanish America",
+            "area": "United States local history",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -358,22 +357,22 @@
             }
         },
         {
-            "title": "War in Ukraine",
-            "subtitle": "Making sense of a senseless conflict",
-            "author": "Medea Benjamin",
-            "isbn": "9781682196151",
-            "mms": "9928796113806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Puerto Real",
+            "subtitle": "The archaeology of a sixteenth-century Spanish town in Hispaniola",
+            "author": "Kathleen Deagan",
+            "isbn": "9780813074535",
+            "mms": "9928796113906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781682196151/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781682196151-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9780813074535/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780813074535-M.jpg?default=false"
             ],
-            "area": "History of Ukraine",
+            "area": "Latin America. Spanish America",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -396,22 +395,22 @@
             }
         },
         {
-            "title": "The long war on Iran",
-            "subtitle": "New events, old questions",
-            "author": "Behrooz Ghamari",
-            "isbn": "9781682196724",
-            "mms": "9928796113606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "War in Ukraine",
+            "subtitle": "Making sense of a senseless conflict",
+            "author": "Medea Benjamin",
+            "isbn": "9781682196151",
+            "mms": "9928796113806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781682196724/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781682196724-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781682196151/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781682196151-M.jpg?default=false"
             ],
-            "area": "United States",
+            "area": "History of Ukraine",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -433,22 +432,22 @@
             }
         },
         {
-            "title": "Against Black nationalism",
-            "subtitle": "Garvey, Randolph, and the class alternative",
-            "author": "Paul Prescod",
-            "isbn": "9781682194713",
-            "mms": "9928796113506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The long war on Iran",
+            "subtitle": "New events, old questions",
+            "author": "Behrooz Ghamari",
+            "isbn": "9781682196724",
+            "mms": "9928796113606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781682194713/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781682194713-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781682196724/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781682196724-M.jpg?default=false"
             ],
             "area": "United States",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -471,22 +470,22 @@
             }
         },
         {
-            "title": "The broken China dream",
-            "subtitle": "How reform revived totalitarianism",
-            "author": "Minxin Pei",
-            "isbn": "9780691223346",
-            "mms": "9928796112406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Against Black nationalism",
+            "subtitle": "Garvey, Randolph, and the class alternative",
+            "author": "Paul Prescod",
+            "isbn": "9781682194713",
+            "mms": "9928796113506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780691223346/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780691223346-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781682194713/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781682194713-M.jpg?default=false"
             ],
-            "area": "History of Asia",
+            "area": "United States",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -506,22 +505,22 @@
             }
         },
         {
-            "title": "Beyond mountains",
-            "subtitle": "Maroons and rebellions in the borderlands of northern Mexico, 1600-1840",
-            "author": "Max Flomen",
-            "isbn": "9781496249654",
-            "mms": "9928796112006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The broken China dream",
+            "subtitle": "How reform revived totalitarianism",
+            "author": "Minxin Pei",
+            "isbn": "9780691223346",
+            "mms": "9928796112406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781496249654/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781496249654-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9780691223346/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780691223346-M.jpg?default=false"
             ],
-            "area": "Latin America. Spanish America",
+            "area": "History of Asia",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -544,21 +543,22 @@
             }
         },
         {
-            "title": "The Spanish cockpit",
-            "subtitle": "An eye-witness account of the political and social conflicts of the Spanish Civil War",
-            "author": "Franz Borkenau",
-            "isbn": "9780472910786",
-            "mms": "9928795904306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795904306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Beyond mountains",
+            "subtitle": "Maroons and rebellions in the borderlands of northern Mexico, 1600-1840",
+            "author": "Max Flomen",
+            "isbn": "9781496249654",
+            "mms": "9928796112006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472910786-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781496249654/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781496249654-M.jpg?default=false"
             ],
-            "area": "History of Spain",
+            "area": "Latin America. Spanish America",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795904306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -578,6 +578,24 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma991919293606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The Spanish cockpit",
+            "subtitle": "An eye-witness account of the political and social conflicts of the Spanish Civil War",
+            "author": "Franz Borkenau",
+            "isbn": "9780472910786",
+            "mms": "9928795904306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795904306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910786-M.jpg?default=false"
+            ],
+            "area": "History of Spain",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795904306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -722,24 +740,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "The Elizabethan journals",
-            "subtitle": "Being a record of those things most talked of during the years 1591-1603",
-            "author": "G. B. Harrison",
-            "isbn": "9780472912384",
-            "mms": "9928795892406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472912384-M.jpg?default=false"
-            ],
-            "area": "History of Great Britain",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795892406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

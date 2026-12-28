@@ -1,8 +1,24 @@
 {
     "subject": "Statistics",
-    "generated": "2026-12-27T12:06:04-05:00",
+    "generated": "2026-12-28T15:57:30-05:00",
     "count": 40,
     "items": [
+        {
+            "title": "Journal of computational and nonlinear dynamics",
+            "subtitle": "",
+            "author": "",
+            "isbn": "",
+            "mms": "9928796611506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796611506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796611506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
         {
             "title": "Modern statistical methods and theory",
             "subtitle": "An introduction to nonparametric and high-dimensional statistics",
@@ -682,25 +698,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928791984206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Hydrodynamics",
-            "subtitle": "Concepts and experiments",
-            "author": "Harry Edmar Schulz",
-            "isbn": "9789535163749",
-            "mms": "9928791955806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928791955806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9789535163749/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9789535163749-M.jpg?default=false"
-            ],
-            "area": "Mathematics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928791955806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

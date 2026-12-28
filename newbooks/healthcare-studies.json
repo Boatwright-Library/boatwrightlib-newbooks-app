@@ -1,6 +1,6 @@
 {
     "subject": "Healthcare Studies",
-    "generated": "2026-12-27T12:02:38-05:00",
+    "generated": "2026-12-28T15:54:05-05:00",
     "count": 40,
     "items": [
         {
@@ -17,6 +17,58 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928765145006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Journal of biomechanical engineering",
+            "subtitle": "",
+            "author": "",
+            "isbn": "",
+            "mms": "9928796611406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796611406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Medicine (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796611406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Inheriting a Holocaust legacy",
+            "subtitle": "Memory, trauma, and meaning across three generations",
+            "author": "Azriel Grysman",
+            "isbn": "9780197814338",
+            "mms": "9928796606206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796606206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780197814338-M.jpg?default=false"
+            ],
+            "area": "Internal medicine",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796606206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Less pulling, more living: ACT-enhanced behavior therapy for trichotillomania",
+            "subtitle": "",
+            "author": "",
+            "isbn": "9780197819937",
+            "mms": "9928796603006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796603006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780197819937-M.jpg?default=false"
+            ],
+            "area": "Internal medicine",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796603006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -686,63 +738,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795786906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Molecular Histopathology and Tissue Biomarkers in Drug and Diagnostic Development",
-            "subtitle": "",
-            "author": "Steven J. Potts",
-            "isbn": "9781493926817",
-            "mms": "9928795786606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795786606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781493926817/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781493926817-M.jpg?default=false"
-            ],
-            "area": "Unknown",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795786606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Targeted Drug Delivery",
-            "subtitle": "Methods and Protocols",
-            "author": "Rachael W. Sirianni",
-            "isbn": "9781493986613",
-            "mms": "9928795786406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795786406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781493986613/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781493986613-M.jpg?default=false"
-            ],
-            "area": "Unknown",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795786406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Computational Toxicology",
-            "subtitle": "Methods and Protocols",
-            "author": "Orazio Nicolotti",
-            "isbn": "9781493978991",
-            "mms": "9928795786106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795786106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781493978991/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781493978991-M.jpg?default=false"
-            ],
-            "area": "Unknown",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795786106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

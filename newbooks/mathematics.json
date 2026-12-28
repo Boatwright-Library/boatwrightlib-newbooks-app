@@ -1,8 +1,24 @@
 {
     "subject": "Mathematics",
-    "generated": "2026-12-27T12:03:46-05:00",
+    "generated": "2026-12-28T15:55:15-05:00",
     "count": 40,
     "items": [
+        {
+            "title": "Journal of computational and nonlinear dynamics",
+            "subtitle": "",
+            "author": "",
+            "isbn": "",
+            "mms": "9928796611506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796611506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Mathematics",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796611506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
         {
             "title": "Michigan mathematical journal",
             "subtitle": "1953-1954",
@@ -692,24 +708,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794827406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "HTML & CSS fundamentals course",
-            "subtitle": "",
-            "author": "",
-            "isbn": "9781811040676",
-            "mms": "9928794826706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794826706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9781811040676-M.jpg?default=false"
-            ],
-            "area": "Mathematics",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794826706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

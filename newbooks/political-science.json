@@ -1,8 +1,26 @@
 {
     "subject": "Political Science",
-    "generated": "2026-12-27T12:04:47-05:00",
+    "generated": "2026-12-28T15:56:15-05:00",
     "count": 40,
     "items": [
+        {
+            "title": "Reckoning with kinlessness",
+            "subtitle": "Indigenous futurity, kincentric ecologies, and settler anticolonialism",
+            "author": "Andrew F. Smith",
+            "isbn": "9780197852224",
+            "mms": "9928796603806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796603806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780197852224-M.jpg?default=false"
+            ],
+            "area": "America",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796603806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
         {
             "title": "Faṣlnāmah-i ravābiṭ-i khārijī",
             "subtitle": "",
@@ -723,25 +741,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795855506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "A quiet victory for Latino rights",
-            "subtitle": "FDR and the controversy over \"whiteness\"",
-            "author": "Patrick D. Lukens",
-            "isbn": "9781299191785",
-            "mms": "9928795855206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795855206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781299191785/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781299191785-M.jpg?default=false"
-            ],
-            "area": "United States",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795855206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]
