@@ -1,6 +1,6 @@
 {
     "subject": "Political Science",
-    "generated": "2026-12-28T15:56:15-05:00",
+    "generated": "2026-12-29T13:06:40-05:00",
     "count": 40,
     "items": [
         {
@@ -22,6 +22,44 @@
             }
         },
         {
+            "title": "A century in captivity",
+            "subtitle": "The life and trials of Prince Mortimer, an enslaved Connecticut man",
+            "author": "Denis R. Caron",
+            "isbn": "9780819502605",
+            "mms": "9928796597806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796597806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780819502605/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780819502605-M.jpg?default=false"
+            ],
+            "area": "United States",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796597806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "The pioneer boy, and how he became president",
+            "subtitle": "",
+            "author": "William M. Thayer",
+            "isbn": "9780252049347",
+            "mms": "9928796597006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796597006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780252049347/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780252049347-M.jpg?default=false"
+            ],
+            "area": "United States",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796597006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
             "title": "Faṣlnāmah-i ravābiṭ-i khārijī",
             "subtitle": "",
             "author": "",
@@ -35,6 +73,25 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796403806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Independence without freedom",
+            "subtitle": "Iran's foreign policy",
+            "author": "Rouhollah K. Ramazani",
+            "isbn": "9780813934990",
+            "mms": "9928796400206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796400206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780813934990/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780813934990-M.jpg?default=false"
+            ],
+            "area": "History of Asia",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796400206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -684,63 +741,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "The United States and the Armenian genocide",
-            "subtitle": "History, memory, politics",
-            "author": "Julien Zarifian",
-            "isbn": "9781978837959",
-            "mms": "9928795856206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781978837959/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781978837959-M.jpg?default=false"
-            ],
-            "area": "History of Asia",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Memories before the state",
-            "subtitle": "Postwar Peru and the place of memory, tolerance, and social inclusion",
-            "author": "Joseph P. Feldman",
-            "isbn": "9781978809574",
-            "mms": "9928795856106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781978809574/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781978809574-M.jpg?default=false"
-            ],
-            "area": "Latin America. Spanish America",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Reshaping ethnic and racial relations in Philadelphia",
-            "subtitle": "Immigrants in a divided city",
-            "author": "Judith Goode",
-            "isbn": "9781439904770",
-            "mms": "9928795855506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795855506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781439904770/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781439904770-M.jpg?default=false"
-            ],
-            "area": "United States local history",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795855506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

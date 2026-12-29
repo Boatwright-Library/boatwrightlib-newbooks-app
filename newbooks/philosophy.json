@@ -1,6 +1,6 @@
 {
     "subject": "Philosophy",
-    "generated": "2026-12-28T15:55:54-05:00",
+    "generated": "2026-12-29T13:06:20-05:00",
     "count": 40,
     "items": [
         {
@@ -23,19 +23,22 @@
             }
         },
         {
-            "title": "Adam ălemī",
-            "subtitle": "",
-            "author": "",
-            "isbn": "",
-            "mms": "9928796411306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796411306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
+            "title": "Living with concepts",
+            "subtitle": "Anthropology in the grip of reality",
+            "author": "Andrew Brandel",
+            "isbn": "9780823294282",
+            "mms": "9928796596906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796596906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9780823294282/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780823294282-M.jpg?default=false"
+            ],
             "area": "Philosophy (General)",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796411306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796596906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -58,21 +61,19 @@
             }
         },
         {
-            "title": "Body of wisdom",
-            "subtitle": "The embodied dimensions of life",
-            "author": "Shōgo Tanaka",
-            "isbn": "9781009666541",
-            "mms": "9928795911106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795911106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9781009666541-M.jpg?default=false"
-            ],
+            "title": "Adam ălemī",
+            "subtitle": "",
+            "author": "",
+            "isbn": "",
+            "mms": "9928796411306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796411306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
             "area": "Philosophy (General)",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795911106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796411306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -95,21 +96,21 @@
             }
         },
         {
-            "title": "Hobbes",
-            "subtitle": "",
-            "author": "Leslie Stephen",
-            "isbn": "9780472910830",
-            "mms": "9928795902706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Body of wisdom",
+            "subtitle": "The embodied dimensions of life",
+            "author": "Shōgo Tanaka",
+            "isbn": "9781009666541",
+            "mms": "9928795911106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795911106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472910830-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9781009666541-M.jpg?default=false"
             ],
             "area": "Philosophy (General)",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795911106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -129,6 +130,24 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma992249673606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Hobbes",
+            "subtitle": "",
+            "author": "Leslie Stephen",
+            "isbn": "9780472910830",
+            "mms": "9928795902706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9780472910830-M.jpg?default=false"
+            ],
+            "area": "Philosophy (General)",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -693,24 +712,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794655206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Castoriadis et la question de la vérité",
-            "subtitle": "",
-            "author": "Philippe Caumières",
-            "isbn": "9782802804055",
-            "mms": "9928794643006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794643006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9782802804055-M.jpg?default=false"
-            ],
-            "area": "Philosophy (General)",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794643006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

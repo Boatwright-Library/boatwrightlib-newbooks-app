@@ -1,6 +1,6 @@
 {
     "subject": "Art and Art History",
-    "generated": "2026-12-28T15:50:32-05:00",
+    "generated": "2026-12-29T13:00:54-05:00",
     "count": 40,
     "items": [
         {
@@ -58,21 +58,21 @@
             }
         },
         {
-            "title": "Decolonial Conversations in Andean Patagonia",
-            "subtitle": "Learning from Dwelling Otherwise",
-            "author": "Agustina Solera",
-            "isbn": "9781350586338",
-            "mms": "9928796406706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796406706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Curating through signs",
+            "subtitle": "Semiotic approaches to contemporary exhibition practice",
+            "author": "Mieke Bal",
+            "isbn": "9781350600829",
+            "mms": "9928796597506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796597506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9781350586338-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9781350600829-M.jpg?default=false"
             ],
-            "area": "Architecture",
+            "area": "Visual arts",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796406706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796597506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -95,19 +95,22 @@
             }
         },
         {
-            "title": "Bulletin - The University of Michigan, Museum of Art",
-            "subtitle": "",
-            "author": "University of Michigan. Museum of Art",
-            "isbn": "",
-            "mms": "9928796405206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796405206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Visual arts",
+            "title": "Reviving Boro",
+            "subtitle": "Exploring Japanese Textile Repair Culture",
+            "author": "Leren Li",
+            "isbn": "9781350516250",
+            "mms": "9928796597406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796597406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781350516250/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781350516250-M.jpg?default=false"
+            ],
+            "area": "Decorative arts",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796405206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796597406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -130,22 +133,22 @@
             }
         },
         {
-            "title": "Habitat by Design",
-            "subtitle": "Birds, People, and Place",
-            "author": "Vicky Richardson",
-            "isbn": "9783966809832",
-            "mms": "9928796116206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Edward Hopper",
+            "subtitle": "A life",
+            "author": "Louis Shadwick",
+            "isbn": "9780300300185",
+            "mms": "9928796597306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796597306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9783966809832/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9783966809832-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9780300300185/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780300300185-M.jpg?default=false"
             ],
-            "area": "Architecture",
+            "area": "Painting",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796597306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -168,22 +171,22 @@
             }
         },
         {
-            "title": "Counter-realism",
-            "subtitle": "Art and subjectivity in contemporary capitalism",
-            "author": "Tamara Jane Trodd",
-            "isbn": "9781526190222",
-            "mms": "9928796115806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796115806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Sensing Spaces",
+            "subtitle": "How to Create Buildings, Places and Spaces for Neurodiversity",
+            "author": "Helen Parton",
+            "isbn": "9781003769422",
+            "mms": "9928796597106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796597106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781526190222/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781526190222-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781003769422/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781003769422-M.jpg?default=false"
             ],
-            "area": "Visual arts",
+            "area": "Architecture",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796115806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796597106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -206,19 +209,22 @@
             }
         },
         {
-            "title": "Modernism in Relation",
-            "subtitle": "KCS Paniker's Written Pictures",
-            "author": "Rebecca Brown",
-            "isbn": "",
-            "mms": "9928796114606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Painting",
+            "title": "When display becomes art",
+            "subtitle": "Living in exhibition design",
+            "author": "Mathilde Roman",
+            "isbn": "9783775762670",
+            "mms": "9928796596806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796596806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9783775762670/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783775762670-M.jpg?default=false"
+            ],
+            "area": "Visual arts",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796596806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -241,22 +247,19 @@
             }
         },
         {
-            "title": "The Power of the Real",
-            "subtitle": "How MCA Australia Became the World's Most Visited Contemporary Art Museum",
-            "author": "Elizabeth Ann Macgregor",
-            "isbn": "9781761540660",
-            "mms": "9928796113306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781761540660/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781761540660-M.jpg?default=false"
-            ],
-            "area": "Visual arts",
+            "title": "Objects of Desire",
+            "subtitle": "An Artist in Venice",
+            "author": "Celia Paul",
+            "isbn": "",
+            "mms": "9928796596706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796596706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Painting",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796596706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -279,22 +282,21 @@
             }
         },
         {
-            "title": "Model collapse",
-            "subtitle": "European contemporary art in a time of democratic crisis",
-            "author": "Lindsay Caplan",
-            "isbn": "9781526177551",
-            "mms": "9928796113006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Reading graffiti",
+            "subtitle": "The semiotics of street art",
+            "author": "Chris William Martin",
+            "isbn": "9781350475311",
+            "mms": "9928796596406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796596406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781526177551/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781526177551-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9781350475311-M.jpg?default=false"
             ],
             "area": "Visual arts",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796596406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -317,22 +319,22 @@
             }
         },
         {
-            "title": "Inland empire",
-            "subtitle": "Settler colonialism and modern architecture in Southern California",
-            "author": "Manuel Shvartzberg",
-            "isbn": "9781478062882",
-            "mms": "9928796112906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Astrology in art",
+            "subtitle": "",
+            "author": "Ferren Gipson",
+            "isbn": "9781399633932",
+            "mms": "9928796596306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796596306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781478062882/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781478062882-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781399633932/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781399633932-M.jpg?default=false"
             ],
-            "area": "Architecture",
+            "area": "Visual arts",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796596306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -355,22 +357,22 @@
             }
         },
         {
-            "title": "Arts of the border",
-            "subtitle": "Fugitive bodies at Europe's edges",
-            "author": "Debarati Sanyal",
-            "isbn": "9781531512156",
-            "mms": "9928796112706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Impossible nature",
+            "subtitle": "The world of Giuseppe Arcimboldo",
+            "author": "Jessica Keating",
+            "isbn": "9781836393054",
+            "mms": "9928796596206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796596206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781531512156/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781531512156-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781836393054/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781836393054-M.jpg?default=false"
             ],
-            "area": "Arts in general",
+            "area": "Painting",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796596206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -393,22 +395,21 @@
             }
         },
         {
-            "title": "Dancing Warrior",
-            "subtitle": "",
-            "author": "Molly Hollenbach",
-            "isbn": "9781496248992",
-            "mms": "9928796112506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Decolonial Conversations in Andean Patagonia",
+            "subtitle": "Learning from Dwelling Otherwise",
+            "author": "Agustina Solera",
+            "isbn": "9781350586338",
+            "mms": "9928796406706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796406706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781496248992/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781496248992-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9781350586338-M.jpg?default=false"
             ],
-            "area": "Painting",
+            "area": "Architecture",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796406706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -431,19 +432,19 @@
             }
         },
         {
-            "title": "Breaking frames",
-            "subtitle": "Twenty-five years of independent art in and from Russia",
-            "author": "Simon Mraz",
+            "title": "Bulletin - The University of Michigan, Museum of Art",
+            "subtitle": "",
+            "author": "University of Michigan. Museum of Art",
             "isbn": "",
-            "mms": "9928796112306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "mms": "9928796405206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796405206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [],
             "area": "Visual arts",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796405206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -466,21 +467,22 @@
             }
         },
         {
-            "title": "Surface decarburization of steel at heat-treating temperatures",
-            "subtitle": "",
-            "author": "W. E. Jominy",
-            "isbn": "9780472913237",
-            "mms": "9928795903306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795903306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Habitat by Design",
+            "subtitle": "Birds, People, and Place",
+            "author": "Vicky Richardson",
+            "isbn": "9783966809832",
+            "mms": "9928796116206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472913237-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9783966809832/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9783966809832-M.jpg?default=false"
             ],
-            "area": "Manufactures",
+            "area": "Architecture",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795903306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -503,21 +505,22 @@
             }
         },
         {
-            "title": "Studies in East Christian and Roman art",
-            "subtitle": "",
-            "author": "Walter Dennison",
-            "isbn": "9780472910380",
-            "mms": "9928795899406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795899406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Counter-realism",
+            "subtitle": "Art and subjectivity in contemporary capitalism",
+            "author": "Tamara Jane Trodd",
+            "isbn": "9781526190222",
+            "mms": "9928796115806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796115806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472910380-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781526190222/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781526190222-M.jpg?default=false"
             ],
-            "area": "Painting",
+            "area": "Visual arts",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795899406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796115806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -540,21 +543,19 @@
             }
         },
         {
-            "title": "Parthian pottery from Seleucia on the Tigris",
-            "subtitle": "",
-            "author": "Neilson C. Debevoise",
-            "isbn": "9780472912780",
-            "mms": "9928795899006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795899006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472912780-M.jpg?default=false"
-            ],
-            "area": "Decorative arts",
+            "title": "Modernism in Relation",
+            "subtitle": "KCS Paniker's Written Pictures",
+            "author": "Rebecca Brown",
+            "isbn": "",
+            "mms": "9928796114606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
+            "area": "Painting",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795899006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796114606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -574,21 +575,22 @@
             }
         },
         {
-            "title": "Baking practice for oil-sand cores",
-            "subtitle": "",
-            "author": "Harry L. Campbell",
-            "isbn": "9780472914043",
-            "mms": "9928795888306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795888306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The Power of the Real",
+            "subtitle": "How MCA Australia Became the World's Most Visited Contemporary Art Museum",
+            "author": "Elizabeth Ann Macgregor",
+            "isbn": "9781761540660",
+            "mms": "9928796113306241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472914043-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781761540660/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781761540660-M.jpg?default=false"
             ],
-            "area": "Manufactures",
+            "area": "Visual arts",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795888306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -611,19 +613,22 @@
             }
         },
         {
-            "title": "Programming Using LED Cubes",
-            "subtitle": "A Practical Introduction to Block‑Based Coding, Web Technologies, and Hardware",
-            "author": "Paul Jarvis",
-            "isbn": "",
-            "mms": "9928795840206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795840206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Manufactures",
+            "title": "Model collapse",
+            "subtitle": "European contemporary art in a time of democratic crisis",
+            "author": "Lindsay Caplan",
+            "isbn": "9781526177551",
+            "mms": "9928796113006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781526177551/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781526177551-M.jpg?default=false"
+            ],
+            "area": "Visual arts",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795840206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796113006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -646,22 +651,22 @@
             }
         },
         {
-            "title": "Engaging communities through civic engagement in art museum education",
-            "subtitle": "",
-            "author": "Bryna Bobick",
-            "isbn": "9781799874270",
-            "mms": "9928795829506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795829506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Inland empire",
+            "subtitle": "Settler colonialism and modern architecture in Southern California",
+            "author": "Manuel Shvartzberg",
+            "isbn": "9781478062882",
+            "mms": "9928796112906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781799874270/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781799874270-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781478062882/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781478062882-M.jpg?default=false"
             ],
-            "area": "Visual arts",
+            "area": "Architecture",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795829506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -684,22 +689,22 @@
             }
         },
         {
-            "title": "Preservation and restoration techniques for ancient Egyptian textiles",
-            "subtitle": "",
-            "author": "Harby Ezzeldin Ahmed",
-            "isbn": "9781799848134",
-            "mms": "9928795829306241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795829306241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Arts of the border",
+            "subtitle": "Fugitive bodies at Europe's edges",
+            "author": "Debarati Sanyal",
+            "isbn": "9781531512156",
+            "mms": "9928796112706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781799848134/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781799848134-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781531512156/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781531512156-M.jpg?default=false"
             ],
-            "area": "Decorative arts",
+            "area": "Arts in general",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795829306241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -722,22 +727,22 @@
             }
         },
         {
-            "title": "Revolutions per minute",
-            "subtitle": "Sound recording and the Soviet creative imagination",
-            "author": "Matthew Kendall",
-            "isbn": "9781501790911",
-            "mms": "9928795817406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795817406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Dancing Warrior",
+            "subtitle": "",
+            "author": "Molly Hollenbach",
+            "isbn": "9781496248992",
+            "mms": "9928796112506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781501790911/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781501790911-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781496248992/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781496248992-M.jpg?default=false"
             ],
-            "area": "Arts in general",
+            "area": "Painting",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795817406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796112506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

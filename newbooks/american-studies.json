@@ -1,6 +1,6 @@
 {
     "subject": "American Studies",
-    "generated": "2026-12-28T15:50:06-05:00",
+    "generated": "2026-12-29T13:00:26-05:00",
     "count": 40,
     "items": [
         {
@@ -666,6 +666,24 @@
             }
         },
         {
+            "title": "Dreams of small countries",
+            "subtitle": "How Californios, land conflicts, and race shaped the Golden State",
+            "author": "Camille Suárez",
+            "isbn": "9781469698052",
+            "mms": "9928795832006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795832006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9781469698052-M.jpg?default=false"
+            ],
+            "area": "United States local history",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795832006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
             "title": "Handbook of research on transforming government, nonprofits, and healthcare in a post-pandemic era",
             "subtitle": "",
             "author": "Joanne E. Howard",
@@ -685,9 +703,9 @@
             }
         },
         {
-            "title": "Hispano Nation",
-            "subtitle": "The Rise and Decline of Spanish Identity in New Mexico",
-            "author": "Phillip B. Gonzales",
+            "title": "Hispano nation",
+            "subtitle": "The rise and decline of Spanish identity in New Mexico",
+            "author": "Felipe Gonzales",
             "isbn": "9780826369741",
             "mms": "9928795818206241",
             "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795818206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
@@ -739,24 +757,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795795006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "George Croghan's journal of his trip to Detroit in 1767",
-            "subtitle": "With his correspondence relating thereto: now published for the first time from the Papers of General Thomas Gage in the William L. Clements Library",
-            "author": "Croghan, George, 1720?-1782",
-            "isbn": "9780472912650",
-            "mms": "9928795775406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795775406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472912650-M.jpg?default=false"
-            ],
-            "area": "United States local history",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795775406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

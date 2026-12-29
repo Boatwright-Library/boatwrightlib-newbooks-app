@@ -1,6 +1,6 @@
 {
     "subject": "Classical Studies",
-    "generated": "2026-12-28T15:51:35-05:00",
+    "generated": "2026-12-29T13:02:00-05:00",
     "count": 40,
     "items": [
         {
@@ -87,6 +87,25 @@
             ],
             "links": {
                 "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928773409806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Sensing Spaces",
+            "subtitle": "How to Create Buildings, Places and Spaces for Neurodiversity",
+            "author": "Helen Parton",
+            "isbn": "9781003769422",
+            "mms": "9928796597106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796597106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781003769422/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781003769422-M.jpg?default=false"
+            ],
+            "area": "Architecture",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796597106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -602,6 +621,24 @@
             }
         },
         {
+            "title": "Intangible cultural heritage in Hong Kong",
+            "subtitle": "",
+            "author": "Lok-Yin Law",
+            "isbn": "9789888946235",
+            "mms": "9928795831706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795831706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://covers.openlibrary.org/b/isbn/9789888946235-M.jpg?default=false"
+            ],
+            "area": "History of Asia",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795831706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
             "title": "The golden house of Nero",
             "subtitle": "Some aspects of Roman architecture",
             "author": "Axel Boethius",
@@ -689,42 +726,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795772806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "The usage of idem, ipse and words of related meaning",
-            "subtitle": "",
-            "author": "Clarence Linton Meader",
-            "isbn": "9780472910632",
-            "mms": "9928795772506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795772506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472910632-M.jpg?default=false"
-            ],
-            "area": "Latin philology and language",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795772506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "Zenon papyri in the University of Michigan collection",
-            "subtitle": "",
-            "author": "C. C. Edgar",
-            "isbn": "9780472912766",
-            "mms": "9928795770706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795770706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472912766-M.jpg?default=false"
-            ],
-            "area": "Greek literature",
-            "formats": [
-                "electronic"
-            ],
-            "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795770706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]

@@ -1,6 +1,6 @@
 {
     "subject": "Education",
-    "generated": "2026-12-28T15:52:47-05:00",
+    "generated": "2026-12-29T13:03:15-05:00",
     "count": 40,
     "items": [
         {
@@ -146,22 +146,6 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795897006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
-            }
-        },
-        {
-            "title": "The Yearbook of education law",
-            "subtitle": "",
-            "author": "",
-            "isbn": "",
-            "mms": "995735593606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma995735593606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "Theory and practice of education",
-            "formats": [
-                "print"
-            ],
-            "links": {
-                "print": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma995735593606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -720,6 +704,25 @@
             ],
             "links": {
                 "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794867006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+            }
+        },
+        {
+            "title": "Mobile learning",
+            "subtitle": "Transforming the delivery of education and training",
+            "author": "Mohamed Ally",
+            "isbn": "9786612819681",
+            "mms": "9928794864606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794864606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9786612819681/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9786612819681-M.jpg?default=false"
+            ],
+            "area": "Theory and practice of education",
+            "formats": [
+                "electronic"
+            ],
+            "links": {
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928794864606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]
