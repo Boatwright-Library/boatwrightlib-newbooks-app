@@ -1,6 +1,6 @@
 {
     "subject": "English",
-    "generated": "2026-12-30T17:15:36-05:00",
+    "generated": "2026-12-31T12:57:32-05:00",
     "count": 40,
     "items": [
         {
@@ -23,22 +23,22 @@
             }
         },
         {
-            "title": "Medieval nonsense",
-            "subtitle": "Signifying nothing in fourteenth-century England",
-            "author": "Jordan Kirk",
-            "isbn": "9780823294480",
-            "mms": "9928796597606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796597606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The channel",
+            "subtitle": "Poems",
+            "author": "Jana Prikryl",
+            "isbn": "9780571401390",
+            "mms": "9928796716506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796716506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780823294480/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780823294480-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9780571401390/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780571401390-M.jpg?default=false"
             ],
-            "area": "English literature",
+            "area": "American literature",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796597606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796716506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -61,19 +61,22 @@
             }
         },
         {
-            "title": "Anthropoforming",
-            "subtitle": "Reframing Human and Nonhuman Relations in Recent Speculative Fiction",
-            "author": "Paul Piatkowski",
-            "isbn": "",
-            "mms": "9928796407806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796407806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [],
-            "area": "English literature",
+            "title": "The Declaration of Independence and antebellum Philadelphia Gothic",
+            "subtitle": "",
+            "author": "Katherine Henry",
+            "isbn": "9781839999659",
+            "mms": "9928796716406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796716406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [
+                "https://secure.syndetics.com/index.aspx?isbn=9781839999659/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781839999659-M.jpg?default=false"
+            ],
+            "area": "American literature",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796407806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796716406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -93,22 +96,22 @@
             }
         },
         {
-            "title": "A breeze called the Fremantle doctor",
-            "subtitle": "Poem/tales",
-            "author": "Sonia Gernes",
-            "isbn": "9780268212773",
-            "mms": "9928796116506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Medieval nonsense",
+            "subtitle": "Signifying nothing in fourteenth-century England",
+            "author": "Jordan Kirk",
+            "isbn": "9780823294480",
+            "mms": "9928796597606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796597606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780268212773/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780268212773-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9780823294480/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780823294480-M.jpg?default=false"
             ],
-            "area": "American literature",
+            "area": "English literature",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796597606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -131,21 +134,19 @@
             }
         },
         {
-            "title": "Patrocleia of Homer",
-            "subtitle": "A new version",
-            "author": "Christopher Logue",
-            "isbn": "9780472913244",
-            "mms": "9928795902806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
-            "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472913244-M.jpg?default=false"
-            ],
+            "title": "Anthropoforming",
+            "subtitle": "Reframing Human and Nonhuman Relations in Recent Speculative Fiction",
+            "author": "Paul Piatkowski",
+            "isbn": "",
+            "mms": "9928796407806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796407806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "covers": [],
             "area": "English literature",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796407806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -168,21 +169,22 @@
             }
         },
         {
-            "title": "Devotions upon emergent occassions",
-            "subtitle": "Together with Death's Duel",
-            "author": "John Donne",
-            "isbn": "9780472913510",
-            "mms": "9928795902606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "A breeze called the Fremantle doctor",
+            "subtitle": "Poem/tales",
+            "author": "Sonia Gernes",
+            "isbn": "9780268212773",
+            "mms": "9928796116506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472913510-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9780268212773/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780268212773-M.jpg?default=false"
             ],
-            "area": "English literature",
+            "area": "American literature",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928796116506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -205,21 +207,21 @@
             }
         },
         {
-            "title": "The bow and the lyre",
-            "subtitle": "The art of Robert Browning",
-            "author": "Roma A. King",
-            "isbn": "9780472910847",
-            "mms": "9928795902506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Patrocleia of Homer",
+            "subtitle": "A new version",
+            "author": "Christopher Logue",
+            "isbn": "9780472913244",
+            "mms": "9928795902806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472910847-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472913244-M.jpg?default=false"
             ],
             "area": "English literature",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -242,21 +244,21 @@
             }
         },
         {
-            "title": "New bearings in English poetry",
-            "subtitle": "A study of the contemporary situation",
-            "author": "F. R. Leavis",
-            "isbn": "9780472910991",
-            "mms": "9928795897206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795897206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Devotions upon emergent occassions",
+            "subtitle": "Together with Death's Duel",
+            "author": "John Donne",
+            "isbn": "9780472913510",
+            "mms": "9928795902606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472910991-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472913510-M.jpg?default=false"
             ],
-            "area": "American literature",
+            "area": "English literature",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795897206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -279,21 +281,21 @@
             }
         },
         {
-            "title": "Elizabethan plays and players",
-            "subtitle": "",
-            "author": "G. B. Harrison",
-            "isbn": "9780472911073",
-            "mms": "9928795895006241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795895006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The bow and the lyre",
+            "subtitle": "The art of Robert Browning",
+            "author": "Roma A. King",
+            "isbn": "9780472910847",
+            "mms": "9928795902506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472911073-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472910847-M.jpg?default=false"
             ],
             "area": "English literature",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795895006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795902506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -316,21 +318,21 @@
             }
         },
         {
-            "title": "Elizabethan comic character conventions",
-            "subtitle": "As revealed in the comedies of George Chapman",
-            "author": "Paul V. Kreider",
-            "isbn": "9780472912322",
-            "mms": "9928795893706241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795893706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "New bearings in English poetry",
+            "subtitle": "A study of the contemporary situation",
+            "author": "F. R. Leavis",
+            "isbn": "9780472910991",
+            "mms": "9928795897206241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795897206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472912322-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472910991-M.jpg?default=false"
             ],
-            "area": "English literature",
+            "area": "American literature",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795893706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795897206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -350,21 +352,21 @@
             }
         },
         {
-            "title": "Poetry and politics under the Stuarts",
+            "title": "Elizabethan plays and players",
             "subtitle": "",
-            "author": "C. V. Wedgwood",
-            "isbn": "9780472912520",
-            "mms": "9928795888106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795888106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "G. B. Harrison",
+            "isbn": "9780472911073",
+            "mms": "9928795895006241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795895006241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472912520-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472911073-M.jpg?default=false"
             ],
-            "area": "American literature",
+            "area": "English literature",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795888106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795895006241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -384,21 +386,21 @@
             }
         },
         {
-            "title": "New view of Congreve's Way of the world",
-            "subtitle": "",
-            "author": "Paul Mueschke",
-            "isbn": "9780472912582",
-            "mms": "9928795885806241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Elizabethan comic character conventions",
+            "subtitle": "As revealed in the comedies of George Chapman",
+            "author": "Paul V. Kreider",
+            "isbn": "9780472912322",
+            "mms": "9928795893706241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795893706241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472912582-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472912322-M.jpg?default=false"
             ],
             "area": "English literature",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795893706241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -421,21 +423,21 @@
             }
         },
         {
-            "title": "The complaint against hope",
-            "subtitle": "An edition",
-            "author": "Kenneth G. Wilson",
-            "isbn": "9780472912605",
-            "mms": "9928795885106241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Poetry and politics under the Stuarts",
+            "subtitle": "",
+            "author": "C. V. Wedgwood",
+            "isbn": "9780472912520",
+            "mms": "9928795888106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795888106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://covers.openlibrary.org/b/isbn/9780472912605-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472912520-M.jpg?default=false"
             ],
-            "area": "English literature",
+            "area": "American literature",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795888106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -458,22 +460,21 @@
             }
         },
         {
-            "title": "Bearing Witness to Global Traumas in Canadian Fiction Brenda Beckman-Long",
+            "title": "New view of Congreve's Way of the world",
             "subtitle": "",
-            "author": "Brenda Beckman-Long",
-            "isbn": "9781772128857",
-            "mms": "9928795881906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795881906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "Paul Mueschke",
+            "isbn": "9780472912582",
+            "mms": "9928795885806241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885806241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9781772128857/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9781772128857-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472912582-M.jpg?default=false"
             ],
-            "area": "Canadian literature",
+            "area": "English literature",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795881906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885806241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -493,22 +494,21 @@
             }
         },
         {
-            "title": "Precious Perversions Humor, Homosexuality, and the Southern Literary Canon",
-            "subtitle": "",
-            "author": "Tison Pugh",
-            "isbn": "9780807162712",
-            "mms": "9928795856906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The complaint against hope",
+            "subtitle": "An edition",
+            "author": "Kenneth G. Wilson",
+            "isbn": "9780472912605",
+            "mms": "9928795885106241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885106241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780807162712/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780807162712-M.jpg?default=false"
+                "https://covers.openlibrary.org/b/isbn/9780472912605-M.jpg?default=false"
             ],
-            "area": "American literature",
+            "area": "English literature",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795885106241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -528,22 +528,22 @@
             }
         },
         {
-            "title": "Starboard wine",
-            "subtitle": "More notes on the language of science fiction",
-            "author": "Samuel R. Delany",
-            "isbn": "9780819572943",
-            "mms": "9928795853606241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795853606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Bearing Witness to Global Traumas in Canadian Fiction Brenda Beckman-Long",
+            "subtitle": "",
+            "author": "Brenda Beckman-Long",
+            "isbn": "9781772128857",
+            "mms": "9928795881906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795881906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780819572943/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780819572943-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9781772128857/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9781772128857-M.jpg?default=false"
             ],
-            "area": "American literature",
+            "area": "Canadian literature",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795853606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795881906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -566,22 +566,22 @@
             }
         },
         {
-            "title": "Colonialism and the emergence of science fiction",
+            "title": "Precious Perversions Humor, Homosexuality, and the Southern Literary Canon",
             "subtitle": "",
-            "author": "John Rieder",
-            "isbn": "9780819573803",
-            "mms": "9928795852906241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795852906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "Tison Pugh",
+            "isbn": "9780807162712",
+            "mms": "9928795856906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780819573803/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780819573803-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9780807162712/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780807162712-M.jpg?default=false"
             ],
             "area": "American literature",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795852906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795856906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -604,22 +604,22 @@
             }
         },
         {
-            "title": "Remainders of the American century",
-            "subtitle": "Post-apocalyptic novels in the age of US decline",
-            "author": "Brent Ryan Bellamy",
-            "isbn": "9780819580313",
-            "mms": "9928795850506241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795850506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Starboard wine",
+            "subtitle": "More notes on the language of science fiction",
+            "author": "Samuel R. Delany",
+            "isbn": "9780819572943",
+            "mms": "9928795853606241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795853606241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780819580313/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780819580313-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9780819572943/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780819572943-M.jpg?default=false"
             ],
             "area": "American literature",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795850506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795853606241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -639,22 +639,22 @@
             }
         },
         {
-            "title": "The Battle of the Sexes in Science Fiction",
+            "title": "Colonialism and the emergence of science fiction",
             "subtitle": "",
-            "author": "Justine Larbalestier",
-            "isbn": "9780819501370",
-            "mms": "9928795850406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795850406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "author": "John Rieder",
+            "isbn": "9780819573803",
+            "mms": "9928795852906241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795852906241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780819501370/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780819501370-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9780819573803/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780819573803-M.jpg?default=false"
             ],
             "area": "American literature",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795850406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795852906241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -674,22 +674,22 @@
             }
         },
         {
-            "title": "Troubling tricksters",
-            "subtitle": "Revisioning critical conversations",
-            "author": "Deanna Reder",
-            "isbn": "9786612534393",
-            "mms": "9928795850206241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795850206241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "Remainders of the American century",
+            "subtitle": "Post-apocalyptic novels in the age of US decline",
+            "author": "Brent Ryan Bellamy",
+            "isbn": "9780819580313",
+            "mms": "9928795850506241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795850506241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9786612534393/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9786612534393-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9780819580313/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780819580313-M.jpg?default=false"
             ],
-            "area": "Canadian literature",
+            "area": "American literature",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795850206241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795850506241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         },
         {
@@ -709,22 +709,22 @@
             }
         },
         {
-            "title": "Sissy!",
-            "subtitle": "The effeminate paradox in postwar US literature and culture",
-            "author": "Thomas, Harry, Jr",
-            "isbn": "9780817391485",
-            "mms": "9928795849406241",
-            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795849406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
+            "title": "The Battle of the Sexes in Science Fiction",
+            "subtitle": "",
+            "author": "Justine Larbalestier",
+            "isbn": "9780819501370",
+            "mms": "9928795850406241",
+            "url": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795850406241&context=L&vid=01URICH_INST:OneSearch&lang=en",
             "covers": [
-                "https://secure.syndetics.com/index.aspx?isbn=9780817391485/MC.GIF&client=urich",
-                "https://covers.openlibrary.org/b/isbn/9780817391485-M.jpg?default=false"
+                "https://secure.syndetics.com/index.aspx?isbn=9780819501370/MC.GIF&client=urich",
+                "https://covers.openlibrary.org/b/isbn/9780819501370-M.jpg?default=false"
             ],
             "area": "American literature",
             "formats": [
                 "electronic"
             ],
             "links": {
-                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795849406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
+                "electronic": "https://richmond.primo.exlibrisgroup.com/discovery/fulldisplay?docid=alma9928795850406241&context=L&vid=01URICH_INST:OneSearch&lang=en"
             }
         }
     ]
